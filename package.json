@@ -1,5 +1,35 @@
 {
   "name": "freestack",
+  "description": "FreeStack — Open-source directory of 7,881+ free developer tools, free AI & LLM APIs, 4,645+ MCP servers, 2,226+ free public APIs, always-free cloud hosting, and free databases with no credit card.",
+  "author": "Aniket Kolse",
+  "homepage": "https://freestack.ai.studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aniketkolse/FreeStack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aniketkolse/FreeStack/issues"
+  },
+  "keywords": [
+    "freestack",
+    "free-developer-tools",
+    "free-ai-tools",
+    "free-ai-api",
+    "free-llm-api",
+    "free-apis",
+    "public-apis",
+    "no-api-key",
+    "cors-enabled-apis",
+    "mcp-servers",
+    "model-context-protocol",
+    "free-tier",
+    "no-credit-card",
+    "always-free-cloud",
+    "free-databases",
+    "student-developer-pack",
+    "awesome-list",
+    "developer-tools"
+  ],
   "private": true,
   "version": "1.0.0",
   "license": "AGPL-3.0-only",
