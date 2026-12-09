@@ -7,6 +7,7 @@ import {
   type OffersApiPayload,
 } from './offersQueryParams.ts';
 import { safeJsonLdSerialize } from './securityUtils.ts';
+import { getSeoCollectionBySlug } from '../seo/collections.ts';
 
 const DEFAULT_INFINITE_PAGE_SIZE = 24;
 const OFFER_SLUG_RE = /^[a-z0-9-]{1,120}$/;
@@ -168,6 +169,28 @@ export function buildRouteBootstrap({
 
   if (normalizedPath === '/students') {
     const queryString = 'category=student-benefits';
+    const firstPageKey = `${queryString}&limit=${DEFAULT_INFINITE_PAGE_SIZE}&offset=0&facets=1`;
+    const data = runOffersListQuery(catalogIndex, {
+      queryString,
+      limit: DEFAULT_INFINITE_PAGE_SIZE,
+      offset: 0,
+      includeFacets: true,
+    });
+    if (!data) return null;
+    return {
+      type: 'offers-list',
+      path: normalizedPath,
+      queryString,
+      firstPageKey,
+      data,
+    };
+  }
+
+  if (normalizedPath.startsWith('/collections/')) {
+    const slug = normalizedPath.slice('/collections/'.length);
+    const col = getSeoCollectionBySlug(slug);
+    if (!col) return null;
+    const queryString = col.apiQueryString;
     const firstPageKey = `${queryString}&limit=${DEFAULT_INFINITE_PAGE_SIZE}&offset=0&facets=1`;
     const data = runOffersListQuery(catalogIndex, {
       queryString,

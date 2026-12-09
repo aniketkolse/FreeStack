@@ -133,6 +133,11 @@ const offersQuerySchema = z
     resourceType: z.enum(['all', ...RESOURCE_TYPES]).optional(),
     subcategory: z.string().max(100).optional(),
     subtype: z.string().max(100).optional(),
+    tag: z
+      .string()
+      .trim()
+      .regex(/^[a-zA-Z0-9:_ -]{1,64}$/, 'Invalid tag filter value')
+      .optional(),
     card: z.enum(['all', ...REQUIREMENT_STATES]).optional(),
     pricing: z
       .string()
@@ -265,6 +270,7 @@ export function parseOffersQuery(rawQuery: Record<string, unknown>): ParseOffers
     ...(resourceType !== undefined ? { resourceType } : {}),
     ...(data.subcategory !== undefined ? { subcategory: data.subcategory } : {}),
     ...(data.subtype !== undefined ? { subtype: data.subtype } : {}),
+    ...(data.tag !== undefined ? { tag: data.tag } : {}),
     ...(data.card !== undefined ? { card: data.card } : {}),
     ...(pricing && pricing.length > 0 ? { pricing } : {}),
     ...(data.student !== undefined ? { student: data.student } : {}),
