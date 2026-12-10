@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "mailalo-public-discovery-api",
+    "name": "MAILALO Public Discovery API",
+    "slug": "mailalo-public-discovery-api",
+    "provider": "MAILALO",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Public APIs",
+    "resource_type": "api",
+    "pricing_model": "completely_free",
+    "tags": [
+      "Public API",
+      "OpenAPI",
+      "JSON",
+      "Email"
+    ]
+  },
+  "description": "Read MAILALO's OpenAPI definition and commercial model as public JSON.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Public metadata reads",
+        "value": "OpenAPI definition and commercial model",
+        "period": "No numeric quota verified"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "These two discovery reads require no account, card or API key."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "This entry covers discovery metadata. Email cleaning, campaign execution and delivery have separate requirements."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Access information applies to the two public discovery reads."
+  },
+  "links": {
+    "official": "https://mailalo.com",
+    "signup": null,
+    "documentation": "https://mailalo.com/developers",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "mailalo-openapi",
+        "url": "https://mailalo.com/api/public/openapi",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-09"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "mailalo-openapi",
+        "field_path": "description",
+        "quote": "The OpenAPI contract declares GET /api/public/openapi and GET /api/public/commercial/model with empty operation security arrays.",
+        "confidence": "high",
+        "notes": "Direct requests returned HTTP 200 without credentials."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": null
+  },
+  "metadata": {
+    "created_at": "2026-12-09",
+    "updated_at": "2026-12-09",
+    "featured": false,
+    "contributor": "meleganza"
+  }
+}
