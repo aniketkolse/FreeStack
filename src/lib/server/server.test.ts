@@ -490,4 +490,18 @@ describe('FreeStack Server Security & API Hardening (Phase 2 & 6)', () => {
       await closeOnce(server);
     }
   });
+
+  it('prevents protocol-relative or backslash open redirects on trailing slashes and returns 400 on malformed query encoding', async () => {
+    const protoRel = await fetch(`${baseUrl}//evil.com/`, { redirect: 'manual' });
+    assert.equal(protoRel.status, 301);
+    const loc = protoRel.headers.get('location') ?? '';
+    assert.equal(loc, '/evil.com', 'must collapse leading slashes to a safe same-origin path');
+    assert.ok(!loc.startsWith('//'), 'must never emit a protocol-relative redirect');
+
+    const backslashRes = await fetch(`${baseUrl}/%5Cevil.com/`, { redirect: 'manual' });
+    assert.ok(backslashRes.status === 404 || !(backslashRes.headers.get('location') ?? '').includes('\\'));
+
+    const badEncoding = await fetch(`${baseUrl}/api/offers?%E0%A4%A=1`);
+    assert.equal(badEncoding.status, 400);
+  });
 });

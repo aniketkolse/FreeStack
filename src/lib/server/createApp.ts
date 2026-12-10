@@ -1628,15 +1628,20 @@ export function createApp(options: CreateAppOptions) {
       // Duplicate-URL guard: page routes are canonical WITHOUT a trailing slash, so
       // `/offer/x/` and `/explore/` must 301 rather than serve a second indexable copy.
       if (req.path.length > 1 && req.path.endsWith('/')) {
-        const search = req.originalUrl.slice(req.path.length);
-        res.redirect(301, `${req.path.replace(/\/+$/, '')}${search}`);
-        return;
+        const strippedPath = req.path.replace(/^\/+/, '/').replace(/\/+$/, '') || '/';
+        if (!strippedPath.startsWith('//') && !strippedPath.includes('\\')) {
+          const qIdx = req.originalUrl.indexOf('?');
+          const search = qIdx !== -1 ? req.originalUrl.slice(qIdx) : '';
+          res.redirect(301, `${strippedPath}${search}`);
+          return;
+        }
       }
 
       // `/page/1` duplicates the category hub, which is the page-1 canonical.
       const pageOneMatch = /^(\/category\/[a-z0-9-]{1,80})\/page\/1$/.exec(req.path);
       if (pageOneMatch) {
-        const search = req.originalUrl.slice(req.path.length);
+        const qIdx = req.originalUrl.indexOf('?');
+        const search = qIdx !== -1 ? req.originalUrl.slice(qIdx) : '';
         res.redirect(301, `${pageOneMatch[1]}${search}`);
         return;
       }

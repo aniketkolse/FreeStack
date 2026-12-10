@@ -231,7 +231,12 @@ export function hasPollutedQuery(
       for (const pair of rawSearch.split('&')) {
         if (!pair) continue;
         const eqIdx = pair.indexOf('=');
-        const key = decodeURIComponent(eqIdx === -1 ? pair : pair.slice(0, eqIdx));
+        let key: string;
+        try {
+          key = decodeURIComponent(eqIdx === -1 ? pair : pair.slice(0, eqIdx));
+        } catch {
+          return true;
+        }
         if (seenKeys.has(key)) {
           return true;
         }
