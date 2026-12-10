@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "FreeStack — Open-Source Directory of 7,881+ Free Developer Tools, Free AI APIs, MCP Servers & Free Public APIs"
+message: "If you use FreeStack or its open-source catalog dataset in your project, article, or research, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Aniket
+    family-names: Kolse
+    alias: aniketkolse
+repository-code: "https://github.com/aniketkolse/FreeStack"
+url: "https://freestack.ai.studio"
+abstract: "FreeStack is an open-source directory and Git-versioned JSON catalog of 7,881+ free developer tools, free AI & LLM APIs, 4,645+ Model Context Protocol (MCP) servers, 2,226+ free public APIs (including no-API-key and CORS-enabled APIs), always-free cloud hosting, free databases, and student developer benefits with verified usage quotas and explicit credit-card requirements."
+keywords:
+  - freestack
+  - free-developer-tools
+  - free-ai-tools
+  - free-ai-api
+  - free-llm-api
+  - free-apis
+  - public-apis
+  - no-api-key
+  - cors-enabled-apis
+  - mcp-servers
+  - model-context-protocol
+  - free-tier
+  - no-credit-card
+  - always-free-cloud
+  - free-databases
+  - open-source
+license: AGPL-3.0-only
+version: "1.0.0"
+date-released: "2026-12-09"

@@ -1313,6 +1313,17 @@ export function createApp(options: CreateAppOptions) {
     res.status(404).type('text/plain; charset=utf-8').send('Not found');
   });
 
+  // Serve Google Search Console HTML verification file at root
+  app.get('/googlef5870a88a480e784.html', (_req, res) => {
+    const gscPath = path.join(rootDir, 'public', 'googlef5870a88a480e784.html');
+    if (fs.existsSync(gscPath)) {
+      res.setHeader('Cache-Control', 'public, max-age=3600');
+      res.type('text/html; charset=utf-8').send(fs.readFileSync(gscPath, 'utf-8'));
+      return;
+    }
+    res.status(404).type('text/plain; charset=utf-8').send('Not found');
+  });
+
   // Unknown /api/* routes return 404 JSON
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'API endpoint not found' });
