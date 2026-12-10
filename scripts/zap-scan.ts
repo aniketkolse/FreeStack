@@ -16,6 +16,7 @@ import path from 'node:path';
  *   ZAP_PORT            Port ZAP listens on (default: 8090)
  *   ZAP_FAIL_ON_RISK    high | medium | low | none (default: medium)
  *   ZAP_SCAN_TIMEOUT    Scan timeout in minutes (default: 30)
+ *   ZAP_ACTIVE_SCAN_TIMEOUT Active scan timeout in minutes (defaults to ZAP_SCAN_TIMEOUT)
  *   ZAP_DIR             Directory containing zap.sh/zap.bat (default: ./tools/zap)
  *   ZAP_DOWNLOAD_URL    Direct URL to a ZAP Linux tarball to download if ZAP_DIR is empty
  *   ZAP_OUTPUT_DIR      Directory for reports (default: ./zap-reports)
@@ -29,6 +30,9 @@ const ZAP_FAIL_ON_RISK = (process.env.ZAP_FAIL_ON_RISK || 'medium') as
   | 'low'
   | 'none';
 const ZAP_SCAN_TIMEOUT_MINUTES = Number(process.env.ZAP_SCAN_TIMEOUT || 30);
+const ZAP_ACTIVE_SCAN_TIMEOUT_MINUTES = Number(
+  process.env.ZAP_ACTIVE_SCAN_TIMEOUT || ZAP_SCAN_TIMEOUT_MINUTES
+);
 const ZAP_DIR = process.env.ZAP_DIR || path.resolve('tools/zap');
 const ZAP_DOWNLOAD_URL = process.env.ZAP_DOWNLOAD_URL;
 const ZAP_OUTPUT_DIR = process.env.ZAP_OUTPUT_DIR || path.resolve('zap-reports');
@@ -243,7 +247,8 @@ async function main(): Promise<void> {
   log(`Target: ${ZAP_TARGET_URL}`);
   log(`ZAP port: ${ZAP_PORT}`);
   log(`Fail on risk: ${ZAP_FAIL_ON_RISK}`);
-  log(`Scan timeout: ${ZAP_SCAN_TIMEOUT_MINUTES} min`);
+  log(`Spider timeout: ${ZAP_SCAN_TIMEOUT_MINUTES} min`);
+  log(`Active scan timeout: ${ZAP_ACTIVE_SCAN_TIMEOUT_MINUTES} min`);
 
   // 1. Ensure ZAP is installed
   const zapScript = ensureZapInstalled();
@@ -304,7 +309,11 @@ async function main(): Promise<void> {
         scanPolicyName: 'Default Policy',
       }).toString()
     );
-    await pollStatus('/JSON/ascan/view/status/', 'Active scan', ZAP_SCAN_TIMEOUT_MINUTES);
+    await pollStatus(
+      '/JSON/ascan/view/status/',
+      'Active scan',
+      ZAP_ACTIVE_SCAN_TIMEOUT_MINUTES
+    );
 
     // 5. Retrieve alerts
     const alerts = await getAlerts();

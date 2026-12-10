@@ -17,7 +17,7 @@ jobs:
   zap-scan:
     name: OWASP ZAP Security Scan
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7.0.1
@@ -67,6 +67,7 @@ jobs:
           ZAP_PORT: 8090
           ZAP_FAIL_ON_RISK: medium
           ZAP_SCAN_TIMEOUT: 30
+          ZAP_ACTIVE_SCAN_TIMEOUT: 120
           ZAP_DIR: ${{ github.workspace }}/tools/zap
           ZAP_OUTPUT_DIR: ${{ github.workspace }}/zap-reports
         run: npx tsx scripts/zap-scan.ts
