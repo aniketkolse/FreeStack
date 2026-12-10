@@ -12,13 +12,27 @@
     "subcategory": "API Testing",
     "resource_type": "developer_tool",
     "pricing_model": "open_source",
-    "tags": ["REST", "GraphQL", "API Testing", "Open Source", "WebSocket"]
+    "tags": [
+      "REST",
+      "GraphQL",
+      "API Testing",
+      "Open Source",
+      "WebSocket"
+    ]
   },
   "description": "Open-source, browser-first API development ecosystem for testing REST, GraphQL, WebSocket, and gRPC endpoints without heavy installs.",
   "access": {
     "free_limits": [
-      { "name": "API requests", "value": "Unlimited", "period": "ongoing" },
-      { "name": "Personal collections", "value": "Unlimited", "period": "ongoing" }
+      {
+        "name": "API requests",
+        "value": "Unlimited",
+        "period": "ongoing"
+      },
+      {
+        "name": "Personal collections",
+        "value": "Unlimited",
+        "period": "ongoing"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone in browser or self-hosted."
   },
   "links": {
@@ -66,12 +82,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-02",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-08",
-    "updated_at": "2026-11-02",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

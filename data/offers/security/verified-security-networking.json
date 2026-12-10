@@ -67,7 +67,7 @@
           "id": "wireshark-network-protocol-analyzer-src",
           "url": "https://www.wireshark.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -82,12 +82,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -155,7 +155,7 @@
           "id": "tcpdump-libpcap-packet-analyzer-src",
           "url": "https://www.tcpdump.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -170,12 +170,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -243,7 +243,7 @@
           "id": "iperf3-network-bandwidth-measurement-src",
           "url": "https://iperf.fr",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -258,12 +258,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -331,7 +331,7 @@
           "id": "mtr-my-traceroute-network-diagnostic-src",
           "url": "https://www.bitwizard.nl/mtr/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -346,12 +346,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -419,7 +419,7 @@
           "id": "termshark-terminal-wireshark-tui-src",
           "url": "https://github.com/gcla/termshark",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -434,12 +434,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -507,7 +507,7 @@
           "id": "sniffnet-cross-platform-network-monitor-src",
           "url": "https://sniffnet.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -522,12 +522,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -595,7 +595,7 @@
           "id": "gping-graphical-ping-cli-src",
           "url": "https://github.com/orf/gping",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -610,12 +610,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -683,7 +683,7 @@
           "id": "trippy-network-diagnostics-tui-src",
           "url": "https://github.com/fujiapple852/trippy",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -698,12 +698,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -771,7 +771,7 @@
           "id": "doggo-modern-command-line-dns-client-src",
           "url": "https://doggo.mrkaran.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -786,12 +786,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -858,7 +858,7 @@
           "id": "bandwhich-terminal-bandwidth-utilization-src",
           "url": "https://github.com/imsnif/bandwhich",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -873,12 +873,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -946,7 +946,7 @@
           "id": "netcat-ncat-socat-network-swiss-army-src",
           "url": "https://nmap.org/ncat/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -961,12 +961,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1039,7 +1039,7 @@
           "id": "tailscale-free-wireguard-mesh-vpn-src",
           "url": "https://tailscale.com/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1054,12 +1054,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -1127,7 +1127,7 @@
           "id": "wireguard-fast-modern-secure-vpn-src",
           "url": "https://www.wireguard.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1142,12 +1142,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -1219,7 +1219,7 @@
           "id": "zerotier-free-global-sd-wan-mesh-src",
           "url": "https://www.zerotier.com/pricing/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1234,12 +1234,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1312,7 +1312,7 @@
           "id": "netbird-open-source-zero-trust-mesh-src",
           "url": "https://netbird.io/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1327,12 +1327,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1400,7 +1400,7 @@
           "id": "headscale-self-hosted-tailscale-control-src",
           "url": "https://headscale.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1415,12 +1415,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1493,7 +1493,7 @@
           "id": "twingate-starter-zero-trust-network-access-src",
           "url": "https://www.twingate.com/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1508,12 +1508,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1581,7 +1581,7 @@
           "id": "nebula-scalable-overlay-mesh-network-src",
           "url": "https://github.com/slackhq/nebula",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1596,12 +1596,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1669,7 +1669,7 @@
           "id": "openvpn-community-edition-vpn-server-src",
           "url": "https://openvpn.net/community/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1684,12 +1684,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1762,7 +1762,7 @@
           "id": "zrok-openziti-zero-trust-sharing-src",
           "url": "https://zrok.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1777,12 +1777,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1850,7 +1850,7 @@
           "id": "frp-fast-reverse-proxy-nat-traversal-src",
           "url": "https://github.com/fatedier/frp",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1865,12 +1865,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1938,7 +1938,7 @@
           "id": "rathole-rust-nat-traversal-reverse-proxy-src",
           "url": "https://github.com/rapiz1/rathole",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1953,12 +1953,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2026,7 +2026,7 @@
           "id": "owasp-zap-zed-attack-proxy-src",
           "url": "https://www.zaproxy.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2041,12 +2041,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -2114,7 +2114,7 @@
           "id": "burp-suite-community-edition-src",
           "url": "https://portswigger.net/burp/communitydownload",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2129,12 +2129,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -2202,7 +2202,7 @@
           "id": "caido-lightweight-web-security-toolkit-src",
           "url": "https://caido.io/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2217,12 +2217,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2289,7 +2289,7 @@
           "id": "metasploit-framework-open-source-src",
           "url": "https://www.metasploit.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2304,12 +2304,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2376,7 +2376,7 @@
           "id": "sqlmap-automatic-sql-injection-tool-src",
           "url": "https://sqlmap.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2391,12 +2391,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2464,7 +2464,7 @@
           "id": "ffuf-fast-web-fuzzer-go-src",
           "url": "https://github.com/ffuf/ffuf",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2479,12 +2479,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2552,7 +2552,7 @@
           "id": "gobuster-directory-dns-vhost-busting-src",
           "url": "https://github.com/OJ/gobuster",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2567,12 +2567,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2639,7 +2639,7 @@
           "id": "feroxbuster-recursive-content-discovery-src",
           "url": "https://github.com/epi052/feroxbuster",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2654,12 +2654,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2726,7 +2726,7 @@
           "id": "nikto-open-source-web-server-scanner-src",
           "url": "https://cirt.net/Nikto2",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2741,12 +2741,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2813,7 +2813,7 @@
           "id": "aircrack-ng-wifi-security-auditing-src",
           "url": "https://www.aircrack-ng.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2828,12 +2828,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2901,7 +2901,7 @@
           "id": "hashcat-advanced-password-recovery-src",
           "url": "https://hashcat.net/hashcat/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2916,12 +2916,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2988,7 +2988,7 @@
           "id": "john-the-ripper-password-cracker-src",
           "url": "https://www.openwall.com/john/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3003,12 +3003,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3076,7 +3076,7 @@
           "id": "nmap-network-mapper-scanner-src",
           "url": "https://nmap.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3091,12 +3091,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -3164,7 +3164,7 @@
           "id": "nuclei-projectdiscovery-vulnerability-scanner-src",
           "url": "https://projectdiscovery.io/nuclei",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3179,12 +3179,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -3251,7 +3251,7 @@
           "id": "subfinder-httpx-naabu-projectdiscovery-src",
           "url": "https://github.com/projectdiscovery/subfinder",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3266,12 +3266,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3338,7 +3338,7 @@
           "id": "masscan-mass-ip-port-scanner-src",
           "url": "https://github.com/robertdavidgraham/masscan",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3353,12 +3353,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3425,7 +3425,7 @@
           "id": "rustscan-modern-fast-port-scanner-src",
           "url": "https://github.com/bee-san/RustScan",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3440,12 +3440,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3513,7 +3513,7 @@
           "id": "zmap-fast-single-packet-network-scanner-src",
           "url": "https://zmap.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3528,12 +3528,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3600,7 +3600,7 @@
           "id": "openvas-greenbone-community-vulnerability-src",
           "url": "https://www.greenbone.net/en/community-edition/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3615,12 +3615,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3688,7 +3688,7 @@
           "id": "testssl-sh-tls-cipher-scanner-src",
           "url": "https://testssl.sh",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3703,12 +3703,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3776,7 +3776,7 @@
           "id": "qualys-ssl-labs-server-test-src",
           "url": "https://www.ssllabs.com/ssltest/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3791,12 +3791,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3864,7 +3864,7 @@
           "id": "mozilla-observatory-http-security-scanner-src",
           "url": "https://developer.mozilla.org/en-US/observatory",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3879,12 +3879,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3951,7 +3951,7 @@
           "id": "owasp-amass-attack-surface-mapping-src",
           "url": "https://github.com/owasp-amass/amass",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3966,12 +3966,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4040,7 +4040,7 @@
           "id": "certbot-eff-acme-tls-client-src",
           "url": "https://certbot.eff.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4055,12 +4055,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4133,7 +4133,7 @@
           "id": "bitwarden-open-source-password-manager-src",
           "url": "https://bitwarden.com/pricing/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4148,12 +4148,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -4226,7 +4226,7 @@
           "id": "infisical-open-source-secrets-management-src",
           "url": "https://infisical.com/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4241,12 +4241,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4314,7 +4314,7 @@
           "id": "hashicorp-vault-openbao-secrets-src",
           "url": "https://www.openbao.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4329,12 +4329,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4406,7 +4406,7 @@
           "id": "doppler-free-developer-secrets-manager-src",
           "url": "https://www.doppler.com/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4421,12 +4421,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4493,7 +4493,7 @@
           "id": "mkcert-zero-config-local-https-certs-src",
           "url": "https://github.com/FiloSottile/mkcert",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4508,12 +4508,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4581,7 +4581,7 @@
           "id": "smallstep-step-ca-step-cli-private-pki-src",
           "url": "https://smallstep.com/open-source/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4596,12 +4596,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4669,7 +4669,7 @@
           "id": "mozilla-sops-age-encrypted-secrets-src",
           "url": "https://github.com/getsops/sops",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4684,12 +4684,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4757,7 +4757,7 @@
           "id": "keepassxc-cross-platform-password-manager-src",
           "url": "https://keepassxc.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4772,12 +4772,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4850,7 +4850,7 @@
           "id": "cloudflare-1-1-1-1-dns-waf-ddos-src",
           "url": "https://www.cloudflare.com/plans/free/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4865,12 +4865,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -4937,7 +4937,7 @@
           "id": "nextdns-free-encrypted-dns-firewall-src",
           "url": "https://nextdns.io/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4952,12 +4952,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5025,7 +5025,7 @@
           "id": "pi-hole-network-wide-dns-sinkhole-src",
           "url": "https://pi-hole.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5040,12 +5040,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5114,7 +5114,7 @@
           "id": "adguard-home-network-dns-blocker-src",
           "url": "https://adguard.com/en/adguard-home/overview.html",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5129,12 +5129,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5202,7 +5202,7 @@
           "id": "opnsense-open-source-firewall-routing-src",
           "url": "https://opnsense.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5217,12 +5217,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5290,7 +5290,7 @@
           "id": "pfsense-community-edition-firewall-src",
           "url": "https://www.pfsense.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5305,12 +5305,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5378,7 +5378,7 @@
           "id": "crowdsec-collaborative-ips-waf-engine-src",
           "url": "https://www.crowdsec.net/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5393,12 +5393,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5466,7 +5466,7 @@
           "id": "fail2ban-intrusion-prevention-log-ban-src",
           "url": "https://github.com/fail2ban/fail2ban",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5481,12 +5481,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5555,7 +5555,7 @@
           "id": "modsecurity-coraza-owasp-crs-waf-src",
           "url": "https://coraza.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5570,12 +5570,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5643,7 +5643,7 @@
           "id": "quad9-anycast-threat-blocking-dns-src",
           "url": "https://quad9.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5658,12 +5658,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5731,7 +5731,7 @@
           "id": "nginx-open-source-reverse-proxy-lb-src",
           "url": "https://nginx.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5746,12 +5746,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5819,7 +5819,7 @@
           "id": "caddy-automatic-https-web-server-proxy-src",
           "url": "https://caddyserver.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5834,12 +5834,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5907,7 +5907,7 @@
           "id": "traefik-proxy-cloud-native-edge-router-src",
           "url": "https://traefik.io/traefik/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5922,12 +5922,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5995,7 +5995,7 @@
           "id": "haproxy-high-availability-load-balancer-src",
           "url": "https://www.haproxy.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6010,12 +6010,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6083,7 +6083,7 @@
           "id": "envoy-proxy-cloud-native-service-proxy-src",
           "url": "https://www.envoyproxy.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6098,12 +6098,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6171,7 +6171,7 @@
           "id": "istio-linkerd-cilium-service-mesh-src",
           "url": "https://cilium.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6186,12 +6186,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6258,7 +6258,7 @@
           "id": "coredns-cloud-native-dns-server-src",
           "url": "https://coredns.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6273,12 +6273,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6345,7 +6345,7 @@
           "id": "unbound-validating-recursive-dns-src",
           "url": "https://nlnetlabs.nl/projects/unbound/about/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6360,12 +6360,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6432,7 +6432,7 @@
           "id": "squid-optimising-web-caching-proxy-src",
           "url": "https://www.squid-cache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6447,12 +6447,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6520,7 +6520,7 @@
           "id": "wazuh-open-source-xdr-siem-src",
           "url": "https://wazuh.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6535,12 +6535,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6608,7 +6608,7 @@
           "id": "suricata-network-ids-ips-nsm-src",
           "url": "https://github.com/OISF/suricata",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6623,12 +6623,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6696,7 +6696,7 @@
           "id": "zeek-network-security-monitor-src",
           "url": "https://zeek.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6711,12 +6711,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6784,7 +6784,7 @@
           "id": "snort-network-intrusion-detection-src",
           "url": "https://www.snort.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6799,12 +6799,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6872,7 +6872,7 @@
           "id": "security-onion-threat-hunting-nsm-src",
           "url": "https://securityonionsolutions.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6887,12 +6887,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -6965,7 +6965,7 @@
           "id": "virustotal-free-malware-url-analyzer-src",
           "url": "https://www.virustotal.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6980,12 +6980,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7049,7 +7049,6 @@
     "links": {
       "official": "https://developer.shodan.io",
       "signup": null,
-      "documentation": "https://internetdb.shodan.io",
       "pricing": null
     },
     "evidence": {
@@ -7058,7 +7057,7 @@
           "id": "shodan-internet-device-search-engine-src",
           "url": "https://developer.shodan.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7073,12 +7072,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7136,7 +7135,7 @@
     "links": {
       "official": "https://docs.censys.com",
       "signup": null,
-      "documentation": "https://docs.censys.com/docs/censys-search",
+      "documentation": "https://docs.censys.com/",
       "pricing": null
     },
     "evidence": {
@@ -7145,7 +7144,7 @@
           "id": "censys-search-internet-asset-discovery-src",
           "url": "https://docs.censys.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7160,12 +7159,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7232,7 +7231,7 @@
           "id": "abuseipdb-greynoise-threat-intel-src",
           "url": "https://www.abuseipdb.com/pricing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7247,12 +7246,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7320,7 +7319,7 @@
           "id": "falco-cncf-cloud-native-runtime-security-src",
           "url": "https://falco.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7335,12 +7334,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7408,7 +7407,7 @@
           "id": "prowler-open-source-cloud-security-src",
           "url": "https://prowler.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7423,12 +7422,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7496,7 +7495,7 @@
           "id": "checkov-iac-static-security-scanner-src",
           "url": "https://www.checkov.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7511,12 +7510,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7584,7 +7583,7 @@
           "id": "gitleaks-trufflehog-secret-scanner-src",
           "url": "https://gitleaks.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7599,12 +7598,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7672,7 +7671,7 @@
           "id": "osv-scanner-grype-vulnerability-scanner-src",
           "url": "https://google.github.io/osv-scanner/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7687,12 +7686,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7760,7 +7759,7 @@
           "id": "sigstore-cosign-software-signing-src",
           "url": "https://www.sigstore.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7775,12 +7774,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7848,7 +7847,7 @@
           "id": "kubescape-kubernetes-security-platform-src",
           "url": "https://kubescape.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7863,12 +7862,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -7936,7 +7935,7 @@
           "id": "clamav-yara-malware-detection-src",
           "url": "https://www.clamav.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7951,12 +7950,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8025,7 +8024,7 @@
           "id": "portswigger-web-security-academy-src",
           "url": "https://portswigger.net/web-security",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8040,12 +8039,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -8113,7 +8112,7 @@
           "id": "tryhackme-free-cybersecurity-rooms-src",
           "url": "https://tryhackme.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8128,12 +8127,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8201,7 +8200,7 @@
           "id": "hack-the-box-starting-point-academy-src",
           "url": "https://www.hackthebox.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8216,12 +8215,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8289,7 +8288,7 @@
           "id": "overthewire-wargames-bandit-natas-src",
           "url": "https://overthewire.org/wargames/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8304,12 +8303,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8377,7 +8376,7 @@
           "id": "picoctf-cmu-capture-the-flag-gym-src",
           "url": "https://picoctf.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8392,12 +8391,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8465,7 +8464,7 @@
           "id": "owasp-juice-shop-vulnerable-web-app-src",
           "url": "https://owasp.org/www-project-juice-shop/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8480,12 +8479,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8554,7 +8553,7 @@
           "id": "cryptohack-interactive-cryptography-labs-src",
           "url": "https://cryptohack.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8569,12 +8568,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -8641,7 +8640,7 @@
           "id": "pwn-college-asu-binary-exploitation-dojo-src",
           "url": "https://pwn.college",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8656,12 +8655,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-tested HTTPS endpoint (200 OK) and verified official logo."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

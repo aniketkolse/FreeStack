@@ -74,7 +74,7 @@
           "id": "src-netlify-starter-free-hosting",
           "url": "https://www.netlify.com/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -89,12 +89,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -175,7 +175,7 @@
           "id": "src-render-free-web-services-static",
           "url": "https://render.com/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -190,212 +190,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": true,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "railway-cloud-deployment-trial",
-      "name": "Railway Cloud Platform (Instant Git, Dockerfile & Template App Hosting)",
-      "slug": "railway-cloud-deployment-trial",
-      "provider": "Railway",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Deployment Platforms",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "PaaS",
-        "Docker",
-        "Cloud Hosting",
-        "Full-Stack",
-        "Microservices",
-        "Preview Environments"
-      ]
-    },
-    "description": "Instant cloud infrastructure platform that builds and deploys any GitHub repo, Dockerfile, or multi-service template with private networking, cron jobs, and zero-downtime rollouts.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Trial resource credit",
-          "value": "$5",
-          "period": "one-time trial"
-        },
-        {
-          "name": "RAM per service",
-          "value": "Up to 512 MB",
-          "period": "on trial"
-        },
-        {
-          "name": "PR preview environments",
-          "value": "Included",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "not_required",
-        "payment_method_notes": "GitHub verification grants $5 trial credit without upfront payment."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "30-day $5 usage trial",
-        "auto_renewal": "No automatic charge unless upgraded."
-      },
-      "restrictions": [
-        "Resource usage deducts from the $5 trial credit pool."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "Verified GitHub account."
-    },
-    "links": {
-      "official": "https://railway.com/pricing",
-      "signup": "https://railway.com/login",
-      "documentation": "https://docs.railway.com",
-      "pricing": "https://railway.com/pricing"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-railway-cloud-deployment-trial",
-          "url": "https://railway.com/pricing",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-railway-cloud-deployment-trial",
-          "field_path": "access.free_limits",
-          "quote": "Railway includes $5 of free resource usage to test deploying services and containers.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": true,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "fly-io-machines-app-hosting",
-      "name": "Fly.io Global Anycast App & Firecracker MicroVM Hosting",
-      "slug": "fly-io-machines-app-hosting",
-      "provider": "Fly.io",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Deployment Platforms",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "Firecracker",
-        "MicroVMs",
-        "Docker",
-        "Global Edge",
-        "Anycast",
-        "Scale-to-Zero"
-      ]
-    },
-    "description": "Deploy full-stack Docker containers as hardware-virtualized Firecracker MicroVMs across 30+ global regions with scale-to-zero Fly Machines and WireGuard private networking.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Monthly invoice waiver",
-          "value": "Invoices under $5 waived on eligible plans",
-          "period": "monthly"
-        },
-        {
-          "name": "Scale-to-zero Fly Machines",
-          "value": "Pay only per second when awake",
-          "period": "ongoing"
-        },
-        {
-          "name": "Private IPv6 WireGuard mesh",
-          "value": "Free",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "required",
-        "payment_method_notes": "Credit card required to provision Fly Machines."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "7-day / trial credit + scale-to-zero microVMs",
-        "auto_renewal": "Usage-based billing."
-      },
-      "restrictions": [
-        "Requires valid payment method for anti-abuse verification."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "Available globally."
-    },
-    "links": {
-      "official": "https://fly.io/docs/about/pricing/",
-      "signup": "https://fly.io/app/sign-up",
-      "documentation": "https://fly.io/docs/",
-      "pricing": "https://fly.io/docs/about/pricing/"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-fly-io-machines-app-hosting",
-          "url": "https://fly.io/docs/about/pricing/",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-fly-io-machines-app-hosting",
-          "field_path": "access.free_limits",
-          "quote": "Fly Machines stop automatically when idle so low-traffic apps cost pennies or qualify for small-invoice waivers.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -470,7 +270,7 @@
           "id": "src-zeabur-serverless-paas-hosting",
           "url": "https://zeabur.com/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -485,12 +285,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -565,7 +365,7 @@
           "id": "src-koyeb-free-serverless-containers",
           "url": "https://www.koyeb.com/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -580,12 +380,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -665,7 +465,7 @@
           "id": "src-gitlab-pages-static-hosting",
           "url": "https://docs.gitlab.com/user/project/pages/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -680,12 +480,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -757,7 +557,7 @@
       "official": "https://surge.sh",
       "signup": "https://surge.sh/help/getting-started-with-surge",
       "documentation": "https://surge.sh/help/",
-      "pricing": "https://surge.sh/price"
+      "pricing": "https://surge.sh/pricing"
     },
     "evidence": {
       "sources": [
@@ -765,7 +565,7 @@
           "id": "src-surge-sh-static-web-publishing",
           "url": "https://surge.sh",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -780,12 +580,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -865,7 +665,7 @@
           "id": "src-firebase-app-hosting-static",
           "url": "https://firebase.google.com/docs/hosting",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -880,12 +680,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -965,7 +765,7 @@
           "id": "src-aws-amplify-hosting-free",
           "url": "https://aws.amazon.com/amplify/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -980,12 +780,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1065,7 +865,7 @@
           "id": "src-azure-static-web-apps-free",
           "url": "https://azure.microsoft.com/en-us/products/app-service/static",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1080,12 +880,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1164,7 +964,7 @@
           "id": "src-digitalocean-app-platform-starter",
           "url": "https://docs.digitalocean.com/products/app-platform/details/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1179,12 +979,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1264,7 +1064,7 @@
           "id": "src-aws-lambda-always-free-compute",
           "url": "https://aws.amazon.com/lambda/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1279,12 +1079,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -1364,7 +1164,7 @@
           "id": "src-google-cloud-run-always-free",
           "url": "https://cloud.google.com/run/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1379,12 +1179,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -1455,7 +1255,7 @@
     "links": {
       "official": "https://deno.com/deploy/pricing",
       "signup": "https://dash.deno.com",
-      "documentation": "https://docs.deno.com/deploy/manual/",
+      "documentation": "https://docs.deno.com/deploy/",
       "pricing": "https://deno.com/deploy/pricing"
     },
     "evidence": {
@@ -1464,7 +1264,7 @@
           "id": "src-deno-deploy-edge-serverless",
           "url": "https://deno.com/deploy/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1479,12 +1279,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1564,7 +1364,7 @@
           "id": "src-vercel-functions-edge-middleware",
           "url": "https://vercel.com/docs/functions",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1579,12 +1379,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1659,7 +1459,7 @@
           "id": "src-supabase-edge-functions-deno",
           "url": "https://supabase.com/docs/guides/functions",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1674,12 +1474,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1754,7 +1554,7 @@
           "id": "src-azure-functions-consumption-free",
           "url": "https://azure.microsoft.com/en-us/pricing/details/functions/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1769,12 +1569,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1854,7 +1654,7 @@
           "id": "src-google-cloud-functions-free",
           "url": "https://cloud.google.com/functions/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1869,12 +1669,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1954,7 +1754,7 @@
           "id": "src-val-town-social-serverless-js",
           "url": "https://www.val.town/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1969,12 +1769,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2049,7 +1849,7 @@
           "id": "src-fastly-compute-serverless-edge",
           "url": "https://www.fastly.com/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2064,12 +1864,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2144,7 +1944,7 @@
           "id": "src-openfaas-knative-serverless-k8s",
           "url": "https://www.openfaas.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2159,12 +1959,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2239,7 +2039,7 @@
           "id": "src-modal-serverless-cloud-gpu-cpu",
           "url": "https://modal.com/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2254,12 +2054,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2339,7 +2139,7 @@
           "id": "src-aws-free-tier-cloud-credits",
           "url": "https://aws.amazon.com/free/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2354,12 +2154,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -2434,7 +2234,7 @@
           "id": "src-google-cloud-free-program-300",
           "url": "https://cloud.google.com/free",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2449,12 +2249,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -2534,7 +2334,7 @@
           "id": "src-microsoft-azure-free-account-200",
           "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2549,208 +2349,13 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "digitalocean-200-free-cloud-credit",
-      "name": "DigitalOcean Free Trial ($200 Cloud Credit for 60 Days across Droplets & K8s)",
-      "slug": "digitalocean-200-free-cloud-credit",
-      "provider": "DigitalOcean",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Cloud Credits",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "DigitalOcean",
-        "Droplets",
-        "VPS",
-        "Kubernetes",
-        "Cloud Credits",
-        "Spaces S3"
-      ]
-    },
-    "description": "Receive $200 in free infrastructure credit for 60 days to spin up Linux Droplets, Managed Kubernetes (DOKS), App Platform containers, Managed Databases, and Spaces Object Storage.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Promotional Cloud Credit",
-          "value": "$200",
-          "period": "for 60 days"
-        },
-        {
-          "name": "Cloud Firewall & DNS management",
-          "value": "Free forever",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "required",
-        "payment_method_notes": "Valid credit card or PayPal required for signup verification."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "60 days ($200 credit)",
-        "auto_renewal": "Active droplets continue billing after 60 days unless destroyed."
-      },
-      "restrictions": [
-        "New DigitalOcean customers only."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "New DigitalOcean accounts."
-    },
-    "links": {
-      "official": "https://www.digitalocean.com/try/free-trial-offer",
-      "signup": "https://cloud.digitalocean.com/registrations/new",
-      "documentation": "https://docs.digitalocean.com",
-      "pricing": "https://www.digitalocean.com/pricing"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-digitalocean-200-free-cloud-credit",
-          "url": "https://www.digitalocean.com/try/free-trial-offer",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-digitalocean-200-free-cloud-credit",
-          "field_path": "access.free_limits",
-          "quote": "Sign up today and get $200 in credit for 60 days to test DigitalOcean cloud products.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "linode-akamai-cloud-free-credit",
-      "name": "Akamai Connected Cloud / Linode ($100 Free Cloud Compute & LKE Kubernetes Credit)",
-      "slug": "linode-akamai-cloud-free-credit",
-      "provider": "Akamai (Linode)",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Cloud Credits",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "Linode",
-        "Akamai",
-        "VPS",
-        "Linux",
-        "Kubernetes",
-        "Cloud Credits"
-      ]
-    },
-    "description": "Deploy shared or dedicated Linux VMs, Linode Kubernetes Engine (LKE) control planes (free control plane), and S3 Object Storage with $100 in 60-day new-account promotional cloud credits.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Promotional credit",
-          "value": "$100",
-          "period": "for 60 days"
-        },
-        {
-          "name": "LKE Kubernetes Control Plane",
-          "value": "Free",
-          "period": "ongoing"
-        },
-        {
-          "name": "Cloud Firewall & DNS Manager",
-          "value": "Free",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "required",
-        "payment_method_notes": "Requires valid payment method for account verification."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "60 days ($100 credit)",
-        "auto_renewal": "Standard hourly billing after credit expires."
-      },
-      "restrictions": [
-        "New Linode / Akamai Cloud customers only."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "New accounts."
-    },
-    "links": {
-      "official": "https://techdocs.akamai.com/cloud-computing/docs/getting-started",
-      "signup": "https://login.linode.com/signup",
-      "documentation": "https://techdocs.akamai.com/cloud-computing/docs/getting-started",
-      "pricing": "https://techdocs.akamai.com/cloud-computing/docs/billing-and-payments"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-linode-akamai-cloud-free-credit",
-          "url": "https://techdocs.akamai.com/cloud-computing/docs/getting-started",
-          "source_type": "official_docs",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-linode-akamai-cloud-free-credit",
-          "field_path": "access.free_limits",
-          "quote": "Akamai Connected Cloud (Linode) provides promotional credits for new accounts alongside free Cloud Firewalls and LKE control planes.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
       "contributor": "freestack-core"
     }
   },
@@ -2829,7 +2434,7 @@
           "id": "src-vultr-free-tier-cloud-credit",
           "url": "https://github.com/vultr",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2844,12 +2449,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2929,7 +2534,7 @@
           "id": "src-hetzner-cloud-infrastructure",
           "url": "https://www.hetzner.com/cloud/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2944,112 +2549,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "ovhcloud-free-cloud-credit",
-      "name": "OVHcloud Public Cloud Free Trial ($200 Cloud Credit + Free Managed K8s Control Plane)",
-      "slug": "ovhcloud-free-cloud-credit",
-      "provider": "OVHcloud",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Cloud Credits",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "OVHcloud",
-        "Public Cloud",
-        "Kubernetes",
-        "OpenStack",
-        "Cloud Credits",
-        "VPS"
-      ]
-    },
-    "description": "OpenStack-powered public cloud offering $200 in free cloud credits for new accounts plus a permanently free CNCF-certified Managed Kubernetes Service (MKS) control plane and anti-DDoS protection.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Public Cloud trial voucher",
-          "value": "$200",
-          "period": "for 30 days"
-        },
-        {
-          "name": "Managed Kubernetes Control Plane",
-          "value": "Free forever",
-          "period": "ongoing"
-        },
-        {
-          "name": "Private vRack network & Anti-DDoS",
-          "value": "Included free",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "required",
-        "payment_method_notes": "Requires verified OVHcloud account."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "30-day $200 credit + ongoing free K8s control plane",
-        "auto_renewal": "Pay-as-you-go after voucher."
-      },
-      "restrictions": [
-        "Trial credit valid for 30 days on Public Cloud resources."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "New OVHcloud Public Cloud users."
-    },
-    "links": {
-      "official": "https://us.ovhcloud.com/public-cloud/free-trial/",
-      "signup": "https://us.ovhcloud.com/auth/signup/",
-      "documentation": "https://help.ovhcloud.com/csm/en-public-cloud-getting-started",
-      "pricing": "https://us.ovhcloud.com/public-cloud/prices/"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-ovhcloud-free-cloud-credit",
-          "url": "https://us.ovhcloud.com/public-cloud/free-trial/",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-ovhcloud-free-cloud-credit",
-          "field_path": "access.free_limits",
-          "quote": "Get $200 in free Public Cloud credits to test OVHcloud compute, storage, and Managed Kubernetes.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3128,7 +2633,7 @@
           "id": "src-scaleway-stardust-free-cloud",
           "url": "https://www.scaleway.com/en/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3143,12 +2648,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3227,7 +2732,7 @@
           "id": "src-ibm-cloud-free-tier-lite",
           "url": "https://www.ibm.com/cloud/free",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3242,12 +2747,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3321,7 +2826,7 @@
           "id": "src-alibaba-cloud-free-trial-tier",
           "url": "https://www.alibabacloud.com/free",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3336,107 +2841,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "upcloud-free-cloud-trial",
-      "name": "UpCloud Developer Cloud Trial & Free Managed Kubernetes Control Plane",
-      "slug": "upcloud-free-cloud-trial",
-      "provider": "UpCloud",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Cloud Credits",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "UpCloud",
-        "MaxIOPS",
-        "European Cloud",
-        "Kubernetes",
-        "Terraform",
-        "VPS"
-      ]
-    },
-    "description": "High-performance European cloud infrastructure featuring MaxIOPS block storage, free UpCloud Kubernetes Service (UKS) control planes for clusters, and new-account free trial credits.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Free trial credit",
-          "value": "€25+",
-          "period": "trial period"
-        },
-        {
-          "name": "SDN Private Networks & Firewall",
-          "value": "Included",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "required",
-        "payment_method_notes": "Requires payment method verification."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "7-30 day trial credit",
-        "auto_renewal": "Hourly billing after trial."
-      },
-      "restrictions": [
-        "New UpCloud accounts only."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "New UpCloud users."
-    },
-    "links": {
-      "official": "https://developers.upcloud.com",
-      "signup": null,
-      "documentation": "https://developers.upcloud.com",
-      "pricing": null
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-upcloud-free-cloud-trial",
-          "url": "https://developers.upcloud.com",
-          "source_type": "official_docs",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-upcloud-free-cloud-trial",
-          "field_path": "access.free_limits",
-          "quote": "UpCloud provides high-IOPS cloud servers, Terraform providers, and developer trial credits.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3516,7 +2926,7 @@
           "id": "src-google-compute-engine-e2-micro",
           "url": "https://cloud.google.com/free/docs/free-cloud-features",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3531,12 +2941,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -3616,7 +3026,7 @@
           "id": "src-aws-ec2-t2-t3-micro-free",
           "url": "https://aws.amazon.com/ec2/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3631,12 +3041,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3716,7 +3126,7 @@
           "id": "src-pythonanywhere-beginner-free-hosting",
           "url": "https://www.pythonanywhere.com/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3731,12 +3141,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3816,7 +3226,7 @@
           "id": "src-alwaysdata-free-100mb-cloud-hosting",
           "url": "https://www.alwaysdata.com/en/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3831,12 +3241,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3916,7 +3326,7 @@
           "id": "src-heliohost-nonprofit-free-hosting",
           "url": "https://heliohost.org",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3931,12 +3341,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4016,7 +3426,7 @@
           "id": "src-infinityfree-unlimited-php-mysql-hosting",
           "url": "https://www.infinityfree.com",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4031,12 +3441,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4108,7 +3518,7 @@
       "official": "https://www.serv00.com",
       "signup": "https://www.serv00.com/offer/create_new_account",
       "documentation": "https://docs.serv00.com",
-      "pricing": "https://www.serv00.com/offer"
+      "pricing": "https://www.serv00.com/"
     },
     "evidence": {
       "sources": [
@@ -4116,7 +3526,7 @@
           "id": "src-serv00-free-freebsd-shell-hosting",
           "url": "https://www.serv00.com",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4131,12 +3541,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4210,7 +3620,7 @@
           "id": "src-play-with-docker-browser-playgrounds",
           "url": "https://labs.play-with-docker.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4225,107 +3635,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "pikapods-open-source-app-hosting",
-      "name": "PikaPods Managed Open-Source App Hosting ($5 Free Starting Credit, No Card)",
-      "slug": "pikapods-open-source-app-hosting",
-      "provider": "PikaPods",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "VPS & Hosting",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "Open-Source Hosting",
-        "Containers",
-        "Ghost",
-        "Uptime Kuma",
-        "Nextcloud",
-        "No Card"
-      ]
-    },
-    "description": "One-click managed container hosting for 70+ open-source web apps (Ghost, Uptime Kuma, Immich, Actual Budget, Linkwarden, n8n) with $5 free starting credit (~3–5 months of a micro pod) and no credit card required.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Welcome credit",
-          "value": "$5 free credit (~3-5 months of 1 pod)",
-          "period": "one-time"
-        },
-        {
-          "name": "Automated daily backups & updates",
-          "value": "Included",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "not_required",
-        "payment_method_notes": "$5 welcome credit is granted on email verification with no credit card."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "Until $5 credit is consumed (~3-5 months for a $1/mo pod)",
-        "auto_renewal": "Prepaid credit system; never auto-bills."
-      },
-      "restrictions": [
-        "Pods run curated open-source container images."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "Verified email address."
-    },
-    "links": {
-      "official": "https://www.pikapods.com",
-      "signup": "https://control.pikapods.com/register",
-      "documentation": "https://docs.pikapods.com",
-      "pricing": "https://www.pikapods.com"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-pikapods-open-source-app-hosting",
-          "url": "https://www.pikapods.com",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-pikapods-open-source-app-hosting",
-          "field_path": "access.free_limits",
-          "quote": "PikaPods includes $5 free starting credit with no credit card required to run open-source apps from $1/month.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4405,7 +3720,7 @@
           "id": "src-neocities-free-static-web-hosting",
           "url": "https://neocities.org",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4420,12 +3735,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4500,7 +3815,7 @@
           "id": "src-codeberg-pages-static-hosting",
           "url": "https://codeberg.page",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4515,12 +3830,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4600,7 +3915,7 @@
           "id": "src-cloudflare-r2-cloud-object-storage",
           "url": "https://developers.cloudflare.com/r2/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4615,12 +3930,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4699,7 +4014,7 @@
           "id": "src-aws-s3-cloud-storage-free",
           "url": "https://aws.amazon.com/s3/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4714,12 +4029,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4798,7 +4113,7 @@
           "id": "src-google-cloud-storage-always-free",
           "url": "https://cloud.google.com/storage/pricing",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4813,106 +4128,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
-      "featured": false,
-      "contributor": "freestack-core"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "storj-cloud-decentralized-s3-free",
-      "name": "Storj Distributed S3 Cloud Object Storage (25 GB Free Trial & End-to-End Encrypted)",
-      "slug": "storj-cloud-decentralized-s3-free",
-      "provider": "Storj",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "cloud-hosting",
-      "subcategory": "Storage",
-      "resource_type": "cloud_service",
-      "pricing_model": "free_trial",
-      "tags": [
-        "Storj",
-        "S3 Compatible",
-        "Distributed Storage",
-        "Encrypted Storage",
-        "Backups"
-      ]
-    },
-    "description": "Globally distributed, end-to-end encrypted S3-compatible cloud object storage offering a 25 GB / 30-day free trial with rclone and AWS CLI compatibility.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "Free trial storage & bandwidth",
-          "value": "25 GB storage & 25 GB bandwidth",
-          "period": "for 30 days"
-        },
-        {
-          "name": "S3 Gateway & Rclone native integration",
-          "value": "Included",
-          "period": "ongoing"
-        }
-      ],
-      "requirements": {
-        "account_required": "required",
-        "card_required": "not_required",
-        "payment_method_notes": "No credit card required to start the 25 GB trial."
-      },
-      "validity": {
-        "type": "trial_period",
-        "duration": "30-day 25 GB trial",
-        "auto_renewal": "Does not auto-bill without adding payment."
-      },
-      "restrictions": [
-        "Trial expires after 30 days unless upgraded."
-      ]
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "New Storj users."
-    },
-    "links": {
-      "official": "https://www.storj.io/pricing",
-      "signup": "https://www.storj.io/signup",
-      "documentation": "https://docs.storj.io",
-      "pricing": "https://www.storj.io/pricing"
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-storj-cloud-decentralized-s3-free",
-          "url": "https://www.storj.io/pricing",
-          "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
-        }
-      ],
-      "claims": [
-        {
-          "source_id": "src-storj-cloud-decentralized-s3-free",
-          "field_path": "access.free_limits",
-          "quote": "Storj offers a free trial with 25 GB of S3-compatible distributed object storage.",
-          "confidence": "high",
-          "notes": null
-        }
-      ]
-    },
-    "verification": {
-      "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": "Live-verified 200 OK."
-    },
-    "metadata": {
-      "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4987,7 +4208,7 @@
           "id": "src-garage-hq-self-hosted-s3-storage",
           "url": "https://garagehq.deuxfleurs.fr",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5002,12 +4223,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5082,7 +4303,7 @@
           "id": "src-seaweedfs-distributed-blob-s3-storage",
           "url": "https://github.com/seaweedfs/seaweedfs",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5097,12 +4318,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5177,7 +4398,7 @@
           "id": "src-ceph-unified-distributed-storage",
           "url": "https://ceph.io/en/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5192,12 +4413,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5267,7 +4488,7 @@
           "id": "src-openebs-rook-kubernetes-storage",
           "url": "https://rook.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5282,12 +4503,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5362,7 +4583,7 @@
           "id": "src-rclone-cloud-storage-swiss-army",
           "url": "https://rclone.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5377,12 +4598,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -5457,7 +4678,7 @@
           "id": "src-longhorn-cloud-native-block-storage",
           "url": "https://longhorn.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5472,12 +4693,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

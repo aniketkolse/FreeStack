@@ -12,15 +12,37 @@
     "subcategory": "VPS & Hosting",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["VPS", "Linux", "Arm", "Cloud", "Self-Hosting"]
+    "tags": [
+      "VPS",
+      "Linux",
+      "Arm",
+      "Cloud",
+      "Self-Hosting"
+    ]
   },
   "description": "Generous permanent cloud compute allocation featuring up to 4 Arm Ampere A1 cores, 24 GB RAM, and 200 GB block volume storage.",
   "access": {
     "free_limits": [
-      { "name": "Ampere A1 Arm compute", "value": "Up to 4 OCPUs & 24 GB RAM", "period": "ongoing" },
-      { "name": "AMD Micro VMs", "value": 2, "period": "instances (1/8 OCPU each)" },
-      { "name": "Block storage", "value": 200, "period": "GB total" },
-      { "name": "Outbound transfer", "value": 10, "period": "TB per month" }
+      {
+        "name": "Ampere A1 Arm compute",
+        "value": "Up to 4 OCPUs & 24 GB RAM",
+        "period": "ongoing"
+      },
+      {
+        "name": "AMD Micro VMs",
+        "value": 2,
+        "period": "instances (1/8 OCPU each)"
+      },
+      {
+        "name": "Block storage",
+        "value": 200,
+        "period": "GB total"
+      },
+      {
+        "name": "Outbound transfer",
+        "value": 10,
+        "period": "TB per month"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -39,7 +61,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Home region selected at signup"],
+    "regions": [
+      "Home region selected at signup"
+    ],
     "conditions": "Valid payment card identity verification required at signup."
   },
   "links": {
@@ -54,7 +78,7 @@
         "id": "oracle-free-tier",
         "url": "https://www.oracle.com/cloud/free/",
         "source_type": "official_pricing",
-        "checked_at": "2026-10-19"
+        "checked_at": "2026-12-10"
       }
     ],
     "claims": [
@@ -69,12 +93,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified Always Free Arm Ampere A1 (4 OCPUs, 24 GB RAM) and AMD Micro shapes."
   },
   "metadata": {
     "created_at": "2026-09-28",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

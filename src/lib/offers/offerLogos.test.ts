@@ -109,11 +109,11 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 106 verified strictly developer-tool offers across 10 subcategories with official brand logos', () => {
+test('Developer Tools category contains 111 verified strictly developer-tool offers across 10 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 106, `Expected 106 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 111, `Expected 111 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
@@ -138,12 +138,12 @@ test('Developer Tools category contains 106 verified strictly developer-tool off
   );
 });
 
-test('Frontend & Design Tools category contains 104 verified offers across 8 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Frontend & Design Tools category contains 106 verified offers across 8 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const designTools = offers.filter((o) => o.classification.category === 'design-creative');
 
-  assert.equal(designTools.length, 104, `Expected 104 verified Frontend & Design Tools offers, found ${designTools.length}`);
+  assert.equal(designTools.length, 106, `Expected 106 verified Frontend & Design Tools offers, found ${designTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of designTools) {
@@ -189,12 +189,12 @@ test('Frontend & Design Tools category contains 104 verified offers across 8 sub
   );
 });
 
-test('Databases & Backend category contains 125 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Databases & Backend category contains 126 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const dbBackend = offers.filter((o) => o.classification.category === 'databases-backend');
 
-  assert.equal(dbBackend.length, 125, `Expected 125 verified Databases & Backend offers, found ${dbBackend.length}`);
+  assert.equal(dbBackend.length, 126, `Expected 126 verified Databases & Backend offers, found ${dbBackend.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of dbBackend) {
@@ -342,12 +342,12 @@ test('Productivity & Collaboration category contains 125 verified offers across 
   );
 });
 
-test('Cloud & Hosting category contains 113 verified offers across 10 subcategories with most popular cloud & hosting platforms at top by default', async () => {
+test('Cloud & Hosting category contains 107 verified offers across 10 subcategories with most popular cloud & hosting platforms at top by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const cloudHosting = offers.filter((o) => o.classification.category === 'cloud-hosting');
 
-  assert.equal(cloudHosting.length, 113, `Expected 113 verified Cloud & Hosting offers, found ${cloudHosting.length}`);
+  assert.equal(cloudHosting.length, 107, `Expected 107 verified Cloud & Hosting offers, found ${cloudHosting.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of cloudHosting) {

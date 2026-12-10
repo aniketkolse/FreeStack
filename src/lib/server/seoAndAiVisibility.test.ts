@@ -894,19 +894,23 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
     });
 
     it('lists every category page in the sitemap and 404s past the last page', async () => {
+      const mcpCount = ALL_OFFERS.filter((o) => o.classification.category === 'mcp').length;
+      const lastMcpPage = Math.ceil(mcpCount / 48);
+      const beyondMcpPage = lastMcpPage + 1;
+
       const sitemapRes = await fetch(`${baseUrl}/sitemap.xml`, { headers });
       const xml = await sitemapRes.text();
       assert.ok(xml.includes('<loc>https://freestack.ai.studio/category/mcp/page/2</loc>'));
-      assert.ok(xml.includes('<loc>https://freestack.ai.studio/category/mcp/page/97</loc>'));
+      assert.ok(xml.includes(`<loc>https://freestack.ai.studio/category/mcp/page/${lastMcpPage}</loc>`));
       assert.ok(!xml.includes('/category/mcp/page/1</loc>'), 'Page 1 duplicates the hub');
-      assert.ok(!xml.includes('/category/mcp/page/98</loc>'), 'Sitemap must not invent pages');
+      assert.ok(!xml.includes(`/category/mcp/page/${beyondMcpPage}</loc>`), 'Sitemap must not invent pages');
 
-      const lastRes = await fetch(`${baseUrl}/category/mcp/page/97`, { headers });
+      const lastRes = await fetch(`${baseUrl}/category/mcp/page/${lastMcpPage}`, { headers });
       assert.equal(lastRes.status, 200);
       const lastHtml = await lastRes.text();
       assert.ok(!lastHtml.includes('rel="next"'), 'The last page must not link forward');
 
-      const beyondRes = await fetch(`${baseUrl}/category/mcp/page/98`, { headers });
+      const beyondRes = await fetch(`${baseUrl}/category/mcp/page/${beyondMcpPage}`, { headers });
       assert.equal(beyondRes.status, 404);
       const beyondHtml = await beyondRes.text();
       assert.ok(beyondHtml.includes('noindex, follow'));

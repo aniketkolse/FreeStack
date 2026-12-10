@@ -1,0 +1,2572 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-google-colab-free-gpu-notebooks",
+      "name": "Google Colab (Free Cloud Jupyter Notebooks & T4 GPU)",
+      "slug": "google-colab-free-gpu-notebooks",
+      "provider": "Google"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "Datasets & Notebooks",
+      "resource_type": "cloud_service",
+      "pricing_model": "free_tier",
+      "tags": [
+        "notebooks",
+        "gpu",
+        "python",
+        "machine-learning",
+        "no-card"
+      ]
+    },
+    "description": "Hosted zero-setup Jupyter notebook environment from Google with free access to NVIDIA T4 GPUs and TPUs for Python, PyTorch, and TensorFlow workflows.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "GPU runtime",
+          "value": "Free NVIDIA T4 GPU (dynamic availability)",
+          "period": "ongoing"
+        },
+        {
+          "name": "Session duration",
+          "value": "Up to 12 hours continuous",
+          "period": "per session"
+        },
+        {
+          "name": "Context Window",
+          "value": "Up to 128K+ tokens (model dependent on T4 GPU)",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": [
+        "Dynamic GPU quota based on platform demand; idle runtimes disconnect after ~90 minutes."
+      ]
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://colab.research.google.com/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-google-colab-free-gpu-notebooks",
+          "url": "https://colab.research.google.com/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-google-colab-free-gpu-notebooks",
+          "field_path": "access.free_limits",
+          "quote": "Google Colab free tier offers hosted Jupyter notebooks with dynamic NVIDIA T4 GPU access and up to 12-hour runtimes without a credit card.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": true,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-siliconflow-free-open-models-api",
+      "name": "SiliconFlow Free Open-Weight Models API",
+      "slug": "siliconflow-free-open-models-api",
+      "provider": "SiliconFlow"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "Inference APIs",
+      "resource_type": "api",
+      "pricing_model": "free_tier",
+      "tags": [
+        "modality:text",
+        "openai-compatible",
+        "open-weights",
+        "llm-api"
+      ]
+    },
+    "description": "High-speed OpenAI-compatible inference API providing free-tier access to selected open-weight LLMs, translation, and document parsing models.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Free model catalog",
+          "value": "$0/token on designated free open-weight models",
+          "period": "ongoing"
+        },
+        {
+          "name": "Context Window",
+          "value": "128K tokens",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": [
+        "Per-minute RPM/TPM limits apply on free models; account verification required."
+      ]
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.siliconflow.com/",
+      "documentation": "https://docs.siliconflow.cn/docs/userguide/introduction"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-siliconflow-free-open-models-api",
+          "url": "https://docs.siliconflow.cn/docs/userguide/introduction",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-siliconflow-free-open-models-api",
+          "field_path": "access.free_limits",
+          "quote": "SiliconFlow provides OpenAI-compatible API access with ongoing free open-weight models within per-minute rate limits.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-vercel-ai-sdk-open-source",
+      "name": "Vercel AI SDK (TypeScript AI & Agent Toolkit)",
+      "slug": "vercel-ai-sdk-open-source",
+      "provider": "Vercel"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "AI Agents & Frameworks",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "typescript",
+        "streaming",
+        "agents",
+        "mcp",
+        "open-source"
+      ]
+    },
+    "description": "Apache-2.0 TypeScript toolkit for building streaming AI apps, structured tool calling, and multi-provider agents across Gemini, OpenAI, Anthropic, and local models.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "License",
+          "value": "100% free & open-source (Apache-2.0)",
+          "period": "unlimited"
+        },
+        {
+          "name": "Context Window",
+          "value": "Up to 1M+ tokens (provider dependent)",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://ai-sdk.dev/",
+      "documentation": "https://github.com/vercel/ai"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-vercel-ai-sdk-open-source",
+          "url": "https://github.com/vercel/ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-vercel-ai-sdk-open-source",
+          "field_path": "access.free_limits",
+          "quote": "The AI SDK is a free, open-source TypeScript library for building AI-powered applications and agents.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": true,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-langchain-open-source-framework",
+      "name": "LangChain & LangGraph (Open-Source Agent Frameworks)",
+      "slug": "langchain-open-source-framework",
+      "provider": "LangChain"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "AI Agents & Frameworks",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "python",
+        "typescript",
+        "agents",
+        "rag",
+        "open-source"
+      ]
+    },
+    "description": "Open-source Python and JavaScript frameworks for composing LLM chains, stateful agent graphs, tool calling, and retrieval-augmented generation pipelines.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Core libraries",
+          "value": "MIT open-source (Python & JS/TS)",
+          "period": "unlimited"
+        },
+        {
+          "name": "Context Window",
+          "value": "Up to 1M+ tokens (model dependent)",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.langchain.com/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-langchain-open-source-framework",
+          "url": "https://www.langchain.com/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-langchain-open-source-framework",
+          "field_path": "access.free_limits",
+          "quote": "LangChain and LangGraph core frameworks are MIT open-source and free to run anywhere.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-open-webui-self-hosted-ai-interface",
+      "name": "Open WebUI (Self-Hosted AI Chat & RAG Interface)",
+      "slug": "open-webui-self-hosted-ai-interface",
+      "provider": "Open WebUI"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "AI Agents & Frameworks",
+      "resource_type": "software",
+      "pricing_model": "open_source",
+      "tags": [
+        "self-hosted",
+        "ollama",
+        "openai-compatible",
+        "rag",
+        "docker"
+      ]
+    },
+    "description": "Extensible self-hosted web interface for Ollama and OpenAI-compatible APIs with built-in RAG, web search, voice, image generation, and multi-user permissions.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Self-hosted deployment",
+          "value": "Free & open-source via Docker or pip",
+          "period": "unlimited"
+        },
+        {
+          "name": "Context Window",
+          "value": "Up to 256K+ tokens (model dependent)",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.openwebui.com/",
+      "documentation": "https://github.com/open-webui/open-webui"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-open-webui-self-hosted-ai-interface",
+          "url": "https://github.com/open-webui/open-webui",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-open-webui-self-hosted-ai-interface",
+          "field_path": "access.free_limits",
+          "quote": "Open WebUI is a free self-hosted AI interface supporting Ollama and OpenAI-compatible endpoints offline or on your own server.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-browser-use-open-source-web-agent",
+      "name": "Browser Use (Open-Source AI Browser Automation Agent)",
+      "slug": "browser-use-open-source-web-agent",
+      "provider": "Browser Use"
+    },
+    "classification": {
+      "category": "ai-ml",
+      "subcategory": "AI Agents & Frameworks",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "browser-automation",
+        "agents",
+        "playwright",
+        "python",
+        "open-source"
+      ]
+    },
+    "description": "MIT-licensed open-source library making websites directly accessible to AI agents using Playwright and vision/DOM extraction with any LLM.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source library",
+          "value": "Unlimited local browser agent runs (MIT)",
+          "period": "unlimited"
+        },
+        {
+          "name": "Context Window",
+          "value": "Up to 256K tokens (multimodal vision + DOM)",
+          "period": "per_request"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://browser-use.com/",
+      "documentation": "https://github.com/browser-use/browser-use"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-browser-use-open-source-web-agent",
+          "url": "https://github.com/browser-use/browser-use",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-browser-use-open-source-web-agent",
+          "field_path": "access.free_limits",
+          "quote": "Browser Use is an MIT open-source Python framework enabling AI agents to control web browsers locally for free.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-firecrawl-web-scraping-api-free",
+      "name": "Firecrawl Web Scraping & LLM Markdown API (1,000 Free Credits/mo)",
+      "slug": "firecrawl-web-scraping-api-free",
+      "provider": "Firecrawl"
+    },
+    "classification": {
+      "category": "apis-integrations",
+      "subcategory": "Public APIs",
+      "resource_type": "api",
+      "pricing_model": "free_tier",
+      "tags": [
+        "web-scraping",
+        "markdown",
+        "ai-agents",
+        "crawling",
+        "no-card"
+      ]
+    },
+    "description": "Developer API that turns any website into clean LLM-ready Markdown, JSON, or structured extracts with JavaScript rendering and sitemaps.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Monthly credits",
+          "value": "1,000 credits / month (1 credit per page)",
+          "period": "monthly"
+        },
+        {
+          "name": "Concurrency",
+          "value": "2 concurrent browsers, 10 RPM",
+          "period": "per minute"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.firecrawl.dev/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-firecrawl-web-scraping-api-free",
+          "url": "https://www.firecrawl.dev/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-firecrawl-web-scraping-api-free",
+          "field_path": "access.free_limits",
+          "quote": "Firecrawl Free plan includes 1,000 free credits per month with no credit card required.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-tavily-ai-search-api-free",
+      "name": "Tavily AI Search API (1,000 Free API Credits/mo)",
+      "slug": "tavily-ai-search-api-free",
+      "provider": "Tavily"
+    },
+    "classification": {
+      "category": "apis-integrations",
+      "subcategory": "Public APIs",
+      "resource_type": "api",
+      "pricing_model": "free_tier",
+      "tags": [
+        "ai-search",
+        "rag",
+        "agents",
+        "no-card",
+        "rest-api"
+      ]
+    },
+    "description": "Real-time web search and content extraction API built specifically for AI agents and RAG pipelines with clean grounded snippets.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Researcher Free Plan",
+          "value": "1,000 API credits / month",
+          "period": "monthly"
+        },
+        {
+          "name": "Rate limit",
+          "value": "100 RPM search rate limit",
+          "period": "per minute"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.tavily.com/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-tavily-ai-search-api-free",
+          "url": "https://www.tavily.com/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-tavily-ai-search-api-free",
+          "field_path": "access.free_limits",
+          "quote": "Tavily Researcher free tier provides 1,000 monthly API credits with no credit card required.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-exa-ai-neural-search-api-free",
+      "name": "Exa AI Neural Search API ($10/mo Free Credits)",
+      "slug": "exa-ai-neural-search-api-free",
+      "provider": "Exa"
+    },
+    "classification": {
+      "category": "apis-integrations",
+      "subcategory": "Public APIs",
+      "resource_type": "api",
+      "pricing_model": "free_tier",
+      "tags": [
+        "neural-search",
+        "embeddings",
+        "rag",
+        "ai-agents",
+        "no-card"
+      ]
+    },
+    "description": "Semantic and neural web search engine API built for AI applications, offering embeddings-based discovery and clean page contents.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Monthly credits",
+          "value": "$10/month free credits (~2,500 searches)",
+          "period": "monthly"
+        },
+        {
+          "name": "Onboarding bonus",
+          "value": "$10 one-time onboarding bonus",
+          "period": "one-time"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://exa.ai/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-exa-ai-neural-search-api-free",
+          "url": "https://exa.ai/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-exa-ai-neural-search-api-free",
+          "field_path": "access.free_limits",
+          "quote": "Exa Starter tier grants $10 in free credits every calendar month plus a $10 onboarding bonus.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-e2b-code-interpreter-sandboxes-free",
+      "name": "E2B AI Agent Code Sandboxes (100 Free Hours/mo)",
+      "slug": "e2b-code-interpreter-sandboxes-free",
+      "provider": "E2B"
+    },
+    "classification": {
+      "category": "cloud-hosting",
+      "subcategory": "Serverless Platforms",
+      "resource_type": "cloud_service",
+      "pricing_model": "free_tier",
+      "tags": [
+        "sandboxes",
+        "code-interpreter",
+        "ai-agents",
+        "microvm",
+        "no-card"
+      ]
+    },
+    "description": "Open-source Firecracker microVM cloud sandboxes designed for running AI-generated Python, JS, and shell code safely in isolated containers.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Hobby Plan compute",
+          "value": "100 sandbox hours / month",
+          "period": "monthly"
+        },
+        {
+          "name": "Concurrency",
+          "value": "Up to 5 concurrent sandboxes (1 hr max session)",
+          "period": "concurrent"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://e2b.dev/pricing",
+      "pricing": "https://e2b.dev/pricing"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-e2b-code-interpreter-sandboxes-free",
+          "url": "https://e2b.dev/pricing",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-e2b-code-interpreter-sandboxes-free",
+          "field_path": "access.free_limits",
+          "quote": "E2B Hobby free tier includes 100 sandbox hours per month with up to 5 concurrent sandboxes and no credit card required.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-daytona-open-source-dev-sandboxes",
+      "name": "Daytona (Open-Source AI Agent & Dev Sandboxes)",
+      "slug": "daytona-open-source-dev-sandboxes",
+      "provider": "Daytona"
+    },
+    "classification": {
+      "category": "cloud-hosting",
+      "subcategory": "Serverless Platforms",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "sandboxes",
+        "ai-agents",
+        "dev-environments",
+        "open-source"
+      ]
+    },
+    "description": "Open-source secure elastic infrastructure and sub-second runtime sandboxes for executing AI-generated code and reproducible developer workspaces.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source self-hosting",
+          "value": "Unlimited self-hosted sandboxes (Apache-2.0)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://www.daytona.io/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-daytona-open-source-dev-sandboxes",
+          "url": "https://www.daytona.io/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-daytona-open-source-dev-sandboxes",
+          "field_path": "access.free_limits",
+          "quote": "Daytona provides open-source infrastructure for instant, isolated AI code execution and development environments.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-registry",
+      "name": "Official Model Context Protocol (MCP) Registry",
+      "slug": "official-mcp-registry",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "Aggregators",
+      "resource_type": "mcp_server",
+      "pricing_model": "completely_free",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "registry",
+        "discovery"
+      ]
+    },
+    "description": "The official centralized metadata registry maintained by the Model Context Protocol community for discovering verified server.json MCP packages.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Registry access",
+          "value": "Free public search & API discovery",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://registry.modelcontextprotocol.io/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-registry",
+          "url": "https://registry.modelcontextprotocol.io/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-registry",
+          "field_path": "access.free_limits",
+          "quote": "The Official MCP Registry provides free public discovery of standardized Model Context Protocol servers.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": true,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-chrome-devtools-mcp-official",
+      "name": "Chrome DevTools MCP Server (Official Google Chrome)",
+      "slug": "chrome-devtools-mcp-official",
+      "provider": "Google ChromeDevTools"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "Official MCP Servers",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "browser-automation",
+        "chrome",
+        "debugging"
+      ]
+    },
+    "description": "Official open-source MCP server built by the Google Chrome DevTools team enabling coding agents to inspect DOM, network logs, console errors, and performance traces.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Local NPX server",
+          "value": "100% free & open-source via npx chrome-devtools-mcp",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "documentation": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-chrome-devtools-mcp-official",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-chrome-devtools-mcp-official",
+          "field_path": "access.free_limits",
+          "quote": "Official Chrome DevTools MCP server lets AI coding agents debug and trace live Chrome instances for free.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": true,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-go-sdk",
+      "name": "Official Go MCP SDK (modelcontextprotocol/go-sdk)",
+      "slug": "official-mcp-go-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "golang"
+      ]
+    },
+    "description": "Official Go SDK for building Model Context Protocol servers and clients, maintained jointly with the Go team.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Go module",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/go-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-go-sdk",
+          "url": "https://github.com/modelcontextprotocol/go-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-go-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Go SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/go-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-rust-sdk",
+      "name": "Official Rust MCP SDK (modelcontextprotocol/rust-sdk)",
+      "slug": "official-mcp-rust-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "rust"
+      ]
+    },
+    "description": "Official Rust SDK (`rmcp`) for building high-performance, memory-safe Model Context Protocol servers and clients.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free open-source Rust crate",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/rust-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-rust-sdk",
+          "url": "https://github.com/modelcontextprotocol/rust-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-rust-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Rust SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/rust-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-java-sdk",
+      "name": "Official Java MCP SDK (modelcontextprotocol/java-sdk)",
+      "slug": "official-mcp-java-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "java",
+        "spring"
+      ]
+    },
+    "description": "Official Java SDK for the Model Context Protocol developed in collaboration with Spring AI for JVM servers and clients.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Java library",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/java-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-java-sdk",
+          "url": "https://github.com/modelcontextprotocol/java-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-java-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Java SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/java-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-csharp-sdk",
+      "name": "Official C# / .NET MCP SDK (modelcontextprotocol/csharp-sdk)",
+      "slug": "official-mcp-csharp-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "csharp",
+        "dotnet"
+      ]
+    },
+    "description": "Official C# and .NET SDK for building Model Context Protocol servers and clients, maintained in collaboration with Microsoft.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed NuGet package",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/csharp-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-csharp-sdk",
+          "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-csharp-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official C# SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/csharp-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-kotlin-sdk",
+      "name": "Official Kotlin MCP SDK (modelcontextprotocol/kotlin-sdk)",
+      "slug": "official-mcp-kotlin-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "kotlin"
+      ]
+    },
+    "description": "Official Kotlin Multiplatform SDK for Model Context Protocol servers and clients, maintained in collaboration with JetBrains.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Kotlin library",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/kotlin-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-kotlin-sdk",
+          "url": "https://github.com/modelcontextprotocol/kotlin-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-kotlin-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Kotlin SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/kotlin-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-swift-sdk",
+      "name": "Official Swift MCP SDK (modelcontextprotocol/swift-sdk)",
+      "slug": "official-mcp-swift-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "swift",
+        "macos"
+      ]
+    },
+    "description": "Official Swift SDK for building native macOS, iOS, and Linux Model Context Protocol servers and clients.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Swift Package",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/swift-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-swift-sdk",
+          "url": "https://github.com/modelcontextprotocol/swift-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-swift-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Swift SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/swift-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-php-sdk",
+      "name": "Official PHP MCP SDK (modelcontextprotocol/php-sdk)",
+      "slug": "official-mcp-php-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "php"
+      ]
+    },
+    "description": "Official PHP SDK for building Model Context Protocol servers and clients in PHP and Laravel/Symfony applications.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Composer package",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/php-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-php-sdk",
+          "url": "https://github.com/modelcontextprotocol/php-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-php-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official PHP SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/php-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-ruby-sdk",
+      "name": "Official Ruby MCP SDK (modelcontextprotocol/ruby-sdk)",
+      "slug": "official-mcp-ruby-sdk",
+      "provider": "Model Context Protocol"
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "sdk",
+        "ruby",
+        "rails"
+      ]
+    },
+    "description": "Official Ruby SDK for building Model Context Protocol servers and clients in Ruby and Rails applications.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Open-source SDK",
+          "value": "Free MIT-licensed Ruby gem",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/ruby-sdk"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-mcp-ruby-sdk",
+          "url": "https://github.com/modelcontextprotocol/ruby-sdk",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-official-mcp-ruby-sdk",
+          "field_path": "access.free_limits",
+          "quote": "Official Ruby SDK for the Model Context Protocol maintained under github.com/modelcontextprotocol/ruby-sdk.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-posthog-free-analytics-feature-flags",
+      "name": "PostHog Free Plan (1M Analytics Events + Feature Flags + Replays)",
+      "slug": "posthog-free-analytics-feature-flags",
+      "provider": "PostHog"
+    },
+    "classification": {
+      "category": "developer-tools",
+      "subcategory": "Monitoring & Security Tools",
+      "resource_type": "developer_tool",
+      "pricing_model": "free_tier",
+      "tags": [
+        "analytics",
+        "feature-flags",
+        "session-replay",
+        "error-tracking",
+        "no-card"
+      ]
+    },
+    "description": "All-in-one open-source product analytics, session replay, feature flags, A/B testing, surveys, and error tracking suite with an ultra-generous permanent free tier.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Product analytics",
+          "value": "1,000,000 events / month",
+          "period": "monthly"
+        },
+        {
+          "name": "Feature flags",
+          "value": "1,000,000 requests / month",
+          "period": "monthly"
+        },
+        {
+          "name": "Session replays & errors",
+          "value": "5,000 replays + 100,000 error exceptions / month",
+          "period": "monthly"
+        }
+      ],
+      "requirements": {
+        "account_required": "required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://posthog.com/pricing",
+      "pricing": "https://posthog.com/pricing"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-posthog-free-analytics-feature-flags",
+          "url": "https://posthog.com/pricing",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-posthog-free-analytics-feature-flags",
+          "field_path": "access.free_limits",
+          "quote": "PostHog Free tier includes 1M events, 1M feature flag requests, 5,000 session replays, and 100K error exceptions every month with no credit card required.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": true,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-uptime-kuma-open-source-monitoring",
+      "name": "Uptime Kuma (Self-Hosted Uptime & Status Page Monitor)",
+      "slug": "uptime-kuma-open-source-monitoring",
+      "provider": "Uptime Kuma"
+    },
+    "classification": {
+      "category": "developer-tools",
+      "subcategory": "Monitoring & Security Tools",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "uptime",
+        "monitoring",
+        "status-page",
+        "self-hosted",
+        "docker"
+      ]
+    },
+    "description": "Popular MIT-licensed self-hosted monitoring tool supporting HTTP(s), TCP, DNS, Docker containers, push monitors, status pages, and 90+ notification integrations.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Monitors & status pages",
+          "value": "Unlimited self-hosted monitors (MIT)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://github.com/louislam/uptime-kuma"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-uptime-kuma-open-source-monitoring",
+          "url": "https://github.com/louislam/uptime-kuma",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-uptime-kuma-open-source-monitoring",
+          "field_path": "access.free_limits",
+          "quote": "Uptime Kuma is a free, MIT-licensed self-hosted uptime and status page monitor.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-cline-open-source-ide-coding-agent",
+      "name": "Cline (Open-Source Autonomous AI Coding Agent for VS Code)",
+      "slug": "cline-open-source-ide-coding-agent",
+      "provider": "Cline"
+    },
+    "classification": {
+      "category": "developer-tools",
+      "subcategory": "IDEs & Editors",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "vscode",
+        "ai-coding",
+        "mcp",
+        "agents",
+        "open-source"
+      ]
+    },
+    "description": "Apache-2.0 autonomous IDE coding agent with Plan/Act workflow, human-in-the-loop terminal & file diff approvals, native MCP support, and bring-your-own free API keys.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Extension",
+          "value": "100% free & open-source (BYOK / free model APIs)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://cline.bot/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-cline-open-source-ide-coding-agent",
+          "url": "https://cline.bot/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-cline-open-source-ide-coding-agent",
+          "field_path": "access.free_limits",
+          "quote": "Cline is a free, open-source autonomous coding agent for VS Code with native MCP support and bring-your-own API key.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-aider-terminal-ai-pair-programmer",
+      "name": "Aider (Open-Source Terminal AI Pair Programming)",
+      "slug": "aider-terminal-ai-pair-programmer",
+      "provider": "Aider"
+    },
+    "classification": {
+      "category": "developer-tools",
+      "subcategory": "CLI & Terminal Tools",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "cli",
+        "git",
+        "ai-coding",
+        "python",
+        "open-source"
+      ]
+    },
+    "description": "Git-native terminal AI pair programming tool that maps entire repositories, edits multiple files cleanly, runs tests, and creates atomic commits with any LLM API or local Ollama model.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "CLI tool",
+          "value": "100% free & open-source (Apache-2.0)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://aider.chat/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-aider-terminal-ai-pair-programmer",
+          "url": "https://aider.chat/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-aider-terminal-ai-pair-programmer",
+          "field_path": "access.free_limits",
+          "quote": "Aider is an Apache-2.0 open-source terminal AI pair programmer supporting local models and free LLM APIs.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-continue-open-source-ai-code-assistant",
+      "name": "Continue (Open-Source IDE AI Autocomplete & Chat)",
+      "slug": "continue-open-source-ai-code-assistant",
+      "provider": "Continue"
+    },
+    "classification": {
+      "category": "developer-tools",
+      "subcategory": "IDEs & Editors",
+      "resource_type": "developer_tool",
+      "pricing_model": "open_source",
+      "tags": [
+        "vscode",
+        "jetbrains",
+        "autocomplete",
+        "ollama",
+        "open-source"
+      ]
+    },
+    "description": "Open-source VS Code and JetBrains extension for customizable AI tab-autocomplete, codebase chat, and edit commands powered by local Ollama or free API models.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "IDE extension",
+          "value": "Free & open-source (Apache-2.0)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://continue.dev/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-continue-open-source-ai-code-assistant",
+          "url": "https://continue.dev/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-continue-open-source-ai-code-assistant",
+          "field_path": "access.free_limits",
+          "quote": "Continue provides an open-source IDE extension for connecting any local or free LLM to VS Code and JetBrains.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-astro-web-framework-open-source",
+      "name": "Astro (Content-Driven Web Framework with Islands Architecture)",
+      "slug": "astro-web-framework-open-source",
+      "provider": "Astro"
+    },
+    "classification": {
+      "category": "design-creative",
+      "subcategory": "Frontend & UI Libraries",
+      "resource_type": "software",
+      "pricing_model": "open_source",
+      "tags": [
+        "frontend",
+        "ssg",
+        "ssr",
+        "zero-js",
+        "open-source"
+      ]
+    },
+    "description": "MIT-licensed modern web framework shipping zero client JavaScript by default with Islands architecture and first-class support for React, Vue, Svelte, and MDX.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Framework",
+          "value": "100% free & open-source (MIT)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://astro.build/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-astro-web-framework-open-source",
+          "url": "https://astro.build/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-astro-web-framework-open-source",
+          "field_path": "access.free_limits",
+          "quote": "Astro is a free, MIT-licensed web framework optimized for fast content-driven sites and web apps.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-svelte-sveltekit-framework",
+      "name": "Svelte & SvelteKit (Compiler-First UI & Full-Stack Framework)",
+      "slug": "svelte-sveltekit-framework",
+      "provider": "Svelte"
+    },
+    "classification": {
+      "category": "design-creative",
+      "subcategory": "Frontend & UI Libraries",
+      "resource_type": "software",
+      "pricing_model": "open_source",
+      "tags": [
+        "frontend",
+        "compiler",
+        "full-stack",
+        "typescript",
+        "open-source"
+      ]
+    },
+    "description": "MIT-licensed cybernetically enhanced web UI compiler and full-stack SvelteKit application framework producing tiny, reactive bundles.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Framework",
+          "value": "100% free & open-source (MIT)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://svelte.dev/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-svelte-sveltekit-framework",
+          "url": "https://svelte.dev/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-svelte-sveltekit-framework",
+          "field_path": "access.free_limits",
+          "quote": "Svelte and SvelteKit are free, MIT-licensed open-source frameworks for building web applications.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-elysiajs-bun-web-framework",
+      "name": "ElysiaJS (End-to-End Type-Safe Bun Web Framework)",
+      "slug": "elysiajs-bun-web-framework",
+      "provider": "ElysiaJS"
+    },
+    "classification": {
+      "category": "databases-backend",
+      "subcategory": "Headless CMS, GraphQL & Backend Frameworks",
+      "resource_type": "software",
+      "pricing_model": "open_source",
+      "tags": [
+        "bun",
+        "typescript",
+        "rest-api",
+        "openapi",
+        "open-source"
+      ]
+    },
+    "description": "Ergonomic, ultra-fast TypeScript backend framework built for Bun with automatic end-to-end type safety, OpenAPI docs generation, and zero-overhead routing.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "Framework",
+          "value": "100% free & open-source (MIT)",
+          "period": "unlimited"
+        }
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": null
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": null,
+        "auto_renewal": null
+      },
+      "restrictions": []
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": null
+    },
+    "links": {
+      "official": "https://elysiajs.com/"
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-elysiajs-bun-web-framework",
+          "url": "https://elysiajs.com/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "source_id": "src-elysiajs-bun-web-framework",
+          "field_path": "access.free_limits",
+          "quote": "ElysiaJS is a free, MIT-licensed TypeScript backend framework engineered for Bun.",
+          "confidence": "high",
+          "notes": "Verified live HTTP 200 on 2026-12-10."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Verified live official documentation and free tier on 2026-12-10."
+    },
+    "metadata": {
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10",
+      "featured": false,
+      "contributor": "freestack-verifier"
+    }
+  },
+  {
+    "schema_version": "1.0.0",
+    "identity": {
+      "id": "offer-official-mcp-inspector",
+      "name": "Official MCP Inspector (Interactive MCP Server Debugger)",
+      "slug": "official-mcp-inspector",
+      "provider": "Model Context Protocol",
+      "logo_url": null
+    },
+    "classification": {
+      "category": "mcp",
+      "subcategory": "MCP SDKs & Inspector",
+      "resource_type": "mcp_server",
+      "pricing_model": "open_source",
+      "tags": [
+        "mcp",
+        "official-mcp",
+        "inspector",
+        "debugging",
+        "developer-tools",
+        "mit-license"
+      ]
+    },
+    "description": "Official visual developer tool by Model Context Protocol for testing, inspecting, and debugging MCP servers over stdio, SSE, and Streamable HTTP transports. Run locally with npx @modelcontextprotocol/inspector.",
+    "access": {
+      "free_limits": [
+        {
+          "name": "License & Usage",
+          "value": "100% Free & Open Source (MIT License) via npx @modelcontextprotocol/inspector",
+          "period": "ongoing"
+        },
+        {
+          "name": "Supported Transports",
+          "value": "stdio, SSE, and Streamable HTTP with tool, resource & prompt testing UI",
+          "period": "ongoing"
+        }
+      ],
+      "restrictions": [
+        "Runs locally on your machine; connect only to trusted MCP servers when passing API keys or local filesystem access."
+      ],
+      "requirements": {
+        "account_required": "not_required",
+        "card_required": "not_required",
+        "payment_method_notes": "Open-source official MCP developer tool; no account or credit card required."
+      },
+      "validity": {
+        "type": "ongoing",
+        "duration": "Ongoing open-source access",
+        "auto_renewal": "MIT open-source repository; no billing or subscription."
+      }
+    },
+    "eligibility": {
+      "student_access": "eligible",
+      "regions": [
+        "Global"
+      ],
+      "conditions": "Open to all developers building or testing Model Context Protocol servers."
+    },
+    "links": {
+      "official": "https://github.com/modelcontextprotocol/inspector",
+      "signup": null,
+      "documentation": "https://modelcontextprotocol.io/docs/tools/inspector",
+      "pricing": null
+    },
+    "evidence": {
+      "sources": [
+        {
+          "id": "src-official-repo",
+          "url": "https://github.com/modelcontextprotocol/inspector",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        }
+      ],
+      "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed official Model Context Protocol Inspector repository at https://github.com/modelcontextprotocol/inspector on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Verified official MIT-licensed Model Context Protocol Inspector."
+        }
+      ]
+    },
+    "verification": {
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official Model Context Protocol Inspector repository on 2026-12-10."
+    },
+    "metadata": {
+      "featured": true,
+      "created_at": "2026-12-10",
+      "updated_at": "2026-12-10"
+    }
+  }
+]

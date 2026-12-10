@@ -12,13 +12,27 @@
     "subcategory": "CS Fundamentals",
     "resource_type": "course",
     "pricing_model": "free_learning_material",
-    "tags": ["Mathematics", "Linear Algebra", "Algorithms", "MIT", "University"]
+    "tags": [
+      "Mathematics",
+      "Linear Algebra",
+      "Algorithms",
+      "MIT",
+      "University"
+    ]
   },
   "description": "Full MIT university lecture videos, syllabi, exams, and problem sets for Linear Algebra (18.06), Algorithms (6.006), and Machine Learning math foundations.",
   "access": {
     "free_limits": [
-      { "name": "Undergraduate & graduate courses", "value": "2,500+ courses", "period": "unlimited" },
-      { "name": "Video lectures & exams", "value": "Free download", "period": "Creative Commons" }
+      {
+        "name": "Undergraduate & graduate courses",
+        "value": "2,500+ courses",
+        "period": "unlimited"
+      },
+      {
+        "name": "Video lectures & exams",
+        "value": "Free download",
+        "period": "Creative Commons"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to learners everywhere."
   },
   "links": {
@@ -48,7 +64,12 @@
   "learning": {
     "format": "video",
     "difficulty": "advanced",
-    "topics": ["Mathematics", "Linear Algebra", "Algorithms & Data Structures", "Computer Science"],
+    "topics": [
+      "Mathematics",
+      "Linear Algebra",
+      "Algorithms & Data Structures",
+      "Computer Science"
+    ],
     "language": "English"
   },
   "evidence": {
@@ -72,12 +93,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-01",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-09",
-    "updated_at": "2026-11-01",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

@@ -214,8 +214,8 @@ export default function App() {
       return;
     }
 
-    let title = 'FreeStack — 7,800+ Free Dev Tools, AI, MCP & APIs';
-    if (pathname === '/explore') title = 'Explore 7,800+ Free Dev Tools, AI & APIs | FreeStack';
+    let title = 'FreeStack — 8,400+ Free Dev Tools, AI, MCP & APIs';
+    if (pathname === '/explore') title = 'Explore 8,400+ Free Dev Tools, AI & APIs | FreeStack';
     else if (pathname === '/collections') title = 'Curated Free Developer Stacks & Guides | FreeStack';
     else if (pathname.startsWith('/collections/')) {
       const colSlug = pathname.replace('/collections/', '').replace(/\/$/, '');

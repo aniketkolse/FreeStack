@@ -12,13 +12,28 @@
     "subcategory": "Learning Roadmaps",
     "resource_type": "roadmap",
     "pricing_model": "freemium",
-    "tags": ["Roadmap", "Frontend", "Backend", "DevOps", "AI Engineer", "System Design"]
+    "tags": [
+      "Roadmap",
+      "Frontend",
+      "Backend",
+      "DevOps",
+      "AI Engineer",
+      "System Design"
+    ]
   },
   "description": "Community-driven interactive skill trees, study guides, and career roadmaps for frontend, backend, DevOps, AI engineering, and system design.",
   "access": {
     "free_limits": [
-      { "name": "Role & skill roadmaps", "value": "All public roadmaps", "period": "unlimited" },
-      { "name": "Progress tracking", "value": "Free account", "period": "ongoing" }
+      {
+        "name": "Role & skill roadmaps",
+        "value": "All public roadmaps",
+        "period": "unlimited"
+      },
+      {
+        "name": "Progress tracking",
+        "value": "Free account",
+        "period": "ongoing"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,19 +51,26 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to all developers and learners."
   },
   "links": {
     "official": "https://roadmap.sh",
     "signup": null,
-    "documentation": "https://roadmap.sh/roadmaps",
-    "pricing": "https://roadmap.sh/pricing"
+    "documentation": "https://roadmap.sh/roadmaps"
   },
   "learning": {
     "format": "roadmap",
     "difficulty": "all_levels",
-    "topics": ["Software Engineering", "Web Development", "DevOps", "AI & Machine Learning", "System Design"],
+    "topics": [
+      "Software Engineering",
+      "Web Development",
+      "DevOps",
+      "AI & Machine Learning",
+      "System Design"
+    ],
     "language": "English"
   },
   "evidence": {
@@ -72,12 +94,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-04",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-10",
-    "updated_at": "2026-11-04",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

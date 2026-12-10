@@ -12,14 +12,33 @@
     "subcategory": "Serverless Platforms",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["Hosting", "Serverless", "Edge", "CDN", "Static Sites", "No Card"]
+    "tags": [
+      "Hosting",
+      "Serverless",
+      "Edge",
+      "CDN",
+      "Static Sites",
+      "No Card"
+    ]
   },
   "description": "Global edge hosting for static sites, Next.js or React apps, and serverless Workers with unlimited static bandwidth.",
   "access": {
     "free_limits": [
-      { "name": "Static site bandwidth", "value": "Unlimited", "period": "monthly" },
-      { "name": "Workers requests", "value": 100000, "period": "per day" },
-      { "name": "Pages builds", "value": 500, "period": "per month" }
+      {
+        "name": "Static site bandwidth",
+        "value": "Unlimited",
+        "period": "monthly"
+      },
+      {
+        "name": "Workers requests",
+        "value": 100000,
+        "period": "per day"
+      },
+      {
+        "name": "Pages builds",
+        "value": 500,
+        "period": "per month"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -37,7 +56,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Available to individuals and teams; commercial static sites allowed on Pages."
   },
   "links": {
@@ -67,12 +88,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-01",
-    "updated_at": "2026-11-12",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

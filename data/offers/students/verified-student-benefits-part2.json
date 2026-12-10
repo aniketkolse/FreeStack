@@ -69,7 +69,7 @@
           "id": "src-cisco-netacad",
           "url": "https://www.netacad.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -84,12 +84,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -164,7 +164,7 @@
           "id": "src-fortinet-nse",
           "url": "https://training.fortinet.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -179,12 +179,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -259,7 +259,7 @@
           "id": "src-oracle-mylearn",
           "url": "https://education.oracle.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -274,12 +274,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -354,7 +354,7 @@
           "id": "src-mslearn-student",
           "url": "https://learn.microsoft.com/en-us/training/student-hub/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -369,12 +369,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -449,7 +449,7 @@
           "id": "src-redhat-academy",
           "url": "https://www.redhat.com/en/services/training/red-hat-academy",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -464,12 +464,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -544,7 +544,7 @@
           "id": "src-lf-training",
           "url": "https://training.linuxfoundation.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -559,12 +559,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -639,7 +639,7 @@
           "id": "src-paloalto-academy",
           "url": "https://www.paloaltonetworks.com/services/education/academy",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -654,12 +654,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -734,7 +734,7 @@
           "id": "src-juniper-openlearning",
           "url": "https://learningportal.juniper.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -749,12 +749,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -829,7 +829,7 @@
           "id": "src-comptia-student",
           "url": "https://www.comptia.org",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -844,12 +844,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -924,7 +924,7 @@
           "id": "src-ibm-skillsbuild",
           "url": "https://skillsbuild.org/students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -939,12 +939,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1019,7 +1019,7 @@
           "id": "src-kaggle-learn",
           "url": "https://www.kaggle.com/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1034,12 +1034,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1114,7 +1114,7 @@
           "id": "src-fem-students",
           "url": "https://frontendmasters.com/welcome/github-student-developers/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1129,12 +1129,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -1209,7 +1209,7 @@
           "id": "src-educative-students",
           "url": "https://www.educative.io/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1224,12 +1224,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1305,7 +1305,7 @@
           "id": "src-datacamp-pack",
           "url": "https://education.github.com/pack",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1320,12 +1320,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1400,7 +1400,7 @@
           "id": "src-scrimba-student",
           "url": "https://scrimba.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1415,12 +1415,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1495,7 +1495,7 @@
           "id": "src-codedex-students",
           "url": "https://www.codedex.io/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1510,12 +1510,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1590,7 +1590,7 @@
           "id": "src-interviewcake-students",
           "url": "https://www.interviewcake.com/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1605,12 +1605,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1685,7 +1685,7 @@
           "id": "src-gorails-students",
           "url": "https://gorails.com/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1700,12 +1700,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1780,7 +1780,7 @@
           "id": "src-symfonycasts-student",
           "url": "https://symfonycasts.com/github-student",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1795,12 +1795,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1875,7 +1875,7 @@
           "id": "src-hyperskill",
           "url": "https://hyperskill.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1890,12 +1890,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1971,7 +1971,7 @@
           "id": "src-exercism",
           "url": "https://exercism.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1986,12 +1986,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2066,7 +2066,7 @@
           "id": "src-sentry-edu",
           "url": "https://sentry.io/for/education/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2081,12 +2081,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2161,7 +2161,7 @@
           "id": "src-datadog-students",
           "url": "https://www.datadoghq.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2176,12 +2176,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2256,7 +2256,7 @@
           "id": "src-newrelic-students",
           "url": "https://newrelic.com/students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2271,12 +2271,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2351,7 +2351,7 @@
           "id": "src-browserstack-students",
           "url": "https://www.browserstack.com/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2366,12 +2366,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2446,7 +2446,7 @@
           "id": "src-lambdatest-students",
           "url": "https://www.lambdatest.com/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2461,12 +2461,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2541,7 +2541,7 @@
           "id": "src-stripe-students",
           "url": "https://stripe.com/docs",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2556,12 +2556,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2628,7 +2628,7 @@
       "official": "https://www.honeybadger.io",
       "signup": "https://education.github.com/pack",
       "documentation": "https://docs.honeybadger.io",
-      "pricing": "https://www.honeybadger.io/pricing/"
+      "pricing": "https://www.honeybadger.io/plans/"
     },
     "evidence": {
       "sources": [
@@ -2636,7 +2636,7 @@
           "id": "src-honeybadger-student",
           "url": "https://www.honeybadger.io",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2651,12 +2651,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2731,7 +2731,7 @@
           "id": "src-blackfire-students",
           "url": "https://www.blackfire.io/students/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2746,12 +2746,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2826,7 +2826,7 @@
           "id": "src-doppler-students",
           "url": "https://www.doppler.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2841,12 +2841,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2921,7 +2921,7 @@
           "id": "src-simpleanalytics-students",
           "url": "https://www.simpleanalytics.com/students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2936,12 +2936,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3016,7 +3016,7 @@
           "id": "src-testmail-students",
           "url": "https://testmail.app/github-students",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3031,12 +3031,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3111,7 +3111,7 @@
           "id": "src-zyte-students",
           "url": "https://www.zyte.com/scrapy-cloud/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3126,12 +3126,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3206,7 +3206,7 @@
           "id": "src-imgix-students",
           "url": "https://www.imgix.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3221,12 +3221,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3301,7 +3301,7 @@
           "id": "src-opencage-students",
           "url": "https://opencagedata.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3316,12 +3316,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3396,7 +3396,7 @@
           "id": "src-overleaf-uni",
           "url": "https://www.overleaf.com/for/universities",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3411,12 +3411,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3491,7 +3491,7 @@
           "id": "src-zotero",
           "url": "https://www.zotero.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3506,12 +3506,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3586,7 +3586,7 @@
           "id": "src-connectedpapers",
           "url": "https://www.connectedpapers.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3601,12 +3601,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3673,7 +3673,7 @@
       "official": "https://consensus.app",
       "signup": "https://consensus.app/search/",
       "documentation": "https://consensus.app",
-      "pricing": "https://consensus.app/home/pricing/"
+      "pricing": "https://consensus.app/pricing/"
     },
     "evidence": {
       "sources": [
@@ -3681,7 +3681,7 @@
           "id": "src-consensus",
           "url": "https://consensus.app",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3696,12 +3696,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3776,7 +3776,7 @@
           "id": "src-osf",
           "url": "https://osf.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3791,12 +3791,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3871,7 +3871,7 @@
           "id": "src-wolfram-edu",
           "url": "https://www.wolfram.com/education/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3886,12 +3886,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3966,7 +3966,7 @@
           "id": "src-qualtrics-free",
           "url": "https://www.qualtrics.com/free-account/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3981,12 +3981,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4061,7 +4061,7 @@
           "id": "src-gsoc",
           "url": "https://summerofcode.withgoogle.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4076,12 +4076,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4156,7 +4156,7 @@
           "id": "src-mlh-fellowship",
           "url": "https://fellowship.mlh.io",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4171,12 +4171,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4251,7 +4251,7 @@
           "id": "src-lfx-mentorship",
           "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4266,12 +4266,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4346,7 +4346,7 @@
           "id": "src-hackclub",
           "url": "https://hackclub.com",
           "source_type": "student_page",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4361,12 +4361,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4441,7 +4441,7 @@
           "id": "src-yc-startupschool",
           "url": "https://www.startupschool.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4456,12 +4456,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

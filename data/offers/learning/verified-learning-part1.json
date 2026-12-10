@@ -13,13 +13,28 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "freemium",
-      "tags": ["DSA", "Algorithms", "Interview Prep", "SQL", "Python", "No Card"]
+      "tags": [
+        "DSA",
+        "Algorithms",
+        "Interview Prep",
+        "SQL",
+        "Python",
+        "No Card"
+      ]
     },
     "description": "Industry-standard coding interview practice platform with 2,500+ free algorithm, data structure, database SQL, concurrency, and JavaScript problems plus Top Interview 150 study plans.",
     "access": {
       "free_limits": [
-        { "name": "Algorithm, SQL & Shell problems", "value": "2,500+ public problems", "period": "unlimited" },
-        { "name": "Top Interview 150 & LeetCode 75 study plans", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "Algorithm, SQL & Shell problems",
+          "value": "2,500+ public problems",
+          "period": "unlimited"
+        },
+        {
+          "name": "Top Interview 150 & LeetCode 75 study plans",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -37,7 +52,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers and students worldwide."
     },
     "links": {
@@ -49,7 +66,12 @@
     "learning": {
       "format": "practice",
       "difficulty": "all_levels",
-      "topics": ["Algorithms & Data Structures", "Interview Prep", "SQL", "Dynamic Programming"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "Interview Prep",
+        "SQL",
+        "Dynamic Programming"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -97,13 +119,28 @@
       "subcategory": "CS Fundamentals",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["Mathematics", "Linear Algebra", "Calculus", "Algorithms", "Cryptography", "No Card"]
+      "tags": [
+        "Mathematics",
+        "Linear Algebra",
+        "Calculus",
+        "Algorithms",
+        "Cryptography",
+        "No Card"
+      ]
     },
     "description": "100% free nonprofit interactive courses covering Algorithms (co-authored with Thomas Cormen), Cryptography, Intro to Python & SQL, Linear Algebra, Multivariable Calculus, and Statistics.",
     "access": {
       "free_limits": [
-        { "name": "Video lessons & interactive mastery exercises", "value": "100% free forever", "period": "unlimited" },
-        { "name": "Ads or paywalls", "value": 0, "period": "none" }
+        {
+          "name": "Video lessons & interactive mastery exercises",
+          "value": "100% free forever",
+          "period": "unlimited"
+        },
+        {
+          "name": "Ads or paywalls",
+          "value": 0,
+          "period": "none"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -121,7 +158,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to learners of all ages worldwide."
     },
     "links": {
@@ -133,7 +172,13 @@
     "learning": {
       "format": "course",
       "difficulty": "beginner",
-      "topics": ["Mathematics", "Linear Algebra", "Algorithms", "Computer Science", "Statistics"],
+      "topics": [
+        "Mathematics",
+        "Linear Algebra",
+        "Algorithms",
+        "Computer Science",
+        "Statistics"
+      ],
       "language": "English (50+ languages supported)"
     },
     "evidence": {
@@ -142,7 +187,7 @@
           "id": "src-khan-academy-computing-math",
           "url": "https://www.khanacademy.org/computing",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -157,12 +202,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -181,13 +226,28 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "tutorial",
       "pricing_model": "freemium",
-      "tags": ["HTML", "CSS", "JavaScript", "SQL", "Python", "Tutorials"]
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SQL",
+        "Python",
+        "Tutorials"
+      ]
     },
     "description": "Beginner-friendly reference tutorials and live 'Try it Yourself' browser code sandboxes for HTML, CSS, JavaScript, SQL, Python, React, TypeScript, PHP, C++, and Git.",
     "access": {
       "free_limits": [
-        { "name": "Interactive tutorials & references", "value": "All language tracks", "period": "unlimited" },
-        { "name": "Try-It-Yourself browser code editor", "value": "Free without login", "period": "unlimited" }
+        {
+          "name": "Interactive tutorials & references",
+          "value": "All language tracks",
+          "period": "unlimited"
+        },
+        {
+          "name": "Try-It-Yourself browser code editor",
+          "value": "Free without login",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -205,7 +265,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -217,7 +279,14 @@
     "learning": {
       "format": "tutorial",
       "difficulty": "beginner",
-      "topics": ["Web Development", "HTML", "CSS", "JavaScript", "SQL", "Python"],
+      "topics": [
+        "Web Development",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SQL",
+        "Python"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -226,7 +295,7 @@
           "id": "src-w3schools-web-tutorials",
           "url": "https://www.w3schools.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -241,12 +310,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -265,13 +334,28 @@
       "subcategory": "Programming Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["React", "Node.js", "TypeScript", "GraphQL", "Docker", "University Certificate"]
+      "tags": [
+        "React",
+        "Node.js",
+        "TypeScript",
+        "GraphQL",
+        "Docker",
+        "University Certificate"
+      ]
     },
     "description": "Deep-dive university course on modern web application development with React, Redux, Node.js, Express, MongoDB, GraphQL, TypeScript, React Native, CI/CD, Containers, and PostgreSQL — including free University of Helsinki certificates.",
     "access": {
       "free_limits": [
-        { "name": "All 14 full-stack course parts", "value": "100% free", "period": "unlimited" },
-        { "name": "Official University of Helsinki certificate", "value": "Free upon project submission", "period": "per module" }
+        {
+          "name": "All 14 full-stack course parts",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Official University of Helsinki certificate",
+          "value": "Free upon project submission",
+          "period": "per module"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -289,7 +373,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers and students globally."
     },
     "links": {
@@ -301,7 +387,14 @@
     "learning": {
       "format": "course",
       "difficulty": "intermediate",
-      "topics": ["Web Development", "React", "TypeScript", "Node.js", "GraphQL", "Docker"],
+      "topics": [
+        "Web Development",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "GraphQL",
+        "Docker"
+      ],
       "language": "English (Spanish, Chinese, Finnish, French available)"
     },
     "evidence": {
@@ -310,7 +403,7 @@
           "id": "src-full-stack-open-helsinki",
           "url": "https://fullstackopen.com/en/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -325,12 +418,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -349,13 +442,28 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["LLMs", "AI Agents", "RAG", "LangChain", "Prompt Engineering", "Andrew Ng"]
+      "tags": [
+        "LLMs",
+        "AI Agents",
+        "RAG",
+        "LangChain",
+        "Prompt Engineering",
+        "Andrew Ng"
+      ]
     },
     "description": "80+ hands-on 1-to-2-hour engineering courses created by Andrew Ng and AI pioneers (OpenAI, Anthropic, Meta, LangChain, LlamaIndex, CrewAI, Hugging Face) with free hosted Jupyter notebooks and API sandboxes.",
     "access": {
       "free_limits": [
-        { "name": "80+ Generative AI & Agent short courses", "value": "100% free", "period": "unlimited" },
-        { "name": "In-browser Jupyter notebooks with pre-loaded LLM API keys", "value": "Included free", "period": "during course" }
+        {
+          "name": "80+ Generative AI & Agent short courses",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "In-browser Jupyter notebooks with pre-loaded LLM API keys",
+          "value": "Included free",
+          "period": "during course"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -373,7 +481,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all engineers and learners."
     },
     "links": {
@@ -385,7 +495,13 @@
     "learning": {
       "format": "course",
       "difficulty": "intermediate",
-      "topics": ["AI & Machine Learning", "LLMs", "RAG", "AI Agents", "Python"],
+      "topics": [
+        "AI & Machine Learning",
+        "LLMs",
+        "RAG",
+        "AI Agents",
+        "Python"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -394,7 +510,7 @@
           "id": "src-deeplearning-ai-short-courses",
           "url": "https://www.deeplearning.ai/short-courses/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -409,12 +525,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -433,13 +549,28 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["Python", "Pandas", "Machine Learning", "SQL", "Deep Learning", "Certificates"]
+      "tags": [
+        "Python",
+        "Pandas",
+        "Machine Learning",
+        "SQL",
+        "Deep Learning",
+        "Certificates"
+      ]
     },
     "description": "Fast, hands-on micro-courses in Python, Pandas, Intro & Intermediate Machine Learning, Deep Learning, SQL, Computer Vision, Time Series, and Geospatial Analysis with free cloud GPU notebooks and completion certificates.",
     "access": {
       "free_limits": [
-        { "name": "18 interactive data science & ML courses", "value": "100% free", "period": "unlimited" },
-        { "name": "Verified Kaggle completion certificates", "value": "Free upon finishing exercises", "period": "per course" }
+        {
+          "name": "18 interactive data science & ML courses",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Verified Kaggle completion certificates",
+          "value": "Free upon finishing exercises",
+          "period": "per course"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -457,7 +588,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone globally."
     },
     "links": {
@@ -469,7 +602,13 @@
     "learning": {
       "format": "course",
       "difficulty": "beginner",
-      "topics": ["Data Science", "AI & Machine Learning", "Python", "SQL", "Deep Learning"],
+      "topics": [
+        "Data Science",
+        "AI & Machine Learning",
+        "Python",
+        "SQL",
+        "Deep Learning"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -478,7 +617,7 @@
           "id": "src-kaggle-learn-micro-courses",
           "url": "https://www.kaggle.com/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -493,12 +632,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -517,13 +656,27 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "tutorial",
       "pricing_model": "open_source",
-      "tags": ["JavaScript", "DOM", "Async", "Web APIs", "Open Source"]
+      "tags": [
+        "JavaScript",
+        "DOM",
+        "Async",
+        "Web APIs",
+        "Open Source"
+      ]
     },
     "description": "Comprehensive, open-source 3-part tutorial teaching modern JavaScript from fundamentals and closures to prototypes, async/await, DOM manipulation, events, and network requests.",
     "access": {
       "free_limits": [
-        { "name": "All 3 parts (Language, Browser DOM & Additional Articles)", "value": "100% free online", "period": "unlimited" },
-        { "name": "Interactive chapter tasks & solutions", "value": "Included", "period": "unlimited" }
+        {
+          "name": "All 3 parts (Language, Browser DOM & Additional Articles)",
+          "value": "100% free online",
+          "period": "unlimited"
+        },
+        {
+          "name": "Interactive chapter tasks & solutions",
+          "value": "Included",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -541,7 +694,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all readers."
     },
     "links": {
@@ -553,7 +708,11 @@
     "learning": {
       "format": "tutorial",
       "difficulty": "all_levels",
-      "topics": ["JavaScript", "Web Development", "Programming Languages"],
+      "topics": [
+        "JavaScript",
+        "Web Development",
+        "Programming Languages"
+      ],
       "language": "English (15+ community translations)"
     },
     "evidence": {
@@ -562,7 +721,7 @@
           "id": "src-javascript-info-modern-tutorial",
           "url": "https://javascript.info",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -577,12 +736,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -601,13 +760,27 @@
       "subcategory": "System Design, Architecture & Engineering Guides",
       "resource_type": "roadmap",
       "pricing_model": "open_source",
-      "tags": ["System Design", "Distributed Systems", "Architecture", "Interview Prep", "Anki Flashcards"]
+      "tags": [
+        "System Design",
+        "Distributed Systems",
+        "Architecture",
+        "Interview Prep",
+        "Anki Flashcards"
+      ]
     },
     "description": "One of GitHub's most-starred open-source repositories teaching how to design large-scale distributed systems — with architecture diagrams, scalability trade-offs, Anki flashcard decks, and real-world system design interview solutions.",
     "access": {
       "free_limits": [
-        { "name": "Full system design study guide & diagrams", "value": "100% open source", "period": "unlimited" },
-        { "name": "Downloadable Anki flashcard decks", "value": "Included free", "period": "unlimited" }
+        {
+          "name": "Full system design study guide & diagrams",
+          "value": "100% open source",
+          "period": "unlimited"
+        },
+        {
+          "name": "Downloadable Anki flashcard decks",
+          "value": "Included free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -625,7 +798,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -637,7 +812,12 @@
     "learning": {
       "format": "roadmap",
       "difficulty": "intermediate",
-      "topics": ["System Design", "Distributed Systems", "Software Engineering", "Interview Prep"],
+      "topics": [
+        "System Design",
+        "Distributed Systems",
+        "Software Engineering",
+        "Interview Prep"
+      ],
       "language": "English (15+ translations)"
     },
     "evidence": {
@@ -646,7 +826,7 @@
           "id": "src-system-design-primer-donne-martin",
           "url": "https://github.com/donnemartin/system-design-primer",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -661,12 +841,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -685,13 +865,27 @@
       "subcategory": "Interactive Visualizers, Math & CS Sandboxes",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["Linear Algebra", "Calculus", "Neural Networks", "Transformers", "Visual Math"]
+      "tags": [
+        "Linear Algebra",
+        "Calculus",
+        "Neural Networks",
+        "Transformers",
+        "Visual Math"
+      ]
     },
     "description": "Animated visual mathematics and deep learning lessons created with the open-source Manim engine — covering Essence of Linear Algebra, Essence of Calculus, Differential Equations, Neural Networks, and How LLMs & Attention Work.",
     "access": {
       "free_limits": [
-        { "name": "Full video courses & interactive web lessons", "value": "100% free & ad-free on 3blue1brown.com", "period": "unlimited" },
-        { "name": "Interactive quizzes & written notes", "value": "Included free", "period": "unlimited" }
+        {
+          "name": "Full video courses & interactive web lessons",
+          "value": "100% free & ad-free on 3blue1brown.com",
+          "period": "unlimited"
+        },
+        {
+          "name": "Interactive quizzes & written notes",
+          "value": "Included free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -709,7 +903,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all learners."
     },
     "links": {
@@ -721,7 +917,12 @@
     "learning": {
       "format": "video",
       "difficulty": "all_levels",
-      "topics": ["Mathematics", "Linear Algebra", "AI & Machine Learning", "Deep Learning"],
+      "topics": [
+        "Mathematics",
+        "Linear Algebra",
+        "AI & Machine Learning",
+        "Deep Learning"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -730,7 +931,7 @@
           "id": "src-3blue1brown-essence-math-ml",
           "url": "https://www.3blue1brown.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -745,12 +946,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -769,13 +970,28 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "open_source",
-      "tags": ["LLMs", "AI Agents", "Transformers", "Reinforcement Learning", "Computer Vision", "Certificates"]
+      "tags": [
+        "LLMs",
+        "AI Agents",
+        "Transformers",
+        "Reinforcement Learning",
+        "Computer Vision",
+        "Certificates"
+      ]
     },
     "description": "Official open-source AI engineering curriculum from Hugging Face offering 9 full courses — LLM Course, AI Agents Course, Deep RL Course, Computer Vision, Audio, Diffusion Models, ML for 3D, and Open-Source AI Cookbook — with free certificates.",
     "access": {
       "free_limits": [
-        { "name": "All 9 Hugging Face AI courses & notebooks", "value": "100% free & open source", "period": "unlimited" },
-        { "name": "Verified completion certificates", "value": "Free upon completing hands-on units", "period": "per course" }
+        {
+          "name": "All 9 Hugging Face AI courses & notebooks",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        },
+        {
+          "name": "Verified completion certificates",
+          "value": "Free upon completing hands-on units",
+          "period": "per course"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -793,7 +1009,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers and students."
     },
     "links": {
@@ -805,7 +1023,13 @@
     "learning": {
       "format": "course",
       "difficulty": "intermediate",
-      "topics": ["AI & Machine Learning", "LLMs", "AI Agents", "Deep Learning", "Python"],
+      "topics": [
+        "AI & Machine Learning",
+        "LLMs",
+        "AI Agents",
+        "Deep Learning",
+        "Python"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -814,7 +1038,7 @@
           "id": "src-huggingface-learn-ai-courses",
           "url": "https://huggingface.co/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -829,12 +1053,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -853,13 +1077,27 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["Deep Learning", "PyTorch", "Stable Diffusion", "Transformers", "No Ads"]
+      "tags": [
+        "Deep Learning",
+        "PyTorch",
+        "Stable Diffusion",
+        "Transformers",
+        "No Ads"
+      ]
     },
     "description": "Top-down, code-first deep learning curriculum by Jeremy Howard teaching how to train state-of-the-art vision, NLP, tabular, and diffusion models from scratch using PyTorch, fastai, and Hugging Face.",
     "access": {
       "free_limits": [
-        { "name": "Part 1 & Part 2 (Deep Learning Foundations to Stable Diffusion)", "value": "100% free", "period": "unlimited" },
-        { "name": "Full fastbook Jupyter notebooks on GitHub", "value": "Open source", "period": "unlimited" }
+        {
+          "name": "Part 1 & Part 2 (Deep Learning Foundations to Stable Diffusion)",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Full fastbook Jupyter notebooks on GitHub",
+          "value": "Open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -877,7 +1115,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to anyone with 1 year of coding experience."
     },
     "links": {
@@ -889,7 +1129,12 @@
     "learning": {
       "format": "course",
       "difficulty": "intermediate",
-      "topics": ["Deep Learning", "AI & Machine Learning", "Python", "PyTorch"],
+      "topics": [
+        "Deep Learning",
+        "AI & Machine Learning",
+        "Python",
+        "PyTorch"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -898,7 +1143,7 @@
           "id": "src-fast-ai-practical-deep-learning",
           "url": "https://course.fast.ai",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -913,12 +1158,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -937,13 +1182,27 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "documentation",
       "pricing_model": "open_source",
-      "tags": ["React", "Frontend", "Hooks", "JavaScript", "Interactive Sandboxes"]
+      "tags": [
+        "React",
+        "Frontend",
+        "Hooks",
+        "JavaScript",
+        "Interactive Sandboxes"
+      ]
     },
     "description": "Official modern React 19 documentation and interactive learning path featuring live CodeSandbox challenges, visual mental models for state/rendering/effects, and Server Components architecture.",
     "access": {
       "free_limits": [
-        { "name": "Interactive React curriculum & API reference", "value": "100% free", "period": "unlimited" },
-        { "name": "Embedded live React code challenges", "value": "Included in browser", "period": "unlimited" }
+        {
+          "name": "Interactive React curriculum & API reference",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Embedded live React code challenges",
+          "value": "Included in browser",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -961,7 +1220,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -973,7 +1234,12 @@
     "learning": {
       "format": "documentation",
       "difficulty": "all_levels",
-      "topics": ["React", "Web Development", "JavaScript", "Frontend"],
+      "topics": [
+        "React",
+        "Web Development",
+        "JavaScript",
+        "Frontend"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -982,7 +1248,7 @@
           "id": "src-react-dev-official-learn",
           "url": "https://react.dev/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -997,12 +1263,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1021,13 +1287,28 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Rust", "Go", "Python", "TypeScript", "C++", "Human Mentoring"]
+      "tags": [
+        "Rust",
+        "Go",
+        "Python",
+        "TypeScript",
+        "C++",
+        "Human Mentoring"
+      ]
     },
     "description": "100% free, open-source coding practice platform with 75+ programming language tracks, 7,000+ hands-on exercises, browser & CLI test runners, and free 1-on-1 code reviews from human mentors.",
     "access": {
       "free_limits": [
-        { "name": "75+ programming language tracks", "value": "100% free forever", "period": "unlimited" },
-        { "name": "1-on-1 human mentor code reviews", "value": "Included free", "period": "unlimited" }
+        {
+          "name": "75+ programming language tracks",
+          "value": "100% free forever",
+          "period": "unlimited"
+        },
+        {
+          "name": "1-on-1 human mentor code reviews",
+          "value": "Included free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -1045,7 +1326,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1057,7 +1340,13 @@
     "learning": {
       "format": "practice",
       "difficulty": "all_levels",
-      "topics": ["Programming Languages", "Rust", "Go", "Python", "Algorithms"],
+      "topics": [
+        "Programming Languages",
+        "Rust",
+        "Go",
+        "Python",
+        "Algorithms"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1066,7 +1355,7 @@
           "id": "src-exercism-mentored-coding-tracks",
           "url": "https://exercism.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1081,12 +1370,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1105,13 +1394,27 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Interview Prep", "SQL", "Python", "Java", "Skill Certificates"]
+      "tags": [
+        "Interview Prep",
+        "SQL",
+        "Python",
+        "Java",
+        "Skill Certificates"
+      ]
     },
     "description": "Free coding practice tracks in Algorithms, Data Structures, SQL, Python, Java, C++, Artificial Intelligence, Linux Shell, and Regex — plus free proctored HackerRank Skill & Role Certification exams.",
     "access": {
       "free_limits": [
-        { "name": "All developer practice domains & Interview Prep Kits", "value": "100% free", "period": "unlimited" },
-        { "name": "HackerRank Skill Certification tests (SQL, React, Python, Problem Solving)", "value": "Free", "period": "unlimited" }
+        {
+          "name": "All developer practice domains & Interview Prep Kits",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "HackerRank Skill Certification tests (SQL, React, Python, Problem Solving)",
+          "value": "Free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -1129,7 +1432,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers and students."
     },
     "links": {
@@ -1141,7 +1446,12 @@
     "learning": {
       "format": "practice",
       "difficulty": "all_levels",
-      "topics": ["Algorithms & Data Structures", "SQL", "Python", "Interview Prep"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "SQL",
+        "Python",
+        "Interview Prep"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1150,7 +1460,7 @@
           "id": "src-hackerrank-coding-interview-practice",
           "url": "https://www.hackerrank.com/domains",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1165,12 +1475,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1189,13 +1499,27 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Competitive Programming", "Algorithms", "C++", "Contests", "Data Structures"]
+      "tags": [
+        "Competitive Programming",
+        "Algorithms",
+        "C++",
+        "Contests",
+        "Data Structures"
+      ]
     },
     "description": "World's premier competitive programming platform hosting weekly rated algorithmic contests, a 9,000+ problem archive with editorials, and the free Codeforces EDU course on Suffix Arrays, Segment Trees, Two Pointers, and Binary Search.",
     "access": {
       "free_limits": [
-        { "name": "9,000+ algorithmic problems & live contests", "value": "100% free", "period": "unlimited" },
-        { "name": "Codeforces EDU interactive algorithm courses", "value": "Included free", "period": "unlimited" }
+        {
+          "name": "9,000+ algorithmic problems & live contests",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Codeforces EDU interactive algorithm courses",
+          "value": "Included free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1213,7 +1537,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all competitive programmers globally."
     },
     "links": {
@@ -1225,7 +1551,12 @@
     "learning": {
       "format": "challenge",
       "difficulty": "advanced",
-      "topics": ["Algorithms & Data Structures", "Competitive Programming", "C++", "Mathematics"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "Competitive Programming",
+        "C++",
+        "Mathematics"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1273,13 +1604,28 @@
       "subcategory": "System Design, Architecture & Engineering Guides",
       "resource_type": "documentation",
       "pricing_model": "freemium",
-      "tags": ["Design Patterns", "OOP", "Refactoring", "Clean Code", "TypeScript", "Python"]
+      "tags": [
+        "Design Patterns",
+        "OOP",
+        "Refactoring",
+        "Clean Code",
+        "TypeScript",
+        "Python"
+      ]
     },
     "description": "Illustrated reference guide to all 22 Gang of Four (GoF) Design Patterns and 60+ code smell refactoring techniques — with complete runnable code examples in Python, TypeScript, Go, Rust, Java, C#, C++, PHP, and Ruby.",
     "access": {
       "free_limits": [
-        { "name": "All 22 Design Patterns & code examples in 10 languages", "value": "100% free online", "period": "unlimited" },
-        { "name": "Code Smells & Refactoring techniques catalog", "value": "100% free online", "period": "unlimited" }
+        {
+          "name": "All 22 Design Patterns & code examples in 10 languages",
+          "value": "100% free online",
+          "period": "unlimited"
+        },
+        {
+          "name": "Code Smells & Refactoring techniques catalog",
+          "value": "100% free online",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1297,7 +1643,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all software engineers."
     },
     "links": {
@@ -1309,7 +1657,11 @@
     "learning": {
       "format": "documentation",
       "difficulty": "intermediate",
-      "topics": ["Software Engineering", "System Design", "Programming Languages"],
+      "topics": [
+        "Software Engineering",
+        "System Design",
+        "Programming Languages"
+      ],
       "language": "English (8 languages available)"
     },
     "evidence": {
@@ -1333,12 +1685,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1357,12 +1709,22 @@
       "subcategory": "E-books & Docs",
       "resource_type": "book",
       "pricing_model": "open_source",
-      "tags": ["Rust", "Systems Programming", "Memory Safety", "Concurrency", "Book"]
+      "tags": [
+        "Rust",
+        "Systems Programming",
+        "Memory Safety",
+        "Concurrency",
+        "Book"
+      ]
     },
     "description": "Affectionately known as 'The Book', the official open-source textbook teaching Rust ownership, borrowing, lifetimes, traits, generics, fearless concurrency, async/await, and building a multithreaded web server.",
     "access": {
       "free_limits": [
-        { "name": "All 21 chapters with runnable Rust Playground snippets", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "All 21 chapters with runnable Rust Playground snippets",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1380,7 +1742,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1392,7 +1756,11 @@
     "learning": {
       "format": "book",
       "difficulty": "intermediate",
-      "topics": ["Rust", "Systems Programming", "Programming Languages"],
+      "topics": [
+        "Rust",
+        "Systems Programming",
+        "Programming Languages"
+      ],
       "language": "English (20+ community translations)"
     },
     "evidence": {
@@ -1401,7 +1769,7 @@
           "id": "src-rust-book-official-doc",
           "url": "https://doc.rust-lang.org/book/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1416,12 +1784,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1440,12 +1808,22 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["Machine Learning", "Neural Networks", "LLMs", "Embeddings", "Colab Notebooks"]
+      "tags": [
+        "Machine Learning",
+        "Neural Networks",
+        "LLMs",
+        "Embeddings",
+        "Colab Notebooks"
+      ]
     },
     "description": "Google's fast-paced, practical introduction to machine learning featuring interactive visualizations, video lectures from Google researchers, and hands-on Colab exercises covering Linear Regression, Classification, Neural Networks, Embeddings, and Large Language Models.",
     "access": {
       "free_limits": [
-        { "name": "15+ modules, interactive visualizers & Colab notebooks", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "15+ modules, interactive visualizers & Colab notebooks",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1463,7 +1841,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1475,7 +1855,12 @@
     "learning": {
       "format": "course",
       "difficulty": "beginner",
-      "topics": ["AI & Machine Learning", "Deep Learning", "LLMs", "Python"],
+      "topics": [
+        "AI & Machine Learning",
+        "Deep Learning",
+        "LLMs",
+        "Python"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1484,7 +1869,7 @@
           "id": "src-google-machine-learning-crash-course",
           "url": "https://developers.google.com/machine-learning/crash-course",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1499,12 +1884,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1523,12 +1908,23 @@
       "subcategory": "Programming Courses",
       "resource_type": "course",
       "pricing_model": "completely_free",
-      "tags": ["HTML", "CSS", "Web Performance", "Accessibility", "PWA", "JavaScript"]
+      "tags": [
+        "HTML",
+        "CSS",
+        "Web Performance",
+        "Accessibility",
+        "PWA",
+        "JavaScript"
+      ]
     },
     "description": "In-depth structured courses written by Google Chrome engineers and web standards experts — including Learn HTML, Learn CSS, Learn JavaScript, Learn Performance (Core Web Vitals), Learn Accessibility, Learn Responsive Design, and Learn Testing.",
     "access": {
       "free_limits": [
-        { "name": "10+ complete web engineering courses", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "10+ complete web engineering courses",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1546,7 +1942,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all web developers."
     },
     "links": {
@@ -1558,7 +1956,13 @@
     "learning": {
       "format": "course",
       "difficulty": "all_levels",
-      "topics": ["Web Development", "CSS", "HTML", "JavaScript", "Accessibility"],
+      "topics": [
+        "Web Development",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Accessibility"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1567,7 +1971,7 @@
           "id": "src-web-dev-google-chrome-learn",
           "url": "https://web.dev/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1582,12 +1986,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1606,13 +2010,27 @@
       "subcategory": "Cloud, DevOps, Linux & Security Training",
       "resource_type": "course",
       "pricing_model": "freemium",
-      "tags": ["AWS", "Cloud Computing", "DevOps", "Serverless", "Solutions Architect"]
+      "tags": [
+        "AWS",
+        "Cloud Computing",
+        "DevOps",
+        "Serverless",
+        "Solutions Architect"
+      ]
     },
     "description": "Amazon's official learning center featuring 600+ free on-demand digital courses, AWS Cloud Quest: Cloud Practitioner 3D role-playing game, and official certification exam prep question sets.",
     "access": {
       "free_limits": [
-        { "name": "600+ digital AWS & Generative AI courses", "value": "Free tier included", "period": "unlimited" },
-        { "name": "AWS Cloud Quest: Cloud Practitioner game", "value": "Free", "period": "unlimited" }
+        {
+          "name": "600+ digital AWS & Generative AI courses",
+          "value": "Free tier included",
+          "period": "unlimited"
+        },
+        {
+          "name": "AWS Cloud Quest: Cloud Practitioner game",
+          "value": "Free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -1630,7 +2048,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all learners worldwide."
     },
     "links": {
@@ -1642,7 +2062,12 @@
     "learning": {
       "format": "course",
       "difficulty": "all_levels",
-      "topics": ["Cloud Computing", "DevOps", "AI & Machine Learning", "System Design"],
+      "topics": [
+        "Cloud Computing",
+        "DevOps",
+        "AI & Machine Learning",
+        "System Design"
+      ],
       "language": "English (16 languages available)"
     },
     "evidence": {
@@ -1651,7 +2076,7 @@
           "id": "src-aws-skill-builder-free-courses",
           "url": "https://explore.skillbuilder.aws/learn",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1666,12 +2091,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1690,12 +2115,23 @@
       "subcategory": "CS Fundamentals",
       "resource_type": "course",
       "pricing_model": "open_source",
-      "tags": ["Linux Shell", "Vim", "Git", "Debugging", "Command Line", "MIT"]
+      "tags": [
+        "Linux Shell",
+        "Vim",
+        "Git",
+        "Debugging",
+        "Command Line",
+        "MIT"
+      ]
     },
     "description": "MIT CSAIL's famous 11-lecture course teaching practical mastery of the command-line shell, Vim editors, data wrangling (awk/sed/jq), Git internals, debugging & profiling, metaprogramming, and cryptography.",
     "access": {
       "free_limits": [
-        { "name": "All 11 HD video lectures, lecture notes & hands-on exercises", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "All 11 HD video lectures, lecture notes & hands-on exercises",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1713,7 +2149,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1725,7 +2163,12 @@
     "learning": {
       "format": "video",
       "difficulty": "intermediate",
-      "topics": ["Computer Science", "Linux", "Git", "DevOps"],
+      "topics": [
+        "Computer Science",
+        "Linux",
+        "Git",
+        "DevOps"
+      ],
       "language": "English (14 community translations)"
     },
     "evidence": {
@@ -1734,7 +2177,7 @@
           "id": "src-missing-semester-mit-cs",
           "url": "https://missing.csail.mit.edu",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1749,12 +2192,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1773,13 +2216,27 @@
       "subcategory": "Learning Roadmaps",
       "resource_type": "roadmap",
       "pricing_model": "open_source",
-      "tags": ["CS Degree Curriculum", "MIT", "Stanford", "Self-Taught", "Open Source"]
+      "tags": [
+        "CS Degree Curriculum",
+        "MIT",
+        "Stanford",
+        "Self-Taught",
+        "Open Source"
+      ]
     },
     "description": "Complete, self-paced undergraduate Computer Science degree curriculum built entirely from free online courses by Harvard, MIT, Princeton, and Stanford — following ACM/IEEE CS curricular guidelines.",
     "access": {
       "free_limits": [
-        { "name": "Full CS, Data Science, Math & Bioinformatics curricula", "value": "100% open source", "period": "unlimited" },
-        { "name": "Active Discord study cohorts", "value": "Free", "period": "ongoing" }
+        {
+          "name": "Full CS, Data Science, Math & Bioinformatics curricula",
+          "value": "100% open source",
+          "period": "unlimited"
+        },
+        {
+          "name": "Active Discord study cohorts",
+          "value": "Free",
+          "period": "ongoing"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1797,7 +2254,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to self-taught learners worldwide."
     },
     "links": {
@@ -1809,7 +2268,12 @@
     "learning": {
       "format": "roadmap",
       "difficulty": "all_levels",
-      "topics": ["Computer Science", "Algorithms & Data Structures", "Mathematics", "Systems Programming"],
+      "topics": [
+        "Computer Science",
+        "Algorithms & Data Structures",
+        "Mathematics",
+        "Systems Programming"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1818,7 +2282,7 @@
           "id": "src-oss-university-computer-science",
           "url": "https://cs.ossu.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1833,12 +2297,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1857,12 +2321,22 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "free_learning_material",
-      "tags": ["Machine Learning", "Stanford", "Linear Algebra", "Deep Learning", "Lecture Notes"]
+      "tags": [
+        "Machine Learning",
+        "Stanford",
+        "Linear Algebra",
+        "Deep Learning",
+        "Lecture Notes"
+      ]
     },
     "description": "Stanford University's flagship graduate Machine Learning course featuring comprehensive LaTeX lecture notes (200+ pages), mathematical derivations, cheat sheets, problem sets, and full video lectures.",
     "access": {
       "free_limits": [
-        { "name": "Full CS229 lecture notes PDF, cheat sheets & syllabi", "value": "100% free download", "period": "unlimited" }
+        {
+          "name": "Full CS229 lecture notes PDF, cheat sheets & syllabi",
+          "value": "100% free download",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1880,7 +2354,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1892,7 +2368,12 @@
     "learning": {
       "format": "course",
       "difficulty": "advanced",
-      "topics": ["AI & Machine Learning", "Mathematics", "Deep Learning", "Statistics"],
+      "topics": [
+        "AI & Machine Learning",
+        "Mathematics",
+        "Deep Learning",
+        "Statistics"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1901,7 +2382,7 @@
           "id": "src-stanford-cs229-machine-learning",
           "url": "https://cs229.stanford.edu",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1916,12 +2397,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1940,12 +2421,22 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "free_learning_material",
-      "tags": ["Computer Vision", "CNNs", "Vision Transformers", "PyTorch", "Stanford"]
+      "tags": [
+        "Computer Vision",
+        "CNNs",
+        "Vision Transformers",
+        "PyTorch",
+        "Stanford"
+      ]
     },
     "description": "Stanford's renowned deep learning course covering backpropagation, Convolutional Neural Networks (CNNs), Vision Transformers (ViT), object detection, segmentation, diffusion models, and Python/PyTorch assignments.",
     "access": {
       "free_limits": [
-        { "name": "Interactive course notes, slides & Colab assignments", "value": "100% free online", "period": "unlimited" }
+        {
+          "name": "Interactive course notes, slides & Colab assignments",
+          "value": "100% free online",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1963,7 +2454,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all learners."
     },
     "links": {
@@ -1975,7 +2468,12 @@
     "learning": {
       "format": "course",
       "difficulty": "advanced",
-      "topics": ["Deep Learning", "AI & Machine Learning", "Python", "Computer Vision"],
+      "topics": [
+        "Deep Learning",
+        "AI & Machine Learning",
+        "Python",
+        "Computer Vision"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -1984,7 +2482,7 @@
           "id": "src-stanford-cs231n-deep-learning-vision",
           "url": "https://cs231n.stanford.edu",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1999,12 +2497,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2023,12 +2521,22 @@
       "subcategory": "AI, Machine Learning & Data Science Courses",
       "resource_type": "course",
       "pricing_model": "open_source",
-      "tags": ["LLMs", "GPT from Scratch", "Backpropagation", "Tokenizers", "PyTorch"]
+      "tags": [
+        "LLMs",
+        "GPT from Scratch",
+        "Backpropagation",
+        "Tokenizers",
+        "PyTorch"
+      ]
     },
     "description": "Hands-on video and Jupyter notebook series by Andrej Karpathy building backpropagation (micrograd), character-level language models (makemore), BatchNorm, WaveNet, GPT-2 from scratch, and Byte-Pair Encoding tokenizers (minbpe).",
     "access": {
       "free_limits": [
-        { "name": "All 10+ multi-hour coding lectures & GitHub repos", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "All 10+ multi-hour coding lectures & GitHub repos",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2046,7 +2554,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -2058,7 +2568,12 @@
     "learning": {
       "format": "video",
       "difficulty": "intermediate",
-      "topics": ["LLMs", "Deep Learning", "AI & Machine Learning", "Python"],
+      "topics": [
+        "LLMs",
+        "Deep Learning",
+        "AI & Machine Learning",
+        "Python"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2067,7 +2582,7 @@
           "id": "src-karpathy-neural-networks-zero-to-hero",
           "url": "https://karpathy.ai/zero-to-hero.html",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2082,12 +2597,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2106,13 +2621,28 @@
       "subcategory": "Programming Courses",
       "resource_type": "course",
       "pricing_model": "freemium",
-      "tags": ["React", "JavaScript", "TypeScript", "HTML & CSS", "Tailwind CSS", "Interactive Screencasts"]
+      "tags": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML & CSS",
+        "Tailwind CSS",
+        "Interactive Screencasts"
+      ]
     },
     "description": "60+ free interactive coding courses using Scrimba's pause-and-edit screencast player — including Learn React (Bob Ziroll), Learn JavaScript, Learn TypeScript, Learn HTML & CSS, and Learn Tailwind CSS.",
     "access": {
       "free_limits": [
-        { "name": "60+ full interactive courses (React, JS, TS, Python, HTML/CSS)", "value": "Free tier", "period": "unlimited" },
-        { "name": "Interactive pause-and-edit code screencasts", "value": "Included", "period": "unlimited" }
+        {
+          "name": "60+ full interactive courses (React, JS, TS, Python, HTML/CSS)",
+          "value": "Free tier",
+          "period": "unlimited"
+        },
+        {
+          "name": "Interactive pause-and-edit code screencasts",
+          "value": "Included",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -2130,7 +2660,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all learners."
     },
     "links": {
@@ -2142,7 +2674,13 @@
     "learning": {
       "format": "course",
       "difficulty": "beginner",
-      "topics": ["React", "JavaScript", "Web Development", "TypeScript", "CSS"],
+      "topics": [
+        "React",
+        "JavaScript",
+        "Web Development",
+        "TypeScript",
+        "CSS"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2151,7 +2689,7 @@
           "id": "src-scrimba-free-interactive-coding",
           "url": "https://scrimba.com/courses",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2166,12 +2704,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2190,13 +2728,26 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "freemium",
-      "tags": ["Coding Kata", "Algorithms", "55+ Languages", "Community Solutions"]
+      "tags": [
+        "Coding Kata",
+        "Algorithms",
+        "55+ Languages",
+        "Community Solutions"
+      ]
     },
     "description": "Martial-arts-themed coding challenge platform where developers solve community-authored 'kata' ranked from 8 kyu to 1 dan across 55+ programming languages and compare idiomatic one-liners after solving.",
     "access": {
       "free_limits": [
-        { "name": "10,000+ community coding kata in 55+ languages", "value": "Free", "period": "unlimited" },
-        { "name": "Side-by-side community solution comparison", "value": "Included", "period": "after each solve" }
+        {
+          "name": "10,000+ community coding kata in 55+ languages",
+          "value": "Free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Side-by-side community solution comparison",
+          "value": "Included",
+          "period": "after each solve"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -2214,7 +2765,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -2226,7 +2779,12 @@
     "learning": {
       "format": "practice",
       "difficulty": "all_levels",
-      "topics": ["Algorithms & Data Structures", "Programming Languages", "Python", "JavaScript"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "Programming Languages",
+        "Python",
+        "JavaScript"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2235,7 +2793,7 @@
           "id": "src-codewars-coding-kata-dojo",
           "url": "https://www.codewars.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2250,12 +2808,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2274,13 +2832,26 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "documentation",
       "pricing_model": "open_source",
-      "tags": ["Documentation", "Offline PWA", "API Reference", "Keyboard Shortcuts"]
+      "tags": [
+        "Documentation",
+        "Offline PWA",
+        "API Reference",
+        "Keyboard Shortcuts"
+      ]
     },
     "description": "Fast, open-source documentation browser combining 500+ official API references (React, Python, TypeScript, Go, Rust, Kubernetes, PostgreSQL, Linux man pages, C++) in one instant-search, offline-capable web app.",
     "access": {
       "free_limits": [
-        { "name": "500+ programming language & framework docs", "value": "100% free & open source", "period": "unlimited" },
-        { "name": "Offline IndexedDB caching & fuzzy keyboard search", "value": "Included", "period": "unlimited" }
+        {
+          "name": "500+ programming language & framework docs",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        },
+        {
+          "name": "Offline IndexedDB caching & fuzzy keyboard search",
+          "value": "Included",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2298,7 +2869,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -2310,7 +2883,11 @@
     "learning": {
       "format": "documentation",
       "difficulty": "all_levels",
-      "topics": ["Programming Languages", "Web Development", "Software Engineering"],
+      "topics": [
+        "Programming Languages",
+        "Web Development",
+        "Software Engineering"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2319,7 +2896,7 @@
           "id": "src-devdocs-io-offline-api-docs",
           "url": "https://devdocs.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2334,12 +2911,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2358,12 +2935,22 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "documentation",
       "pricing_model": "open_source",
-      "tags": ["Python", "Standard Library", "Data Structures", "OOP", "Official Docs"]
+      "tags": [
+        "Python",
+        "Standard Library",
+        "Data Structures",
+        "OOP",
+        "Official Docs"
+      ]
     },
     "description": "Guido van Rossum and the Python core team's authoritative 16-chapter tutorial introducing Python control flow, data structures, modules, classes, iterators, generators, virtual environments, and standard library batteries.",
     "access": {
       "free_limits": [
-        { "name": "Official tutorial, language reference & downloadable HTML/PDF/EPUB", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "Official tutorial, language reference & downloadable HTML/PDF/EPUB",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2381,7 +2968,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -2393,7 +2982,11 @@
     "learning": {
       "format": "documentation",
       "difficulty": "beginner",
-      "topics": ["Python", "Programming Languages", "Software Engineering"],
+      "topics": [
+        "Python",
+        "Programming Languages",
+        "Software Engineering"
+      ],
       "language": "English (10+ official translations)"
     },
     "evidence": {
@@ -2402,7 +2995,7 @@
           "id": "src-python-official-tutorial-docs",
           "url": "https://docs.python.org/3/tutorial/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2417,12 +3010,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2441,13 +3034,27 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "tutorial",
       "pricing_model": "open_source",
-      "tags": ["Go", "Golang", "Concurrency", "Goroutines", "Interactive Sandbox"]
+      "tags": [
+        "Go",
+        "Golang",
+        "Concurrency",
+        "Goroutines",
+        "Interactive Sandbox"
+      ]
     },
     "description": "Official interactive browser tour of the Go programming language featuring live code compilation, Goroutines and Channels exercises, Generics, Interfaces, and the companion 'Effective Go' best-practices guide.",
     "access": {
       "free_limits": [
-        { "name": "Interactive Go Tour & cloud compiler sandbox", "value": "100% free", "period": "unlimited" },
-        { "name": "Effective Go & Go documentation", "value": "Open source", "period": "unlimited" }
+        {
+          "name": "Interactive Go Tour & cloud compiler sandbox",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Effective Go & Go documentation",
+          "value": "Open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2465,7 +3072,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -2477,7 +3086,11 @@
     "learning": {
       "format": "tutorial",
       "difficulty": "beginner",
-      "topics": ["Go", "Programming Languages", "Systems Programming"],
+      "topics": [
+        "Go",
+        "Programming Languages",
+        "Systems Programming"
+      ],
       "language": "English (20+ translations)"
     },
     "evidence": {
@@ -2486,7 +3099,7 @@
           "id": "src-go-tour-interactive-golang",
           "url": "https://go.dev/tour/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2501,12 +3114,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2525,12 +3138,22 @@
       "subcategory": "Documentation & Tutorials",
       "resource_type": "documentation",
       "pricing_model": "open_source",
-      "tags": ["TypeScript", "JavaScript", "Type System", "Generics", "Playground"]
+      "tags": [
+        "TypeScript",
+        "JavaScript",
+        "Type System",
+        "Generics",
+        "Playground"
+      ]
     },
     "description": "Microsoft's comprehensive guide to TypeScript type narrowing, generics, conditional and mapped types, utility types, declaration files, and tsconfig options — paired with an interactive browser compiler playground.",
     "access": {
       "free_limits": [
-        { "name": "Full TypeScript Handbook & interactive TS Playground", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "Full TypeScript Handbook & interactive TS Playground",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2548,7 +3171,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -2560,7 +3185,11 @@
     "learning": {
       "format": "documentation",
       "difficulty": "all_levels",
-      "topics": ["TypeScript", "JavaScript", "Web Development"],
+      "topics": [
+        "TypeScript",
+        "JavaScript",
+        "Web Development"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2569,7 +3198,7 @@
           "id": "src-typescript-handbook-official",
           "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2584,12 +3213,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2608,12 +3237,22 @@
       "subcategory": "E-books & Docs",
       "resource_type": "book",
       "pricing_model": "free_learning_material",
-      "tags": ["Python", "Automation", "Web Scraping", "Excel & PDFs", "Free Book"]
+      "tags": [
+        "Python",
+        "Automation",
+        "Web Scraping",
+        "Excel & PDFs",
+        "Free Book"
+      ]
     },
     "description": "Bestselling practical Python book by Al Sweigart available 100% free to read online under Creative Commons — teaching Python basics, regex, web scraping, Excel/Google Sheets, PDFs, CSVs, and GUI automation.",
     "access": {
       "free_limits": [
-        { "name": "All 20 chapters of Automate the Boring Stuff & 8 companion Python books", "value": "100% free online", "period": "unlimited" }
+        {
+          "name": "All 20 chapters of Automate the Boring Stuff & 8 companion Python books",
+          "value": "100% free online",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2631,7 +3270,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all readers."
     },
     "links": {
@@ -2643,7 +3284,11 @@
     "learning": {
       "format": "book",
       "difficulty": "beginner",
-      "topics": ["Python", "Programming Languages", "Software Engineering"],
+      "topics": [
+        "Python",
+        "Programming Languages",
+        "Software Engineering"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2652,7 +3297,7 @@
           "id": "src-automate-the-boring-stuff-python",
           "url": "https://automatetheboringstuff.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2667,12 +3312,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2691,12 +3336,23 @@
       "subcategory": "E-books & Docs",
       "resource_type": "book",
       "pricing_model": "open_source",
-      "tags": ["JavaScript", "Closures", "Prototypes", "Types & Grammar", "Async", "Book Series"]
+      "tags": [
+        "JavaScript",
+        "Closures",
+        "Prototypes",
+        "Types & Grammar",
+        "Async",
+        "Book Series"
+      ]
     },
     "description": "Kyle Simpson's deep-dive 6-book open-source series exploring core JavaScript mechanics: Get Started, Scope & Closures, Objects & Classes, Types & Grammar, Sync & Async, and ES.Next & Beyond.",
     "access": {
       "free_limits": [
-        { "name": "All 6 books (1st & 2nd Editions) on GitHub", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "All 6 books (1st & 2nd Editions) on GitHub",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2714,7 +3370,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -2726,7 +3384,11 @@
     "learning": {
       "format": "book",
       "difficulty": "advanced",
-      "topics": ["JavaScript", "Programming Languages", "Web Development"],
+      "topics": [
+        "JavaScript",
+        "Programming Languages",
+        "Web Development"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2735,7 +3397,7 @@
           "id": "src-you-dont-know-js-yet-book",
           "url": "https://github.com/getify/You-Dont-Know-JS",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2750,12 +3412,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2774,12 +3436,22 @@
       "subcategory": "E-books & Docs",
       "resource_type": "book",
       "pricing_model": "open_source",
-      "tags": ["Git", "Version Control", "Git Internals", "Branching", "Free PDF & EPUB"]
+      "tags": [
+        "Git",
+        "Version Control",
+        "Git Internals",
+        "Branching",
+        "Free PDF & EPUB"
+      ]
     },
     "description": "The official 500-page reference book on Git — covering branching, rebasing, distributed workflows, Git hooks, submodules, and plumbing/porcelain Git internals — downloadable free in PDF, EPUB, and HTML.",
     "access": {
       "free_limits": [
-        { "name": "Full 500-page book in HTML, PDF & EPUB", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "Full 500-page book in HTML, PDF & EPUB",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2797,7 +3469,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -2809,7 +3483,11 @@
     "learning": {
       "format": "book",
       "difficulty": "all_levels",
-      "topics": ["Git", "Software Engineering", "DevOps"],
+      "topics": [
+        "Git",
+        "Software Engineering",
+        "DevOps"
+      ],
       "language": "English (20+ translations)"
     },
     "evidence": {
@@ -2818,7 +3496,7 @@
           "id": "src-pro-git-book-scott-chacon",
           "url": "https://git-scm.com/book/en/v2",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2833,12 +3511,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2857,12 +3535,22 @@
       "subcategory": "System Design, Architecture & Engineering Guides",
       "resource_type": "book",
       "pricing_model": "free_learning_material",
-      "tags": ["SRE", "DevOps", "Distributed Systems", "Security", "O'Reilly Books"]
+      "tags": [
+        "SRE",
+        "DevOps",
+        "Distributed Systems",
+        "Security",
+        "O'Reilly Books"
+      ]
     },
     "description": "Four complete O'Reilly books published free online by Google: 'Site Reliability Engineering', 'The Site Reliability Workbook', 'Building Secure and Reliable Systems', and 'Seeking SRE'.",
     "access": {
       "free_limits": [
-        { "name": "All 4 full-length O'Reilly SRE & Security books", "value": "100% free online", "period": "unlimited" }
+        {
+          "name": "All 4 full-length O'Reilly SRE & Security books",
+          "value": "100% free online",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2880,7 +3568,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all engineers."
     },
     "links": {
@@ -2892,7 +3582,12 @@
     "learning": {
       "format": "book",
       "difficulty": "advanced",
-      "topics": ["DevOps", "System Design", "Distributed Systems", "Cloud Computing"],
+      "topics": [
+        "DevOps",
+        "System Design",
+        "Distributed Systems",
+        "Cloud Computing"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2901,7 +3596,7 @@
           "id": "src-google-sre-books-free",
           "url": "https://sre.google/books/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2916,12 +3611,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2940,12 +3635,23 @@
       "subcategory": "Cloud, DevOps, Linux & Security Training",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Linux", "SSH", "Cybersecurity", "CTF", "Bandit", "Web Security"]
+      "tags": [
+        "Linux",
+        "SSH",
+        "Cybersecurity",
+        "CTF",
+        "Bandit",
+        "Web Security"
+      ]
     },
     "description": "Hands-on SSH wargames teaching Linux command-line mastery (Bandit: 34 levels), server-side web security (Natas), cryptography (Krypton), and binary exploitation (Narnia, Leviathan) on live remote servers.",
     "access": {
       "free_limits": [
-        { "name": "12+ multi-level SSH & web security wargames", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "12+ multi-level SSH & web security wargames",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -2963,7 +3669,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -2975,7 +3683,11 @@
     "learning": {
       "format": "challenge",
       "difficulty": "beginner",
-      "topics": ["Linux", "Security", "Computer Science"],
+      "topics": [
+        "Linux",
+        "Security",
+        "Computer Science"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -2984,7 +3696,7 @@
           "id": "src-overthewire-wargames-linux-security",
           "url": "https://overthewire.org/wargames/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2999,12 +3711,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3023,13 +3735,26 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Algorithms", "Puzzles", "Any Language", "Problem Solving"]
+      "tags": [
+        "Algorithms",
+        "Puzzles",
+        "Any Language",
+        "Problem Solving"
+      ]
     },
     "description": "Beloved annual calendar of two-part algorithmic programming puzzles solvable in any programming language — with complete permanent access to all past years' 500+ stars of challenges (2015–present).",
     "access": {
       "free_limits": [
-        { "name": "All past & current years (250+ two-part puzzles)", "value": "100% free", "period": "unlimited" },
-        { "name": "Private leaderboards for study groups", "value": "Included free", "period": "unlimited" }
+        {
+          "name": "All past & current years (250+ two-part puzzles)",
+          "value": "100% free",
+          "period": "unlimited"
+        },
+        {
+          "name": "Private leaderboards for study groups",
+          "value": "Included free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -3047,7 +3772,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to programmers worldwide."
     },
     "links": {
@@ -3059,7 +3786,11 @@
     "learning": {
       "format": "challenge",
       "difficulty": "intermediate",
-      "topics": ["Algorithms & Data Structures", "Programming Languages", "Computer Science"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "Programming Languages",
+        "Computer Science"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -3083,12 +3814,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3107,12 +3838,21 @@
       "subcategory": "Practice & Challenges",
       "resource_type": "practice",
       "pricing_model": "completely_free",
-      "tags": ["Mathematics", "Number Theory", "Algorithms", "Combinatorics"]
+      "tags": [
+        "Mathematics",
+        "Number Theory",
+        "Algorithms",
+        "Combinatorics"
+      ]
     },
     "description": "Classic archive of 900+ challenging mathematical and computer programming problems requiring algorithmic insight, number theory, combinatorics, and dynamic programming — unlocking solution threads after each solve.",
     "access": {
       "free_limits": [
-        { "name": "900+ mathematical programming problems", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "900+ mathematical programming problems",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -3130,7 +3870,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -3142,7 +3884,11 @@
     "learning": {
       "format": "challenge",
       "difficulty": "advanced",
-      "topics": ["Mathematics", "Algorithms & Data Structures", "Computer Science"],
+      "topics": [
+        "Mathematics",
+        "Algorithms & Data Structures",
+        "Computer Science"
+      ],
       "language": "English"
     },
     "evidence": {
@@ -3190,12 +3936,22 @@
       "subcategory": "Interactive Visualizers, Math & CS Sandboxes",
       "resource_type": "tutorial",
       "pricing_model": "completely_free",
-      "tags": ["Algorithm Visualizer", "Graphs", "Trees", "Sorting", "Dynamic Programming"]
+      "tags": [
+        "Algorithm Visualizer",
+        "Graphs",
+        "Trees",
+        "Sorting",
+        "Dynamic Programming"
+      ]
     },
     "description": "Step-by-step interactive animations developed at NUS for visualizing 25+ data structures and algorithms — including AVL/Red-Black Trees, Segment Trees, Dijkstra/Bellman-Ford, Network Flow, Sorting, and Convex Hull.",
     "access": {
       "free_limits": [
-        { "name": "All 25+ interactive algorithm visualizers & e-Lecture mode", "value": "100% free", "period": "unlimited" }
+        {
+          "name": "All 25+ interactive algorithm visualizers & e-Lecture mode",
+          "value": "100% free",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -3213,19 +3969,24 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to students, educators, and developers."
     },
     "links": {
       "official": "https://visualgo.net/en",
       "signup": null,
-      "documentation": "https://visualgo.net/en/about",
+      "documentation": "https://visualgo.net/en",
       "pricing": null
     },
     "learning": {
       "format": "tutorial",
       "difficulty": "all_levels",
-      "topics": ["Algorithms & Data Structures", "Computer Science"],
+      "topics": [
+        "Algorithms & Data Structures",
+        "Computer Science"
+      ],
       "language": "English (10+ languages)"
     },
     "evidence": {
@@ -3234,7 +3995,7 @@
           "id": "src-visualgo-algorithm-visualizer",
           "url": "https://visualgo.net/en",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3249,12 +4010,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

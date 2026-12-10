@@ -12,13 +12,27 @@
     "subcategory": "Public APIs",
     "resource_type": "api",
     "pricing_model": "completely_free",
-    "tags": ["Weather", "Public API", "JSON", "Open Source", "No Account"]
+    "tags": [
+      "Weather",
+      "Public API",
+      "JSON",
+      "Open Source",
+      "No Account"
+    ]
   },
   "description": "High-resolution global weather forecast, air quality, and historical climate JSON API requiring zero API keys or authentication for non-commercial use.",
   "access": {
     "free_limits": [
-      { "name": "Non-commercial requests", "value": "10,000", "period": "calls per day" },
-      { "name": "API key requirement", "value": "None", "period": "keyless" }
+      {
+        "name": "Non-commercial requests",
+        "value": "10,000",
+        "period": "calls per day"
+      },
+      {
+        "name": "API key requirement",
+        "value": "None",
+        "period": "keyless"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Free for personal, academic, and non-commercial projects."
   },
   "links": {
@@ -66,12 +82,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-05",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-17",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

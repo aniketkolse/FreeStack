@@ -38,7 +38,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     shortLabel: 'No Credit Card',
     title: 'Free Developer Tools Without Credit Card | FreeStack',
     description:
-      'Compare 7,800+ free developer tools, AI APIs, MCP servers, hosting tiers, and databases that require no credit card, with verified limits.',
+      'Compare 8,400+ free developer tools, AI APIs, MCP servers, hosting tiers, and databases that require no credit card, with verified limits.',
     heroEyebrow: 'No-Card Stack',
     heroHeading: 'Free Developer Tools With No Credit Card Required',
     heroSummary:
@@ -86,7 +86,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     heroSummary:
       'Call live JSON and REST endpoints immediately without registration, OAuth handshakes, or secret rotation. Built for frontend demos, coding portfolios, and hackathons.',
     editorialIntro:
-      'Finding reliable open APIs without authentication hurdles saves hours when prototyping dashboards, student assignments, or live frontend tutorials. This curated directory filters FreeStack’s 2,200+ public APIs down to endpoints tagged no-api-key across finance, government data, geocoding, weather, games, and developer utilities.',
+      'Finding reliable open APIs without authentication hurdles saves hours when prototyping dashboards, student assignments, or live frontend tutorials. This curated directory filters FreeStack’s 2,400+ public APIs down to endpoints tagged no-api-key across finance, government data, geocoding, weather, games, and developer utilities.',
     apiQueryString: 'category=apis-integrations&tag=no-api-key&sort=relevance',
     parentCategory: 'apis-integrations',
     accentColor: 'sky-blue',
@@ -698,12 +698,12 @@ export const HOME_FAQ_ITEMS: readonly SeoFaqItem[] = [
   {
     question: 'What is FreeStack?',
     answer:
-      'FreeStack is an open-source, login-free directory of 7,800+ free developer tools, AI model APIs, Model Context Protocol (MCP) servers, public APIs, cloud hosting tiers, databases, courses, and student developer packs—each labeled with real limits and payment card rules.',
+      'FreeStack is an open-source, login-free directory of 8,400+ free developer tools, AI model APIs, Model Context Protocol (MCP) servers, public APIs, cloud hosting tiers, databases, courses, and student developer packs—each labeled with real limits and payment card rules.',
   },
   {
     question: 'Do FreeStack developer tools require a credit card?',
     answer:
-      'Over 99% of listings in FreeStack (7,800+ tools, MCP servers, and public APIs) require no credit card. You can browse all no-card options directly in our No-Credit-Card collection or filter any category by payment card requirement.',
+      'Over 99% of listings in FreeStack (8,400+ tools, MCP servers, and public APIs) require no credit card. You can browse all no-card options directly in our No-Credit-Card collection or filter any category by payment card requirement.',
   },
   {
     question: 'How is FreeStack better than static lists like free-for.dev or public-apis?',

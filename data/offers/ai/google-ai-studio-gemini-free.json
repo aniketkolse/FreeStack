@@ -12,14 +12,33 @@
     "subcategory": "Inference APIs",
     "resource_type": "api",
     "pricing_model": "free_tier",
-    "tags": ["LLM", "AI API", "Python", "Multimodal", "Gemini", "No Card"]
+    "tags": [
+      "LLM",
+      "AI API",
+      "Python",
+      "Multimodal",
+      "Gemini",
+      "No Card"
+    ]
   },
   "description": "Direct browser prototyping and Gemini API free tier for text, multimodal reasoning, and structured JSON extraction in Python, JS, or REST.",
   "access": {
     "free_limits": [
-      { "name": "Requests per minute", "value": "Rate-limited by model", "period": "per minute (RPM)" },
-      { "name": "Input & output token cost", "value": 0, "period": "USD on free tier" },
-      { "name": "Context window", "value": "Up to 1M+", "period": "tokens" }
+      {
+        "name": "Requests per minute",
+        "value": "Rate-limited by model",
+        "period": "per minute (RPM)"
+      },
+      {
+        "name": "Input & output token cost",
+        "value": 0,
+        "period": "USD on free tier"
+      },
+      {
+        "name": "Context window",
+        "value": "Up to 1M+",
+        "period": "tokens"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -38,7 +57,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global (supported countries)"],
+    "regions": [
+      "Global (supported countries)"
+    ],
     "conditions": "Available to developers in supported countries with a Google account."
   },
   "links": {
@@ -75,12 +96,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-10",
     "notes": "Free tier and pay-as-you-go billing remain strictly separated."
   },
   "metadata": {
     "created_at": "2026-10-15",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

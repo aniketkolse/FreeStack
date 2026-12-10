@@ -206,7 +206,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
             <span>Home</span>
           </a>
           <span className="bg-paper/85 text-midnight-mouth font-[var(--font-mono)] font-semibold text-[11px] sm:text-[11.5px] leading-snug rounded-[10px] px-3 py-1.5 max-w-full break-words">
-            Last Updated: December 9, 2026 · Privacy &amp; Legal Transparency Center
+            Last Updated: December 10, 2026 · Privacy &amp; Legal Transparency Center
           </span>
         </div>
 
@@ -373,7 +373,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
             {[
               {
                 title: 'Zero Accounts or Cookies',
-                desc: 'Browse all 7,880+ developer offers, quotas, and source citations publicly without signing up. Server guardrails strip accidental Set-Cookie headers so 0 cookies are ever set.',
+                desc: 'Browse all 8,400+ developer offers, quotas, and source citations publicly without signing up. Server guardrails strip accidental Set-Cookie headers so 0 cookies are ever set.',
               },
               {
                 title: 'Zero Third-Party Trackers',
@@ -834,14 +834,48 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                 </p>
               </article>
 
-              {/* 3. Trademarks & Nominative Fair Use */}
-              <article className="bg-daylight rounded-[20px] p-4 sm:p-6 flex flex-col gap-2.5 border border-midnight-mouth/8">
+              {/* 3. Trademarks, Nominative Fair Use & Brand Owner Removal Policy */}
+              <article className="bg-daylight rounded-[20px] p-4 sm:p-6 flex flex-col gap-3 border border-midnight-mouth/8">
                 <h2 className="font-[var(--font-wallop)] font-bold text-[17px] sm:text-[20px] leading-[1.25] text-midnight-mouth">
-                  3. Official Logos, Trademarks &amp; Nominative Fair Use
+                  3. Official Logos, Trademarks, Nominative Fair Use &amp; Brand Owner Removal Policy
                 </h2>
                 <p className="font-[var(--font-inter)] text-[13.5px] sm:text-[14px] leading-[1.55] text-ink/90">
-                  All third-party company names, brand marks, and official product logos displayed on FreeStack are the property of their respective trademark owners. They are used strictly for nominative fair-use identification of the respective company&apos;s public developer offering under applicable trademark laws in India (Trade Marks Act, 1999 Section 30), the United States (Lanham Act, 15 U.S.C. § 1115(b)(4)), and international conventions. FreeStack claims no ownership over third-party marks and implies no endorsement or sponsorship by any listed provider.
+                  All third-party company names, brand marks, and official product logos displayed on FreeStack remain the exclusive property of their respective trademark and copyright owners. They are used strictly for <strong>nominative fair-use identification</strong> of each provider&apos;s own publicly available developer offering under applicable laws in India (<strong>Trade Marks Act, 1999 Section 30(2)(d)</strong>), the United States (<strong>Lanham Act, 15 U.S.C. § 1115(b)(4)</strong>), the European Union &amp; UK (<strong>EU Trade Mark Regulation Art. 14(1)(c)</strong>), and international conventions. FreeStack claims no ownership over third-party marks and implies no affiliation, sponsorship, or endorsement.
                 </p>
+                <div className="bg-paper rounded-[14px] p-3.5 sm:p-4 flex flex-col gap-2">
+                  <h3 className="font-[var(--font-wallop)] font-bold text-[14px] sm:text-[14.5px] text-midnight-mouth">
+                    Logo Licensing Rules &amp; 48-Hour Brand Owner Opt-Out:
+                  </h3>
+                  <ul className="font-[var(--font-inter)] text-[13px] leading-[1.5] text-ink list-disc pl-5 space-y-1.5">
+                    <li>
+                      <strong>Excluded from AGPL-3.0:</strong> Third-party brand logos in <code className="font-[var(--font-mono)] text-[12px]">public/logos/</code> are <strong>expressly excluded</strong> from FreeStack&apos;s AGPL-3.0 open-source license grant and may not be redistributed or reused outside nominative identification without the trademark owner&apos;s permission.
+                    </li>
+                    <li>
+                      <strong>Icon &amp; Font Attribution:</strong> Generic UI and category icons derive from Lucide Icons (ISC) and Simple Icons (CC0 1.0, subject to brand guidelines); self-hosted fonts use SIL OFL-1.1; FreeStack&apos;s custom stickers are original works © 2026 Aniket Kolse.
+                    </li>
+                    <li>
+                      <strong>48-Hour Brand Owner Update or Removal:</strong> If you are a trademark holder or authorized brand representative and would like your logo updated to an official press-kit file or removed entirely (replaced with a neutral category icon), submit a request via our{' '}
+                      <a
+                        href="https://github.com/aniketkolse/FreeStack/issues"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-midnight-mouth underline underline-offset-2 hover:opacity-80"
+                      >
+                        GitHub Maintainer Channel
+                      </a>{' '}
+                      or see our{' '}
+                      <a
+                        href="/.well-known/security.txt"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-midnight-mouth underline underline-offset-2 hover:opacity-80"
+                      >
+                        Legal &amp; Security Contact
+                      </a>
+                      . Valid requests are actioned within <strong>48 hours</strong>.
+                    </li>
+                  </ul>
+                </div>
               </article>
 
               {/* 4. India Specific Legal Terms */}
@@ -902,7 +936,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                 </div>
                 <ul className="font-[var(--font-inter)] text-[13px] sm:text-[13.5px] leading-[1.55] text-ink/90 list-disc pl-5 space-y-1.5">
                   <li>
-                    <strong>AGPL-3.0 Open-Source Software License:</strong> The FreeStack platform source code is published under the GNU Affero General Public License v3.0 (<code className="font-[var(--font-mono)] text-[12px]">AGPL-3.0-only</code>). Third-party trademarks and documentation quotes remain the property of their respective owners.
+                    <strong>AGPL-3.0 Open-Source Software License (Third-Party Logos Excluded):</strong> FreeStack&apos;s original source code and curated catalog metadata are published under the GNU Affero General Public License v3.0 (<code className="font-[var(--font-mono)] text-[12px]">AGPL-3.0-only</code>). Third-party trademarks, logos in <code className="font-[var(--font-mono)] text-[12px]">public/logos/</code>, and documentation quotes are expressly excluded from AGPL-3.0 and remain the exclusive property of their respective owners (see <code className="font-[var(--font-mono)] text-[12px]">TRADEMARKS.md</code> and <code className="font-[var(--font-mono)] text-[12px]">THIRD_PARTY_NOTICES.md</code>).
                   </li>
                   <li>
                     <strong>Acceptable Automated Access &amp; Rate Limits:</strong> Responsible crawlers and AI assistants are welcome to consume public endpoints subject to <code className="font-[var(--font-mono)] text-[12px]">/robots.txt</code>, <code className="font-[var(--font-mono)] text-[12px]">/llms.txt</code>, and API rate limits. Abusive scraping, DDoS attempts, or spam submissions to <code className="font-[var(--font-mono)] text-[12px]">/api/reports</code> are prohibited.

@@ -12,15 +12,37 @@
     "subcategory": "SQL Databases",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["SQLite", "libSQL", "Edge", "Database", "No Card"]
+    "tags": [
+      "SQLite",
+      "libSQL",
+      "Edge",
+      "Database",
+      "No Card"
+    ]
   },
   "description": "Edge-replicated SQLite (libSQL) database offering ultra-low latency reads and generous storage for hobby and side projects.",
   "access": {
     "free_limits": [
-      { "name": "Total storage", "value": "5 GB", "period": "ongoing" },
-      { "name": "Row reads", "value": "500M", "period": "per month" },
-      { "name": "Row writes", "value": "10M", "period": "per month" },
-      { "name": "Databases", "value": 100, "period": "concurrent" }
+      {
+        "name": "Total storage",
+        "value": "5 GB",
+        "period": "ongoing"
+      },
+      {
+        "name": "Row reads",
+        "value": "500M",
+        "period": "per month"
+      },
+      {
+        "name": "Row writes",
+        "value": "10M",
+        "period": "per month"
+      },
+      {
+        "name": "Databases",
+        "value": 100,
+        "period": "concurrent"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -38,7 +60,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global edge locations"],
+    "regions": [
+      "Global edge locations"
+    ],
     "conditions": "Open to all developers."
   },
   "links": {
@@ -68,12 +92,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-06",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-11",
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

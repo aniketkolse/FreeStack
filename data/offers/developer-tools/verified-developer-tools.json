@@ -69,7 +69,7 @@
           "id": "vscodium-open-source-editor-source",
           "url": "https://vscodium.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -84,12 +84,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -179,12 +179,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -273,12 +273,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -367,12 +367,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -447,7 +447,7 @@
           "id": "neovim-hyperextensible-editor-source",
           "url": "https://neovim.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -462,12 +462,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -557,12 +557,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -637,7 +637,7 @@
           "id": "android-studio-official-ide-source",
           "url": "https://developer.android.com/studio",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -652,12 +652,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -731,7 +731,7 @@
           "id": "eclipse-ide-desktop-che-source",
           "url": "https://eclipseide.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -746,12 +746,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -820,7 +820,7 @@
           "id": "apache-netbeans-ide-source",
           "url": "https://netbeans.apache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -835,12 +835,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -910,7 +910,7 @@
           "id": "helix-post-modern-editor-source",
           "url": "https://helix-editor.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -925,12 +925,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1019,12 +1019,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1113,12 +1113,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1187,7 +1187,7 @@
           "id": "livecodes-browser-playground-source",
           "url": "https://livecodes.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1202,12 +1202,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1276,7 +1276,7 @@
           "id": "lapce-rust-code-editor-source",
           "url": "https://lapce.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1291,12 +1291,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1390,12 +1390,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1488,12 +1488,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1660,7 +1660,7 @@
           "id": "gitea-self-hosted-git-source",
           "url": "https://about.gitea.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1675,12 +1675,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1749,7 +1749,7 @@
           "id": "github-cli-official-source",
           "url": "https://cli.github.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1764,12 +1764,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1838,7 +1838,7 @@
           "id": "lazygit-terminal-ui-source",
           "url": "https://github.com/jesseduffield/lazygit",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1853,12 +1853,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -1941,12 +1941,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2015,7 +2015,7 @@
           "id": "jujutsu-jj-vcs-source",
           "url": "https://jj-vcs.github.io/jj/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2030,12 +2030,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2118,12 +2118,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2207,12 +2207,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2281,7 +2281,7 @@
           "id": "dvc-data-version-control-source",
           "url": "https://dvc.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2296,12 +2296,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2385,12 +2385,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2484,12 +2484,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2578,12 +2578,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2668,12 +2668,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2748,7 +2748,7 @@
           "id": "httpie-desktop-cli-source",
           "url": "https://httpie.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2763,12 +2763,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2837,7 +2837,7 @@
           "id": "hurl-cli-http-testing-source",
           "url": "https://hurl.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2852,12 +2852,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -2941,12 +2941,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3030,12 +3030,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3103,7 +3103,7 @@
           "id": "swagger-editor-openapi-tools-source",
           "url": "https://swagger.io/tools/swagger-editor/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3118,12 +3118,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3212,12 +3212,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3286,7 +3286,7 @@
           "id": "chrome-devtools-lighthouse-source",
           "url": "https://developer.chrome.com/docs/devtools",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3301,12 +3301,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3400,12 +3400,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3494,12 +3494,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3569,7 +3569,7 @@
           "id": "mitmproxy-interactive-https-proxy-source",
           "url": "https://mitmproxy.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3584,12 +3584,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3677,12 +3677,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3751,7 +3751,7 @@
           "id": "react-redux-devtools-source",
           "url": "https://react.dev/learn/react-developer-tools",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3766,12 +3766,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3854,12 +3854,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -3929,7 +3929,7 @@
           "id": "perfetto-system-trace-profiler-source",
           "url": "https://perfetto.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3944,12 +3944,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4023,7 +4023,7 @@
           "id": "pyroscope-continuous-profiling-source",
           "url": "https://grafana.com/oss/pyroscope/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4038,12 +4038,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4131,12 +4131,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4224,12 +4224,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4314,12 +4314,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4388,7 +4388,7 @@
           "id": "nektos-act-local-github-actions-source",
           "url": "https://nektosact.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4403,12 +4403,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4492,12 +4492,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4581,12 +4581,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4655,7 +4655,7 @@
           "id": "goreleaser-release-automation-source",
           "url": "https://goreleaser.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4670,12 +4670,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4744,7 +4744,7 @@
           "id": "renovate-automated-dependencies-source",
           "url": "https://www.mend.io/renovate/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4759,12 +4759,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4852,12 +4852,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -4945,12 +4945,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5043,12 +5043,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5141,12 +5141,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5215,7 +5215,7 @@
           "id": "prometheus-monitoring-alerting-source",
           "url": "https://prometheus.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5230,12 +5230,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5303,7 +5303,7 @@
           "id": "opentelemetry-observability-framework-source",
           "url": "https://opentelemetry.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5318,12 +5318,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5417,12 +5417,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5511,12 +5511,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5586,7 +5586,7 @@
           "id": "trivy-vulnerability-scanner-source",
           "url": "https://trivy.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5601,12 +5601,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5695,12 +5695,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5789,12 +5789,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5882,12 +5882,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -5975,12 +5975,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6068,12 +6068,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6161,12 +6161,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6255,12 +6255,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6329,7 +6329,7 @@
           "id": "ghostty-gpu-terminal-emulator-source",
           "url": "https://ghostty.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6344,12 +6344,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6432,12 +6432,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6506,7 +6506,7 @@
           "id": "wezterm-gpu-terminal-multiplexer-source",
           "url": "https://wezterm.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6521,12 +6521,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6595,7 +6595,7 @@
           "id": "alacritty-opengl-terminal-source",
           "url": "https://alacritty.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6610,12 +6610,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6683,7 +6683,7 @@
           "id": "waveterm-open-source-terminal-source",
           "url": "https://www.waveterm.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6698,12 +6698,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6772,7 +6772,7 @@
           "id": "starship-cross-shell-prompt-source",
           "url": "https://starship.rs",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6787,12 +6787,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6860,7 +6860,7 @@
           "id": "zellij-terminal-workspace-source",
           "url": "https://zellij.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6875,12 +6875,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -6949,7 +6949,7 @@
           "id": "ripgrep-fzf-fd-bat-jq-cli-source",
           "url": "https://github.com/BurntSushi/ripgrep",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6964,12 +6964,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7038,7 +7038,7 @@
           "id": "vite-frontend-build-tool-source",
           "url": "https://vite.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7053,12 +7053,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7128,7 +7128,7 @@
           "id": "bun-all-in-one-js-runtime-source",
           "url": "https://bun.sh",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7143,12 +7143,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7217,7 +7217,7 @@
           "id": "deno-secure-ts-runtime-source",
           "url": "https://deno.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7232,12 +7232,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7307,7 +7307,7 @@
           "id": "biome-js-ts-toolchain-source",
           "url": "https://biomejs.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7322,12 +7322,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7397,7 +7397,7 @@
           "id": "astral-uv-ruff-python-toolchain-source",
           "url": "https://astral.sh",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7412,12 +7412,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7492,7 +7492,7 @@
           "id": "turborepo-monorepo-build-system-source",
           "url": "https://turborepo.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7507,12 +7507,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7601,12 +7601,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7675,7 +7675,7 @@
           "id": "pnpm-fast-package-manager-source",
           "url": "https://pnpm.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7690,12 +7690,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7765,7 +7765,7 @@
           "id": "esbuild-swc-oxc-compilers-source",
           "url": "https://esbuild.github.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7780,12 +7780,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7855,7 +7855,7 @@
           "id": "playwright-end-to-end-testing-source",
           "url": "https://playwright.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7870,12 +7870,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -7944,7 +7944,7 @@
           "id": "vitest-blazing-fast-unit-test-source",
           "url": "https://vitest.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -7959,12 +7959,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8053,12 +8053,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8127,7 +8127,7 @@
           "id": "puppeteer-headless-browser-automation-source",
           "url": "https://pptr.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8142,12 +8142,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8217,7 +8217,7 @@
           "id": "selenium-webdriver-grid-source",
           "url": "https://www.selenium.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8232,12 +8232,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8306,7 +8306,7 @@
           "id": "grafana-k6-load-testing-source",
           "url": "https://k6.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8321,12 +8321,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8395,7 +8395,7 @@
           "id": "storybook-ui-component-workshop-source",
           "url": "https://storybook.js.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8410,12 +8410,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8484,7 +8484,7 @@
           "id": "msw-mock-service-worker-source",
           "url": "https://mswjs.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8499,12 +8499,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8592,12 +8592,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8681,12 +8681,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8779,12 +8779,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8853,7 +8853,7 @@
           "id": "podman-rootless-containers-source",
           "url": "https://podman.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8868,12 +8868,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -8956,12 +8956,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -9030,7 +9030,7 @@
           "id": "minikube-kind-local-kubernetes-source",
           "url": "https://minikube.sigs.k8s.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -9045,12 +9045,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -9134,12 +9134,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -9208,7 +9208,7 @@
           "id": "devcontainers-spec-cli-source",
           "url": "https://containers.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -9223,12 +9223,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -9297,7 +9297,7 @@
           "id": "jetify-devbox-nix-environments-source",
           "url": "https://www.jetify.com/devbox",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -9312,12 +9312,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }
@@ -9385,7 +9385,7 @@
           "id": "rancher-desktop-kubernetes-containers-source",
           "url": "https://rancherdesktop.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -9400,12 +9400,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified official endpoint and free tier / open-source license."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-devtools-verifier"
     }

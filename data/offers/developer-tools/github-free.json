@@ -12,15 +12,37 @@
     "subcategory": "Git & Code Collaboration",
     "resource_type": "developer_tool",
     "pricing_model": "free_tier",
-    "tags": ["Git", "CI/CD", "Open Source", "Actions", "Collaboration"]
+    "tags": [
+      "Git",
+      "CI/CD",
+      "Open Source",
+      "Actions",
+      "Collaboration"
+    ]
   },
   "description": "Unlimited public and private Git repositories, Dependabot security alerts, and 2,000 CI/CD Actions minutes per month.",
   "access": {
     "free_limits": [
-      { "name": "Public & private repos", "value": "Unlimited", "period": "ongoing" },
-      { "name": "GitHub Actions (private repos)", "value": 2000, "period": "minutes per month" },
-      { "name": "GitHub Actions (public repos)", "value": "Unlimited", "period": "standard runners" },
-      { "name": "Packages storage", "value": 500, "period": "MB" }
+      {
+        "name": "Public & private repos",
+        "value": "Unlimited",
+        "period": "ongoing"
+      },
+      {
+        "name": "GitHub Actions (private repos)",
+        "value": 2000,
+        "period": "minutes per month"
+      },
+      {
+        "name": "GitHub Actions (public repos)",
+        "value": "Unlimited",
+        "period": "standard runners"
+      },
+      {
+        "name": "Packages storage",
+        "value": 500,
+        "period": "MB"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -38,7 +60,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global (except sanctioned territories)"],
+    "regions": [
+      "Global (except sanctioned territories)"
+    ],
     "conditions": "Available for individuals and organizations."
   },
   "links": {
@@ -53,7 +77,7 @@
         "id": "github-pricing",
         "url": "https://github.com/pricing",
         "source_type": "official_pricing",
-        "checked_at": "2026-11-09"
+        "checked_at": "2026-12-10"
       }
     ],
     "claims": [
@@ -68,12 +92,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-09",
-    "notes": null
+    "last_verified_at": "2026-12-10",
+    "notes": "Live HTTP 200 verified on 2026-12-10."
   },
   "metadata": {
     "created_at": "2026-10-01",
-    "updated_at": "2026-11-09",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

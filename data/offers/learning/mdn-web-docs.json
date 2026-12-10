@@ -12,13 +12,27 @@
     "subcategory": "Documentation & Tutorials",
     "resource_type": "documentation",
     "pricing_model": "completely_free",
-    "tags": ["Documentation", "HTML", "CSS", "JavaScript", "Web APIs"]
+    "tags": [
+      "Documentation",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web APIs"
+    ]
   },
   "description": "Authoritative reference documentation and structured front-end developer learning path for HTML, CSS, JavaScript, Web APIs, accessibility, and HTTP.",
   "access": {
     "free_limits": [
-      { "name": "Reference docs & guides", "value": "Full open access", "period": "unlimited" },
-      { "name": "Interactive playgrounds", "value": "Free", "period": "no login needed" }
+      {
+        "name": "Reference docs & guides",
+        "value": "Full open access",
+        "period": "unlimited"
+      },
+      {
+        "name": "Interactive playgrounds",
+        "value": "Free",
+        "period": "no login needed"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to all web developers."
   },
   "links": {
@@ -48,7 +64,13 @@
   "learning": {
     "format": "documentation",
     "difficulty": "all_levels",
-    "topics": ["Web Development", "HTML", "CSS", "JavaScript", "Accessibility"],
+    "topics": [
+      "Web Development",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Accessibility"
+    ],
     "language": "English (multiple translations)"
   },
   "evidence": {
@@ -72,12 +94,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-11-09",
-    "updated_at": "2026-11-11",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

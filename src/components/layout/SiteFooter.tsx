@@ -221,11 +221,19 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
           {/* Standard Website Bottom Legal Bar */}
           <div className="pt-4 sm:pt-5 border-t border-midnight-mouth/10 flex flex-col gap-2 sm:gap-2.5 text-[11px] sm:text-[12px] font-[var(--font-inter)] text-ink/75">
             <p className="leading-[1.45] sm:leading-[1.5]">
-              <strong>Disclaimer:</strong> FreeStack is an independent informational directory and is not affiliated with or endorsed by listed providers. Free quotas, pricing, and card requirements can change at any time—always verify on the provider&apos;s official documentation before use. Listing a tool, API, or MCP server is not a security review; inspect source code and permissions before connecting credentials.
+              <strong>Disclaimer &amp; Trademarks:</strong> FreeStack is an independent informational directory and is not affiliated with or endorsed by listed providers. All third-party company names, product names, and logos are trademarks of their respective owners, used strictly for nominative identification and excluded from FreeStack&apos;s AGPL-3.0 license (brand owners may request logo updates or removal via our{' '}
+              <a
+                href="/terms"
+                onClick={(e) => go(e, '/terms')}
+                className="font-semibold text-midnight-mouth underline underline-offset-2 hover:opacity-80"
+              >
+                Trademark &amp; Logo Policy
+              </a>
+              ). Free quotas, pricing, and card requirements can change at any time—always verify on the provider&apos;s official documentation before use.
             </p>
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 sm:gap-3">
               <p>
-                FreeStack (AGPL-3.0 License). Designed to support privacy rights under India DPDP, US State Privacy Laws, and EU/UK GDPR.
+                FreeStack (AGPL-3.0 License for original code &amp; metadata; third-party logos excluded). Designed for India DPDP, US State Privacy Laws, and EU/UK GDPR.
               </p>
               <div className="flex flex-wrap items-center gap-x-3.5 sm:gap-x-4 gap-y-1 font-[var(--font-wallop)] font-semibold text-[11.5px] sm:text-[12.5px] text-midnight-mouth">
                 <a

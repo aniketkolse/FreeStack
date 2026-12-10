@@ -15,7 +15,6 @@ FreeStack is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.
 | `express-rate-limit` | `^8.7.4` | MIT | IP rate limiting for API, report queue, and outbound redirects |
 | `zod` | `^4.6.7` | MIT | Server-side schema validation for query strings and JSON bodies |
 | `lucide-react` | `^0.546.0` | ISC | UI icons |
-| `motion` | `^12.23.24` | MIT | UI transitions and spring animations |
 | `dotenv` | `^17.2.3` | BSD-2-Clause | Environment configuration loader |
 | `@fontsource-variable/inter` | `^5.3.0` | OFL-1.1 | Self-hosted Inter variable font |
 | `@fontsource-variable/plus-jakarta-sans` | `^5.3.0` | OFL-1.1 | Self-hosted Plus Jakarta Sans variable font |
@@ -23,16 +22,22 @@ FreeStack is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.
 
 ---
 
-## 2. Upstream Catalog Data Sources
+## 2. Upstream Catalog Data & Icon Sources
 
-| Dataset | Upstream Repository | License | Attribution |
+| Dataset / Asset | Upstream Repository | License | Attribution |
 | :--- | :--- | :--- | :--- |
 | **Public APIs** | [`public-apis/public-apis`](https://github.com/public-apis/public-apis) | MIT | Copyright (c) Public APIs Contributors |
 | **Awesome MCP Servers** | [`punkpeye/awesome-mcp-servers`](https://github.com/punkpeye/awesome-mcp-servers) | MIT | Copyright (c) Frank Fiegel (punkpeye) and Contributors |
+| **Model Context Protocol** | [`modelcontextprotocol/servers`](https://github.com/modelcontextprotocol/servers) | MIT | Copyright (c) Model Context Protocol Contributors |
+| **Awesome Free LLM APIs** | [`mnfst/awesome-free-llm-apis`](https://github.com/mnfst/awesome-free-llm-apis) | MIT | Discovery cross-reference; all listed limits verified against official provider pages |
+| **Simple Icons** | [`simple-icons/simple-icons`](https://github.com/simple-icons/simple-icons) | CC0-1.0 | Generic vector brand glyphs (subject to each brand owner's trademark guidelines) |
+| **Lucide Icons** | [`lucide-icons/lucide`](https://github.com/lucide-icons/lucide) | ISC | UI & generic category icons |
 | **FreeStack Curated Offers** | `data/offers/**` | AGPL-3.0 | Copyright © 2026 Aniket Kolse — verified against official provider documentation & pricing pages |
 
 ---
 
-## 3. Trademarks & Nominative Fair Use
+## 3. Trademarks, Nominative Fair Use & AGPL-3.0 Exclusion
 
-All third-party company names, service marks, and logos in `public/logos/` remain the property of their respective owners. Their inclusion in FreeStack is strictly for nominative identification of the listed developer tool or service and does not imply affiliation, sponsorship, or endorsement.
+All third-party company names, service marks, and logos in `public/logos/` remain the exclusive property of their respective owners and are **expressly excluded from FreeStack's AGPL-3.0 license**. Their inclusion in FreeStack is strictly for nominative fair-use identification of the listed developer tool or service and does not imply affiliation, sponsorship, or endorsement.
+
+Brand owners may request an icon update or immediate removal (replaced with a neutral category icon) within 48 hours under [`TRADEMARKS.md`](./TRADEMARKS.md).

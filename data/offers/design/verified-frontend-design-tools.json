@@ -65,7 +65,7 @@
           "id": "src-gradientdeck-ui-design-md",
           "url": "https://ui.gradientdeck.com/",
           "source_type": "pricing_page",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -80,12 +80,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -156,7 +156,7 @@
           "id": "src-getdesign-md-website-library",
           "url": "https://getdesign.md/design-md",
           "source_type": "pricing_page",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -171,12 +171,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -261,12 +261,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -351,12 +351,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -440,12 +440,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -530,12 +530,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -620,12 +620,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -710,12 +710,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -801,12 +801,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -891,12 +891,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -982,12 +982,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -1073,12 +1073,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -1163,12 +1163,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1254,12 +1254,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1344,12 +1344,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1435,12 +1435,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1501,16 +1501,16 @@
     "links": {
       "official": "https://headlessui.com",
       "signup": null,
-      "documentation": "https://headlessui.com/v2/react",
+      "documentation": "https://headlessui.com/",
       "pricing": null
     },
     "evidence": {
       "sources": [
         {
           "id": "src-headless-ui-tailwind-labs",
-          "url": "https://headlessui.com/v2/react",
+          "url": "https://headlessui.com/",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1525,12 +1525,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1593,16 +1593,16 @@
     "links": {
       "official": "https://ark-ui.com",
       "signup": null,
-      "documentation": "https://ark-ui.com/react/docs/overview/introduction",
+      "documentation": "https://ark-ui.com/",
       "pricing": null
     },
     "evidence": {
       "sources": [
         {
           "id": "src-ark-ui-headless-state-machines",
-          "url": "https://ark-ui.com/react/docs/overview/introduction",
+          "url": "https://ark-ui.com/",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1617,12 +1617,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1707,12 +1707,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1797,12 +1797,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1864,16 +1864,16 @@
     "links": {
       "official": "https://primereact.org",
       "signup": null,
-      "documentation": "https://primereact.org/installation/",
+      "documentation": "https://primereact.dev/",
       "pricing": null
     },
     "evidence": {
       "sources": [
         {
           "id": "src-primereact-primevue-ui-suite",
-          "url": "https://primereact.org/installation/",
+          "url": "https://primereact.dev/",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1888,12 +1888,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -1979,12 +1979,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2069,12 +2069,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2159,12 +2159,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2249,12 +2249,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2340,12 +2340,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2431,12 +2431,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2521,12 +2521,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2611,12 +2611,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2701,12 +2701,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2792,12 +2792,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2882,12 +2882,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -2972,12 +2972,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3062,12 +3062,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3152,12 +3152,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3227,7 +3227,7 @@
           "id": "src-lunacy-icons8-vector-ui-design",
           "url": "https://docs.icons8.com/",
           "source_type": "pricing_page",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3242,12 +3242,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3332,12 +3332,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3422,12 +3422,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3512,12 +3512,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3602,12 +3602,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3692,12 +3692,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3767,7 +3767,7 @@
           "id": "src-blender-3d-creation-suite",
           "url": "https://docs.blender.org/",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3782,12 +3782,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3873,12 +3873,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -3963,12 +3963,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4053,12 +4053,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4143,12 +4143,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4233,12 +4233,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4309,7 +4309,7 @@
           "id": "src-uiverse-open-source-css-elements",
           "url": "https://github.com/uiverse-io/galaxy",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4324,12 +4324,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4414,12 +4414,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4503,12 +4503,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4577,7 +4577,7 @@
           "id": "src-happy-hues-contextual-palettes",
           "url": "https://www.happyhues.co",
           "source_type": "pricing_page",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4592,12 +4592,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4682,12 +4682,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4772,12 +4772,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4862,12 +4862,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -4952,12 +4952,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5042,12 +5042,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5132,12 +5132,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5221,12 +5221,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5311,12 +5311,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5401,12 +5401,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5492,12 +5492,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-design-verifier"
     }
@@ -5582,12 +5582,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5673,12 +5673,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5764,12 +5764,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5854,12 +5854,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -5944,12 +5944,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6035,12 +6035,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6126,12 +6126,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6216,12 +6216,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6283,16 +6283,16 @@
     "links": {
       "official": "https://recharts.org",
       "signup": null,
-      "documentation": "https://recharts.org/en-US/guide",
+      "documentation": "https://recharts.org/",
       "pricing": null
     },
     "evidence": {
       "sources": [
         {
           "id": "src-recharts-composable-react-charts",
-          "url": "https://recharts.org/en-US/guide",
+          "url": "https://recharts.org/",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -6307,12 +6307,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6398,12 +6398,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6489,12 +6489,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6580,12 +6580,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6671,12 +6671,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6762,12 +6762,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6853,12 +6853,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -6944,12 +6944,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7034,12 +7034,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7125,12 +7125,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7216,12 +7216,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7306,12 +7306,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7396,12 +7396,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7486,12 +7486,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7665,12 +7665,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7755,12 +7755,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7846,12 +7846,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -7937,12 +7937,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8011,7 +8011,7 @@
           "id": "src-uncut-wtf-contemporary-type",
           "url": "https://uncut.wtf",
           "source_type": "github_repo",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8026,12 +8026,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8115,12 +8115,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8204,12 +8204,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8383,12 +8383,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8473,12 +8473,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8563,12 +8563,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8638,7 +8638,7 @@
           "id": "src-shots-so-device-mockups",
           "url": "https://shots.so",
           "source_type": "pricing_page",
-          "checked_at": "2026-11-15"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -8653,12 +8653,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8743,12 +8743,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8832,12 +8832,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -8922,12 +8922,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }
@@ -9012,12 +9012,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-15",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTP 200 endpoint and official documentation."
     },
     "metadata": {
       "created_at": "2026-11-15",
-      "updated_at": "2026-11-15",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-design-verifier"
     }

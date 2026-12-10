@@ -12,7 +12,15 @@
     "subcategory": "Frontend & UI Libraries",
     "resource_type": "software",
     "pricing_model": "open_source",
-    "tags": ["frontend", "css", "tailwind", "design-system", "ui", "responsive", "open-source"]
+    "tags": [
+      "frontend",
+      "css",
+      "tailwind",
+      "design-system",
+      "ui",
+      "responsive",
+      "open-source"
+    ]
   },
   "description": "Open-source utility-first CSS framework and design token engine for building custom, responsive frontend interfaces rapidly without leaving your markup.",
   "access": {
@@ -44,7 +52,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone under MIT license."
   },
   "links": {
@@ -74,12 +84,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified open-source MIT framework status."
   },
   "metadata": {
     "created_at": "2026-11-12",
-    "updated_at": "2026-11-12",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

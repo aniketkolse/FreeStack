@@ -12,15 +12,40 @@
     "subcategory": "Backend-as-a-Service",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["PostgreSQL", "PostgreSQL Hosting", "Hosting", "Database", "Auth", "Storage", "Backend", "No Card"]
+    "tags": [
+      "PostgreSQL",
+      "PostgreSQL Hosting",
+      "Hosting",
+      "Database",
+      "Auth",
+      "Storage",
+      "Backend",
+      "No Card"
+    ]
   },
   "description": "Free managed PostgreSQL database hosting with built-in authentication, auto-generated REST APIs, row-level security, and S3-compatible object storage.",
   "access": {
     "free_limits": [
-      { "name": "Database size", "value": "500 MB", "period": "per project" },
-      { "name": "Active free projects", "value": 2, "period": "concurrent" },
-      { "name": "Monthly active users (Auth)", "value": 50000, "period": "per month" },
-      { "name": "File storage", "value": "1 GB", "period": "total" }
+      {
+        "name": "Database size",
+        "value": "500 MB",
+        "period": "per project"
+      },
+      {
+        "name": "Active free projects",
+        "value": 2,
+        "period": "concurrent"
+      },
+      {
+        "name": "Monthly active users (Auth)",
+        "value": 50000,
+        "period": "per month"
+      },
+      {
+        "name": "File storage",
+        "value": "1 GB",
+        "period": "total"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -39,7 +64,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global multi-region selection"],
+    "regions": [
+      "Global multi-region selection"
+    ],
     "conditions": "Available to any developer account."
   },
   "links": {
@@ -76,12 +103,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-03",
-    "updated_at": "2026-11-11",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

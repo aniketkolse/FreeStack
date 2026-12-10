@@ -12,13 +12,28 @@
     "subcategory": "CS Fundamentals",
     "resource_type": "course",
     "pricing_model": "free_learning_material",
-    "tags": ["Computer Science", "C", "Python", "SQL", "Web", "University Course"]
+    "tags": [
+      "Computer Science",
+      "C",
+      "Python",
+      "SQL",
+      "Web",
+      "University Course"
+    ]
   },
   "description": "Harvard University's flagship introduction to computer science covering C, arrays, algorithms, memory, Python, SQL, and web programming.",
   "access": {
     "free_limits": [
-      { "name": "Lectures, notes & problem sets", "value": "100% free", "period": "unlimited" },
-      { "name": "CS50x open courseware certificate", "value": "Free", "period": "after problem sets" }
+      {
+        "name": "Lectures, notes & problem sets",
+        "value": "100% free",
+        "period": "unlimited"
+      },
+      {
+        "name": "CS50x open courseware certificate",
+        "value": "Free",
+        "period": "after problem sets"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to all learners globally."
   },
   "links": {
@@ -48,7 +65,13 @@
   "learning": {
     "format": "video",
     "difficulty": "beginner",
-    "topics": ["Computer Science", "C Programming", "Python", "Algorithms", "SQL"],
+    "topics": [
+      "Computer Science",
+      "C Programming",
+      "Python",
+      "Algorithms",
+      "SQL"
+    ],
     "language": "English"
   },
   "evidence": {
@@ -72,12 +95,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-06",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-06",
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

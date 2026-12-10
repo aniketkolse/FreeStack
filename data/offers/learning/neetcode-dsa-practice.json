@@ -12,13 +12,27 @@
     "subcategory": "Practice & Challenges",
     "resource_type": "practice",
     "pricing_model": "freemium",
-    "tags": ["DSA", "Algorithms", "Interview Prep", "Python", "Practice"]
+    "tags": [
+      "DSA",
+      "Algorithms",
+      "Interview Prep",
+      "Python",
+      "Practice"
+    ]
   },
   "description": "Structured coding interview roadmap covering 150 curated data structure and algorithm problems with free Python/Java/C++ video explanations.",
   "access": {
     "free_limits": [
-      { "name": "NeetCode 150 & Blind 75 problem lists", "value": "Full access", "period": "unlimited" },
-      { "name": "Video walkthroughs", "value": "Free on problem list", "period": "ongoing" }
+      {
+        "name": "NeetCode 150 & Blind 75 problem lists",
+        "value": "Full access",
+        "period": "unlimited"
+      },
+      {
+        "name": "Video walkthroughs",
+        "value": "Free on problem list",
+        "period": "ongoing"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone preparing for technical interviews."
   },
   "links": {
@@ -48,7 +64,12 @@
   "learning": {
     "format": "practice",
     "difficulty": "intermediate",
-    "topics": ["Algorithms & Data Structures", "Interview Prep", "Python", "Dynamic Programming"],
+    "topics": [
+      "Algorithms & Data Structures",
+      "Interview Prep",
+      "Python",
+      "Dynamic Programming"
+    ],
     "language": "English"
   },
   "evidence": {
@@ -72,12 +93,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-02",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-12",
-    "updated_at": "2026-11-02",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

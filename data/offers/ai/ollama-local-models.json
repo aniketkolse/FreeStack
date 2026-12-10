@@ -12,14 +12,34 @@
     "subcategory": "AI Models & LLMs",
     "resource_type": "ai_model",
     "pricing_model": "open_source",
-    "tags": ["modality:text-image", "ctx:1m", "Local AI", "Open Source", "LLM", "Offline", "Python"]
+    "tags": [
+      "modality:text-image",
+      "ctx:1m",
+      "Local AI",
+      "Open Source",
+      "LLM",
+      "Offline",
+      "Python"
+    ]
   },
   "description": "Run open-weight text, vision, coding, and embedding models locally on macOS, Linux, and Windows with a clean CLI and OpenAI-compatible local REST API.",
   "access": {
     "free_limits": [
-      { "name": "Context window", "value": "1M", "period": "tokens (model-dependent)" },
-      { "name": "Local inference usage", "value": "Unlimited", "period": "local hardware" },
-      { "name": "Model library access", "value": "All open weights", "period": "unlimited" }
+      {
+        "name": "Context window",
+        "value": "1M",
+        "period": "tokens (model-dependent)"
+      },
+      {
+        "name": "Local inference usage",
+        "value": "Unlimited",
+        "period": "local hardware"
+      },
+      {
+        "name": "Model library access",
+        "value": "All open weights",
+        "period": "unlimited"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -38,7 +58,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "MIT-licensed open source software for everyone."
   },
   "links": {
@@ -68,12 +90,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-12",
-    "updated_at": "2026-11-11",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

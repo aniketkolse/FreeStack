@@ -64,7 +64,7 @@ const learningHighlights = index.learningOffersSorted
 const CURATED_RECENTLY_VERIFIED_SLUGS: string[] = [
   'nvidia-nim-free-api-catalog',
   'supabase-free-plan',
-  'dot-tech-free-student-domain',
+  'cloudflare-1-1-1-1-dns-waf-ddos',
   'figma-starter-plan',
 ];
 

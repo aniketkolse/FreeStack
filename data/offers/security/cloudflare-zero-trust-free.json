@@ -12,13 +12,27 @@
     "subcategory": "Network Utilities",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["Zero Trust", "Tunnels", "VPN", "Security", "Access Control"]
+    "tags": [
+      "Zero Trust",
+      "Tunnels",
+      "VPN",
+      "Security",
+      "Access Control"
+    ]
   },
   "description": "Cloudflare Access, Gateway DNS filtering, and Cloudflare Tunnels for exposing local dev environments or private apps securely for up to 50 users.",
   "access": {
     "free_limits": [
-      { "name": "Active seats", "value": 50, "period": "users" },
-      { "name": "Cloudflare Tunnels", "value": "Included", "period": "free plan" }
+      {
+        "name": "Active seats",
+        "value": 50,
+        "period": "users"
+      },
+      {
+        "name": "Cloudflare Tunnels",
+        "value": "Included",
+        "period": "free plan"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Cloudflare account required; card prompt behavior varies by account age."
   },
   "links": {
@@ -66,12 +82,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-16",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified Cloudflare Zero Trust Free plan includes 50 seats for Cloudflare Access, Gateway DNS filtering, and Cloudflare Tunnels."
   },
   "metadata": {
     "created_at": "2026-10-18",
-    "updated_at": "2026-11-16",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

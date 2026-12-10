@@ -12,13 +12,28 @@
     "subcategory": "Icons & Illustrations",
     "resource_type": "developer_tool",
     "pricing_model": "open_source",
-    "tags": ["Icons", "SVG", "React", "Open Source", "ISC License", "No Account"]
+    "tags": [
+      "Icons",
+      "SVG",
+      "React",
+      "Open Source",
+      "ISC License",
+      "No Account"
+    ]
   },
   "description": "1,500+ crisp, consistent open-source SVG icons under the ISC license with tree-shakeable packages for React, Vue, Svelte, and Figma.",
   "access": {
     "free_limits": [
-      { "name": "Icon library", "value": "1,500+ icons", "period": "unlimited commercial & personal" },
-      { "name": "Account or attribution", "value": "None required", "period": "ISC license" }
+      {
+        "name": "Icon library",
+        "value": "1,500+ icons",
+        "period": "unlimited commercial & personal"
+      },
+      {
+        "name": "Account or attribution",
+        "value": "None required",
+        "period": "ISC license"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone for personal and commercial software."
   },
   "links": {
@@ -66,12 +83,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-11-08",
-    "updated_at": "2026-11-11",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

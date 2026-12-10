@@ -12,14 +12,35 @@
     "subcategory": "Datasets & Notebooks",
     "resource_type": "dataset",
     "pricing_model": "free_tier",
-    "tags": ["modality:gateway", "ctx:256k", "AI", "Datasets", "ML", "Gradio", "Models", "Notebooks"]
+    "tags": [
+      "modality:gateway",
+      "ctx:256k",
+      "AI",
+      "Datasets",
+      "ML",
+      "Gradio",
+      "Models",
+      "Notebooks"
+    ]
   },
   "description": "Host unlimited public ML models, open weights, datasets, and interactive Gradio or Streamlit demos on free 2 vCPU, 16 GB RAM CPU Spaces.",
   "access": {
     "free_limits": [
-      { "name": "Context window", "value": "256K", "period": "tokens (hosted open weights)" },
-      { "name": "Public model & dataset repos", "value": "Unlimited", "period": "ongoing" },
-      { "name": "Free Spaces hardware", "value": "2 vCPU / 16 GB RAM", "period": "per Space" }
+      {
+        "name": "Context window",
+        "value": "256K",
+        "period": "tokens (hosted open weights)"
+      },
+      {
+        "name": "Public model & dataset repos",
+        "value": "Unlimited",
+        "period": "ongoing"
+      },
+      {
+        "name": "Free Spaces hardware",
+        "value": "2 vCPU / 16 GB RAM",
+        "period": "per Space"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -37,7 +58,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Free for any registered builder or researcher."
   },
   "links": {
@@ -67,12 +90,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-05",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-05",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

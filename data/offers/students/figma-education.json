@@ -12,13 +12,28 @@
     "subcategory": "Educational Software",
     "resource_type": "student_benefit",
     "pricing_model": "student_exclusive",
-    "tags": ["Student ID / .edu Required", "Design", "UI/UX", "Students", "Figma", "Prototyping"]
+    "tags": [
+      "Student ID / .edu Required",
+      "Design",
+      "UI/UX",
+      "Students",
+      "Figma",
+      "Prototyping"
+    ]
   },
   "description": "Free upgrade to the Figma Professional team plan for verified students and educators with unlimited files, shared libraries, and Dev Mode.",
   "access": {
     "free_limits": [
-      { "name": "Figma Design & FigJam files", "value": "Unlimited", "period": "while verified" },
-      { "name": "Plan cost", "value": 0, "period": "USD per seat" }
+      {
+        "name": "Figma Design & FigJam files",
+        "value": "Unlimited",
+        "period": "while verified"
+      },
+      {
+        "name": "Plan cost",
+        "value": 0,
+        "period": "USD per seat"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -36,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "exclusive",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Requires Student ID / .edu email: higher-education, K-12, or eligible bootcamp enrollment verified via SheerID."
   },
   "links": {
@@ -51,7 +68,7 @@
         "id": "figma-edu",
         "url": "https://www.figma.com/education/",
         "source_type": "student_page",
-        "checked_at": "2026-11-09"
+        "checked_at": "2026-12-10"
       }
     ],
     "claims": [
@@ -66,12 +83,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-09",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-14",
-    "updated_at": "2026-11-09",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

@@ -69,7 +69,7 @@
           "id": "src-coolify-open-source-heroku-vercel",
           "url": "https://coolify.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -84,12 +84,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -164,7 +164,7 @@
           "id": "src-dokploy-open-source-paas-docker",
           "url": "https://dokploy.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -179,12 +179,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -254,7 +254,7 @@
           "id": "src-caprover-open-source-paas",
           "url": "https://caprover.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -269,12 +269,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -344,7 +344,7 @@
           "id": "src-dokku-docker-powered-mini-heroku",
           "url": "https://dokku.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -359,12 +359,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -439,7 +439,7 @@
           "id": "src-cloudpanel-free-server-control-panel",
           "url": "https://www.cloudpanel.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -454,12 +454,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -529,7 +529,7 @@
           "id": "src-hestiacp-open-source-web-server-panel",
           "url": "https://hestiacp.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -544,12 +544,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -619,7 +619,7 @@
           "id": "src-cyberpanel-openlitespeed-control-panel",
           "url": "https://cyberpanel.net",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -634,12 +634,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -709,7 +709,7 @@
           "id": "src-aa-panel-1panel-linux-server-panel",
           "url": "https://github.com/1Panel-dev/1Panel",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -724,12 +724,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -799,7 +799,7 @@
           "id": "src-casaos-runtipi-homeserver-paas",
           "url": "https://casaos.zimaspace.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -814,12 +814,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -894,7 +894,7 @@
           "id": "src-yunohost-self-hosting-os-platform",
           "url": "https://yunohost.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -909,12 +909,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -984,7 +984,7 @@
           "id": "src-cosmos-cloud-self-hosted-gateway",
           "url": "https://cosmos-cloud.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -999,12 +999,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1079,7 +1079,7 @@
           "id": "src-kubernetes-cncf-container-orchestration",
           "url": "https://kubernetes.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1094,12 +1094,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1169,7 +1169,7 @@
           "id": "src-k3s-lightweight-kubernetes-rancher",
           "url": "https://k3s.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1184,12 +1184,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1259,7 +1259,7 @@
           "id": "src-talos-linux-immutable-kubernetes-os",
           "url": "https://www.talos.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1274,12 +1274,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1354,7 +1354,7 @@
           "id": "src-portainer-community-container-management",
           "url": "https://www.portainer.io",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1369,12 +1369,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1444,7 +1444,7 @@
           "id": "src-helm-kubernetes-package-manager",
           "url": "https://helm.sh",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1459,12 +1459,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1534,7 +1534,7 @@
           "id": "src-argo-cd-gitops-kubernetes-delivery",
           "url": "https://argo-cd.readthedocs.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1549,12 +1549,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1624,7 +1624,7 @@
           "id": "src-flux-cd-gitops-kubernetes",
           "url": "https://fluxcd.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1639,12 +1639,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1714,7 +1714,7 @@
           "id": "src-k9s-kubernetes-cli-cluster-manager",
           "url": "https://k9scli.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1729,12 +1729,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1804,7 +1804,7 @@
           "id": "src-lens-openlens-headlamp-k8s-ui",
           "url": "https://headlamp.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1819,12 +1819,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1894,7 +1894,7 @@
           "id": "src-nomad-hashicorp-workload-orchestrator",
           "url": "https://developer.hashicorp.com/nomad",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1909,12 +1909,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1994,7 +1994,7 @@
           "id": "src-docker-hub-ghcr-container-registries",
           "url": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2009,12 +2009,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2084,7 +2084,7 @@
           "id": "src-skaffold-tilt-kubernetes-dev-loops",
           "url": "https://tilt.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2099,12 +2099,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2179,7 +2179,7 @@
           "id": "src-opentofu-open-source-terraform-iac",
           "url": "https://opentofu.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2194,12 +2194,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2274,7 +2274,7 @@
           "id": "src-terraform-cloud-hcp-free-tier",
           "url": "https://developer.hashicorp.com/terraform",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2289,12 +2289,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2369,7 +2369,7 @@
           "id": "src-pulumi-open-source-cloud-iac",
           "url": "https://www.pulumi.com/pricing/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2384,12 +2384,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2459,7 +2459,7 @@
           "id": "src-ansible-automation-configuration-mgmt",
           "url": "https://docs.ansible.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2474,12 +2474,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2549,7 +2549,7 @@
           "id": "src-crossplane-cloud-native-control-planes",
           "url": "https://www.crossplane.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2564,12 +2564,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2639,7 +2639,7 @@
           "id": "src-packer-automated-machine-images",
           "url": "https://developer.hashicorp.com/packer",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2654,12 +2654,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2729,7 +2729,7 @@
           "id": "src-cloud-init-multi-distribution-boot",
           "url": "https://cloud-init.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2744,12 +2744,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2819,7 +2819,7 @@
           "id": "src-vagrant-reproducible-vm-environments",
           "url": "https://developer.hashicorp.com/vagrant",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2834,12 +2834,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -2914,7 +2914,7 @@
           "id": "src-sst-serverless-stack-ion-iac",
           "url": "https://sst.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -2929,12 +2929,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3004,7 +3004,7 @@
           "id": "src-terragrunt-dry-terraform-opentofu",
           "url": "https://terragrunt.gruntwork.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3019,12 +3019,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3099,7 +3099,7 @@
           "id": "src-cloudflare-free-cdn-dns-ssl",
           "url": "https://www.cloudflare.com/plans/free/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3114,12 +3114,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3194,7 +3194,7 @@
           "id": "src-cloudflare-tunnels-cloudflared",
           "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3209,12 +3209,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3289,7 +3289,7 @@
           "id": "src-jsdelivr-open-source-cdn",
           "url": "https://www.jsdelivr.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3304,12 +3304,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3379,7 +3379,7 @@
           "id": "src-unpkg-global-npm-cdn",
           "url": "https://unpkg.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3394,12 +3394,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3469,7 +3469,7 @@
           "id": "src-cdnjs-cloudflare-oss-library-cdn",
           "url": "https://cdnjs.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3484,12 +3484,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3564,7 +3564,7 @@
           "id": "src-duckdns-free-dynamic-dns",
           "url": "https://www.duckdns.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3579,12 +3579,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3659,7 +3659,7 @@
           "id": "src-desec-io-free-secure-dnssec-hosting",
           "url": "https://desec.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3674,12 +3674,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3854,7 +3854,7 @@
           "id": "src-bunny-net-cdn-dns-free-trial",
           "url": "https://bunny.net/dns/",
           "source_type": "official_pricing",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3869,12 +3869,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -3949,7 +3949,7 @@
           "id": "src-bore-localtunnel-expose-localhost",
           "url": "https://github.com/ekzhang/bore",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -3964,12 +3964,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4044,7 +4044,7 @@
           "id": "src-proxmox-virtual-environment-ve",
           "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4059,12 +4059,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4134,7 +4134,7 @@
           "id": "src-openstack-open-source-cloud-iaas",
           "url": "https://www.openstack.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4149,12 +4149,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4224,7 +4224,7 @@
           "id": "src-apache-cloudstack-iaas-cloud",
           "url": "https://cloudstack.apache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4239,12 +4239,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4319,7 +4319,7 @@
           "id": "src-incus-lxd-system-containers-vms",
           "url": "https://linuxcontainers.org/incus/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4334,12 +4334,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4409,7 +4409,7 @@
           "id": "src-xcp-ng-xen-orchestra-hypervisor",
           "url": "https://xcp-ng.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4424,12 +4424,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4499,7 +4499,7 @@
           "id": "src-harvester-cloud-native-hci",
           "url": "https://harvesterhci.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4514,12 +4514,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4589,7 +4589,7 @@
           "id": "src-firecracker-microvm-serverless-vmm",
           "url": "https://firecracker-microvm.github.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4604,12 +4604,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4679,7 +4679,7 @@
           "id": "src-qemu-kvm-open-source-virtualization",
           "url": "https://www.qemu.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4694,12 +4694,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4769,7 +4769,7 @@
           "id": "src-multipass-canonical-ubuntu-vms",
           "url": "https://canonical.com/multipass",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4784,12 +4784,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -4859,7 +4859,7 @@
           "id": "src-lima-linux-virtual-machines-mac",
           "url": "https://lima-vm.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -4874,12 +4874,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": "Live-verified 200 OK."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

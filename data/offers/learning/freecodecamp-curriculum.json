@@ -12,13 +12,28 @@
     "subcategory": "Programming Courses",
     "resource_type": "course",
     "pricing_model": "completely_free",
-    "tags": ["React", "JavaScript", "Python", "Web Development", "Certifications", "No Card"]
+    "tags": [
+      "React",
+      "JavaScript",
+      "Python",
+      "Web Development",
+      "Certifications",
+      "No Card"
+    ]
   },
   "description": "Self-paced interactive coding curriculum covering responsive web design, JavaScript algorithms, React frontends, relational databases, and Python.",
   "access": {
     "free_limits": [
-      { "name": "Full interactive curriculum", "value": "All certifications", "period": "unlimited" },
-      { "name": "Verified certificates", "value": "Included free", "period": "per completion" }
+      {
+        "name": "Full interactive curriculum",
+        "value": "All certifications",
+        "period": "unlimited"
+      },
+      {
+        "name": "Verified certificates",
+        "value": "Included free",
+        "period": "per completion"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone worldwide."
   },
   "links": {
@@ -48,7 +65,14 @@
   "learning": {
     "format": "course",
     "difficulty": "beginner",
-    "topics": ["Web Development", "JavaScript", "React", "Python", "SQL", "Algorithms"],
+    "topics": [
+      "Web Development",
+      "JavaScript",
+      "React",
+      "Python",
+      "SQL",
+      "Algorithms"
+    ],
     "language": "English (localized tracks available)"
   },
   "evidence": {
@@ -72,12 +96,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-08",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-05",
-    "updated_at": "2026-11-08",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

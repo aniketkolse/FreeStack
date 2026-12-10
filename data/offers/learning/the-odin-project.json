@@ -12,13 +12,28 @@
     "subcategory": "Programming Courses",
     "resource_type": "course",
     "pricing_model": "open_source",
-    "tags": ["Full Stack", "JavaScript", "React", "Node.js", "Ruby on Rails", "Git"]
+    "tags": [
+      "Full Stack",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Ruby on Rails",
+      "Git"
+    ]
   },
   "description": "Project-based open-source full-stack web development curriculum teaching HTML, CSS, Git, JavaScript, React, Node.js, and SQL in your real local dev environment.",
   "access": {
     "free_limits": [
-      { "name": "Full-stack paths & projects", "value": "100% open source", "period": "unlimited" },
-      { "name": "Paywalls or upsells", "value": 0, "period": "none" }
+      {
+        "name": "Full-stack paths & projects",
+        "value": "100% open source",
+        "period": "unlimited"
+      },
+      {
+        "name": "Paywalls or upsells",
+        "value": 0,
+        "period": "none"
+      }
     ],
     "requirements": {
       "account_required": "not_required",
@@ -36,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to anyone."
   },
   "links": {
@@ -48,7 +65,14 @@
   "learning": {
     "format": "course",
     "difficulty": "beginner",
-    "topics": ["Web Development", "JavaScript", "React", "Node.js", "Git", "SQL"],
+    "topics": [
+      "Web Development",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Git",
+      "SQL"
+    ],
     "language": "English"
   },
   "evidence": {
@@ -72,12 +96,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-05",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-08",
-    "updated_at": "2026-11-05",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

@@ -12,7 +12,14 @@
     "subcategory": "Database & Data MCP",
     "resource_type": "mcp_server",
     "pricing_model": "open_source",
-    "tags": ["mcp", "supabase", "postgresql", "sql", "migrations", "edge-functions"]
+    "tags": [
+      "mcp",
+      "supabase",
+      "postgresql",
+      "sql",
+      "migrations",
+      "edge-functions"
+    ]
   },
   "description": "Official Supabase MCP server that connects Cursor, Windsurf, Claude Desktop, and AI agents directly to your Supabase Postgres tables, SQL migrations, logs, and Edge Functions.",
   "access": {
@@ -44,7 +51,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to all developers globally."
   },
   "links": {
@@ -59,7 +68,7 @@
         "id": "src-supabase-mcp",
         "url": "https://supabase.com/docs/guides/getting-started/mcp",
         "source_type": "official_docs",
-        "checked_at": "2026-11-12"
+        "checked_at": "2026-12-10"
       }
     ],
     "claims": [
@@ -74,12 +83,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified official Supabase MCP documentation."
   },
   "metadata": {
     "created_at": "2026-11-12",
-    "updated_at": "2026-11-12",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

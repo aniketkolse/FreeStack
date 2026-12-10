@@ -12,13 +12,27 @@
     "subcategory": "UI & Graphic Design",
     "resource_type": "software",
     "pricing_model": "open_source",
-    "tags": ["Open Source", "SVG", "UI Design", "CSS Grid", "Self-Hostable"]
+    "tags": [
+      "Open Source",
+      "SVG",
+      "UI Design",
+      "CSS Grid",
+      "Self-Hostable"
+    ]
   },
   "description": "Open-source web-based UI design and prototyping platform using native SVG, CSS Flexbox, and CSS Grid layouts with unlimited files on the hosted cloud.",
   "access": {
     "free_limits": [
-      { "name": "Design files & editors", "value": "Unlimited", "period": "hosted Starter tier" },
-      { "name": "Self-hosting license", "value": "MPL-2.0 Open Source", "period": "unrestricted" }
+      {
+        "name": "Design files & editors",
+        "value": "Unlimited",
+        "period": "hosted Starter tier"
+      },
+      {
+        "name": "Self-hosting license",
+        "value": "MPL-2.0 Open Source",
+        "period": "unrestricted"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -36,7 +50,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to individuals, teams, and self-hosters."
   },
   "links": {
@@ -66,12 +82,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-06",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-16",
-    "updated_at": "2026-11-06",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

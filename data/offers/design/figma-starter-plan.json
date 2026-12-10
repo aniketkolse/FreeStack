@@ -12,14 +12,32 @@
     "subcategory": "UI & Graphic Design",
     "resource_type": "software",
     "pricing_model": "freemium",
-    "tags": ["UI Design", "Prototyping", "FigJam", "Collaboration", "No Card"]
+    "tags": [
+      "UI Design",
+      "Prototyping",
+      "FigJam",
+      "Collaboration",
+      "No Card"
+    ]
   },
   "description": "Browser-based collaborative UI design, vector editing, and interactive prototyping tool with unlimited personal drafts.",
   "access": {
     "free_limits": [
-      { "name": "Personal drafts", "value": "Unlimited", "period": "ongoing" },
-      { "name": "Team collaborative files", "value": 3, "period": "per starter team" },
-      { "name": "Pages per team file", "value": 3, "period": "per file" }
+      {
+        "name": "Personal drafts",
+        "value": "Unlimited",
+        "period": "ongoing"
+      },
+      {
+        "name": "Team collaborative files",
+        "value": 3,
+        "period": "per starter team"
+      },
+      {
+        "name": "Pages per team file",
+        "value": 3,
+        "period": "per file"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -37,7 +55,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to everyone; students qualify for free Professional upgrade."
   },
   "links": {
@@ -67,12 +87,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-08",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-07",
-    "updated_at": "2026-11-08",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

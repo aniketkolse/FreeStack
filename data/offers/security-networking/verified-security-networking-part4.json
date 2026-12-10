@@ -13,12 +13,23 @@
       "subcategory": "Code, Container, Cloud & Supply-Chain Security",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Container Security", "Vulnerability Scanner", "SBOM", "IaC Security", "Kubernetes", "Apache 2.0"]
+      "tags": [
+        "Container Security",
+        "Vulnerability Scanner",
+        "SBOM",
+        "IaC Security",
+        "Kubernetes",
+        "Apache 2.0"
+      ]
     },
     "description": "Comprehensive, versatile open-source security scanner by Aqua Security that finds OS/language vulnerabilities (CVEs), IaC misconfigurations, hardcoded secrets, and software bill of materials (SBOM) issues across container images, filesystems, Git repos, VM images, and Kubernetes clusters.",
     "access": {
       "free_limits": [
-        { "name": "Trivy CLI, Kubernetes Operator & GitHub Action", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Trivy CLI, Kubernetes Operator & GitHub Action",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -36,7 +47,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -52,7 +65,7 @@
           "id": "src-trivy-aqua-container-vulnerability-scanner",
           "url": "https://trivy.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -67,12 +80,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-core"
     }
@@ -91,13 +104,27 @@
       "subcategory": "Code, Container, Cloud & Supply-Chain Security",
       "resource_type": "developer_tool",
       "pricing_model": "free_tier",
-      "tags": ["SAST", "Static Code Analysis", "30+ Languages", "Custom Security Rules", "CI/CD"]
+      "tags": [
+        "SAST",
+        "Static Code Analysis",
+        "30+ Languages",
+        "Custom Security Rules",
+        "CI/CD"
+      ]
     },
     "description": "Fast, syntax-aware static application security testing (SAST) tool supporting 30+ programming languages with 3,000+ community security rules and intuitive pattern matching that looks like the source code you already write.",
     "access": {
       "free_limits": [
-        { "name": "Semgrep CLI & Community Rule Registry (3,000+ rules)", "value": "Free & open source (LGPL 2.1)", "period": "unlimited" },
-        { "name": "Semgrep Cloud Platform Free Tier", "value": "Up to 10 contributors on private repos (unlimited on public repos)", "period": "always free" }
+        {
+          "name": "Semgrep CLI & Community Rule Registry (3,000+ rules)",
+          "value": "Free & open source (LGPL 2.1)",
+          "period": "unlimited"
+        },
+        {
+          "name": "Semgrep Cloud Platform Free Tier",
+          "value": "Up to 10 contributors on private repos (unlimited on public repos)",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -115,7 +142,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -146,12 +175,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -170,13 +199,27 @@
       "subcategory": "Code, Container, Cloud & Supply-Chain Security",
       "resource_type": "cloud_service",
       "pricing_model": "free_tier",
-      "tags": ["SAST", "SCA Dependency Scanning", "Container Security", "Terraform IaC", "IDE Extensions"]
+      "tags": [
+        "SAST",
+        "SCA Dependency Scanning",
+        "Container Security",
+        "Terraform IaC",
+        "IDE Extensions"
+      ]
     },
     "description": "Developer-first application security platform scanning custom source code (Snyk Code), open-source dependencies (Snyk Open Source), container images (Snyk Container), and Infrastructure-as-Code (Snyk IaC) directly in VS Code, JetBrains, CLI, and GitHub PRs.",
     "access": {
       "free_limits": [
-        { "name": "Snyk Open Source & Snyk Code tests", "value": "200 Open Source tests + 100 Snyk Code SAST tests/month", "period": "monthly" },
-        { "name": "Snyk Container & Snyk IaC tests", "value": "100 Container tests + 300 IaC tests/month", "period": "monthly" }
+        {
+          "name": "Snyk Open Source & Snyk Code tests",
+          "value": "200 Open Source tests + 100 Snyk Code SAST tests/month",
+          "period": "monthly"
+        },
+        {
+          "name": "Snyk Container & Snyk IaC tests",
+          "value": "100 Container tests + 300 IaC tests/month",
+          "period": "monthly"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -194,7 +237,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -225,12 +270,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -249,12 +294,22 @@
       "subcategory": "Code, Container, Cloud & Supply-Chain Security",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Code Security", "Static Analysis", "Security Hotspots", "SonarLint", "30+ Languages"]
+      "tags": [
+        "Code Security",
+        "Static Analysis",
+        "Security Hotspots",
+        "SonarLint",
+        "30+ Languages"
+      ]
     },
     "description": "Self-hosted open-source static code analysis server (SonarQube Community Build) and free IDE extension (SonarQube for IDE / SonarLint) detecting security vulnerabilities, OWASP Top 10 security hotspots, secrets, and bugs across 30+ languages.",
     "access": {
       "free_limits": [
-        { "name": "SonarQube Community Build Server & SonarQube for IDE", "value": "100% free & open source (LGPLv3)", "period": "unlimited" }
+        {
+          "name": "SonarQube Community Build Server & SonarQube for IDE",
+          "value": "100% free & open source (LGPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -272,7 +327,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -288,7 +345,7 @@
           "id": "src-sonarqube-community-build-code-security",
           "url": "https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -303,12 +360,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -327,12 +384,24 @@
       "subcategory": "TLS, PKI & Secrets Management",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["SSO", "Identity Provider", "OAuth2 / OIDC", "SAML", "LDAP", "Passkeys", "Reverse Proxy Auth"]
+      "tags": [
+        "SSO",
+        "Identity Provider",
+        "OAuth2 / OIDC",
+        "SAML",
+        "LDAP",
+        "Passkeys",
+        "Reverse Proxy Auth"
+      ]
     },
     "description": "Flexible open-source Identity Provider (IdP) designed to drop into existing environments — supporting OAuth 2.0, OpenID Connect (OIDC), SAML 2.0, LDAP, RADIUS, SCIM, Passkeys/WebAuthn, and forward-auth reverse proxy integration with Traefik, Caddy, and NGINX.",
     "access": {
       "free_limits": [
-        { "name": "authentik Open-Source Server (Docker Compose & Helm)", "value": "100% free & open source (MIT)", "period": "unlimited users" }
+        {
+          "name": "authentik Open-Source Server (Docker Compose & Helm)",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited users"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -350,7 +419,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -366,7 +437,7 @@
           "id": "src-authentik-open-source-identity-provider",
           "url": "https://goauthentik.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -381,12 +452,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -405,12 +476,23 @@
       "subcategory": "TLS, PKI & Secrets Management",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["SSO", "2FA / WebAuthn", "OpenID Connect", "Traefik & Caddy", "NGINX", "Go"]
+      "tags": [
+        "SSO",
+        "2FA / WebAuthn",
+        "OpenID Connect",
+        "Traefik & Caddy",
+        "NGINX",
+        "Go"
+      ]
     },
     "description": "Lightweight single-binary open-source authentication and authorization server providing two-factor authentication (Passkeys/WebAuthn, TOTP, Duo) and Certified OpenID Connect 1.0 SSO in front of Traefik, Caddy, NGINX, Envoy, and HAProxy.",
     "access": {
       "free_limits": [
-        { "name": "Authelia Server, OIDC Provider & ForwardAuth Portal", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Authelia Server, OIDC Provider & ForwardAuth Portal",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -428,7 +510,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -444,7 +528,7 @@
           "id": "src-authelia-open-source-2fa-sso-portal",
           "url": "https://www.authelia.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -459,12 +543,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -483,12 +567,22 @@
       "subcategory": "TLS, PKI & Secrets Management",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Password Manager", "OpenPGP Encryption", "Team Credential Sharing", "CLI & API", "AGPLv3"]
+      "tags": [
+        "Password Manager",
+        "OpenPGP Encryption",
+        "Team Credential Sharing",
+        "CLI & API",
+        "AGPLv3"
+      ]
     },
     "description": "Open-source password and credential manager built specifically for DevOps and engineering teams — using end-to-end OpenPGP encryption, granular role-based sharing, browser extensions, mobile apps, and a full REST API.",
     "access": {
       "free_limits": [
-        { "name": "Passbolt Community Edition (Docker, Debian, Ubuntu, Helm)", "value": "100% free & open source (AGPLv3) for unlimited users", "period": "unlimited" }
+        {
+          "name": "Passbolt Community Edition (Docker, Debian, Ubuntu, Helm)",
+          "value": "100% free & open source (AGPLv3) for unlimited users",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -506,7 +600,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -522,7 +618,7 @@
           "id": "src-passbolt-open-source-team-password-manager",
           "url": "https://www.passbolt.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -537,12 +633,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -561,12 +657,23 @@
       "subcategory": "TLS, PKI & Secrets Management",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Bitwarden Compatible", "Rust", "Password Manager", "Passkeys", "Low RAM (~15 MB)", "GPLv3"]
+      "tags": [
+        "Bitwarden Compatible",
+        "Rust",
+        "Password Manager",
+        "Passkeys",
+        "Low RAM (~15 MB)",
+        "GPLv3"
+      ]
     },
     "description": "Alternative open-source implementation of the Bitwarden server API written in Rust and SQLite/PostgreSQL — running in ~15 MB of RAM while supporting organizations, collections, emergency access, Bitwarden Send, TOTP, and Passkeys.",
     "access": {
       "free_limits": [
-        { "name": "Vaultwarden Server & Built-In Web Vault", "value": "100% free & open source (GPLv3)", "period": "unlimited users & organizations" }
+        {
+          "name": "Vaultwarden Server & Built-In Web Vault",
+          "value": "100% free & open source (GPLv3)",
+          "period": "unlimited users & organizations"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -584,7 +691,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -600,7 +709,7 @@
           "id": "src-vaultwarden-lightweight-rust-bitwarden-server",
           "url": "https://github.com/dani-garcia/vaultwarden",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -615,12 +724,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -639,12 +748,23 @@
       "subcategory": "Zero Trust, VPN & Mesh Networking",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Zero Trust Proxy", "BeyondCorp", "Envoy Powered", "mTLS", "OIDC", "SSH & TCP Tunneling"]
+      "tags": [
+        "Zero Trust Proxy",
+        "BeyondCorp",
+        "Envoy Powered",
+        "mTLS",
+        "OIDC",
+        "SSH & TCP Tunneling"
+      ]
     },
     "description": "Open-source identity-aware access proxy built on Envoy that enables clientless Zero Trust access (Google BeyondCorp model) to internal web apps, Kubernetes clusters, SSH, and TCP services using your existing OIDC identity provider.",
     "access": {
       "free_limits": [
-        { "name": "Pomerium Core Open-Source Proxy & Ingress Controller", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Pomerium Core Open-Source Proxy & Ingress Controller",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -662,7 +782,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -678,7 +800,7 @@
           "id": "src-pomerium-identity-aware-zero-trust-proxy",
           "url": "https://www.pomerium.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -693,12 +815,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -717,12 +839,22 @@
       "subcategory": "Zero Trust, VPN & Mesh Networking",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Self-Hosted Cloudflare Tunnel", "WireGuard", "Traefik", "Zero Trust", "NAT Traversal"]
+      "tags": [
+        "Self-Hosted Cloudflare Tunnel",
+        "WireGuard",
+        "Traefik",
+        "Zero Trust",
+        "NAT Traversal"
+      ]
     },
     "description": "Self-hosted open-source alternative to Cloudflare Tunnels combining WireGuard encrypted site-to-site tunnels (Newt), Traefik automatic Let's Encrypt reverse proxying, and built-in SSO/2FA access control behind CG-NAT without opening firewall ports.",
     "access": {
       "free_limits": [
-        { "name": "Pangolin Server, Gerbil WireGuard Manager & Newt Tunnel Client", "value": "100% free & open source (AGPLv3)", "period": "unlimited" }
+        {
+          "name": "Pangolin Server, Gerbil WireGuard Manager & Newt Tunnel Client",
+          "value": "100% free & open source (AGPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -740,7 +872,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -756,7 +890,7 @@
           "id": "src-pangolin-self-hosted-tunneled-reverse-proxy",
           "url": "https://github.com/fosrl/pangolin",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -771,12 +905,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -795,13 +929,27 @@
       "subcategory": "Zero Trust, VPN & Mesh Networking",
       "resource_type": "developer_tool",
       "pricing_model": "completely_free",
-      "tags": ["Cloudflare Tunnel", "ngrok Alternative", "trycloudflare.com", "Zero Inbound Ports", "Apache 2.0"]
+      "tags": [
+        "Cloudflare Tunnel",
+        "ngrok Alternative",
+        "trycloudflare.com",
+        "Zero Inbound Ports",
+        "Apache 2.0"
+      ]
     },
     "description": "Open-source Cloudflare Tunnel client (`cloudflared`) that creates outbound-only encrypted QUIC/HTTP2 tunnels from any localhost server or private VPC to Cloudflare's global edge — including instant zero-account `trycloudflare.com` quick tunnels (`cloudflared tunnel --url http://localhost:3000`).",
     "access": {
       "free_limits": [
-        { "name": "Quick Tunnels (*.trycloudflare.com)", "value": "100% free with zero account required", "period": "unlimited" },
-        { "name": "Named Custom-Domain Tunnels", "value": "Up to 1,000 tunnels per account", "period": "always free" }
+        {
+          "name": "Quick Tunnels (*.trycloudflare.com)",
+          "value": "100% free with zero account required",
+          "period": "unlimited"
+        },
+        {
+          "name": "Named Custom-Domain Tunnels",
+          "value": "Up to 1,000 tunnels per account",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -819,7 +967,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -835,7 +985,7 @@
           "id": "src-cloudflared-argo-tunnel-daemon",
           "url": "https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -850,12 +1000,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -874,12 +1024,22 @@
       "subcategory": "Zero Trust, VPN & Mesh Networking",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["TCP/UDP Tunnel", "SOCKS5 Proxy", "Reverse Port Forwarding", "SSH over WebSockets", "Go"]
+      "tags": [
+        "TCP/UDP Tunnel",
+        "SOCKS5 Proxy",
+        "Reverse Port Forwarding",
+        "SSH over WebSockets",
+        "Go"
+      ]
     },
     "description": "Single-executable Go client and server that transports arbitrary TCP and UDP traffic plus SOCKS5 proxies over HTTP/WebSockets encrypted via SSH — ideal for crossing restrictive corporate firewalls and NATs.",
     "access": {
       "free_limits": [
-        { "name": "Chisel single binary (client & server)", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "Chisel single binary (client & server)",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -897,7 +1057,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -913,7 +1075,7 @@
           "id": "src-chisel-fast-tcp-udp-tunnel-over-http",
           "url": "https://github.com/jpillora/chisel",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -928,12 +1090,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -952,12 +1114,22 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Intercepting Proxy", "HTTPS / TLS Inspection", "HTTP/3 & QUIC", "WebSockets", "Python Scripting"]
+      "tags": [
+        "Intercepting Proxy",
+        "HTTPS / TLS Inspection",
+        "HTTP/3 & QUIC",
+        "WebSockets",
+        "Python Scripting"
+      ]
     },
     "description": "Free and open-source interactive HTTPS/TLS intercepting proxy (`mitmproxy` TUI, `mitmweb` browser UI, and `mitmdump` CLI) supporting HTTP/1, HTTP/2, HTTP/3 (QUIC), WebSockets, WireGuard transparent mode, and Python traffic-modification scripts.",
     "access": {
       "free_limits": [
-        { "name": "mitmproxy, mitmweb & mitmdump suite", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "mitmproxy, mitmweb & mitmdump suite",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -975,7 +1147,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -991,7 +1165,7 @@
           "id": "src-mitmproxy-interactive-tls-intercepting-proxy",
           "url": "https://mitmproxy.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1006,12 +1180,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1030,12 +1204,22 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Reverse Engineering", "Decompiler", "Disassembler", "Malware Analysis", "x86 / ARM / RISC-V"]
+      "tags": [
+        "Reverse Engineering",
+        "Decompiler",
+        "Disassembler",
+        "Malware Analysis",
+        "x86 / ARM / RISC-V"
+      ]
     },
     "description": "Enterprise-grade open-source software reverse engineering (SRE) suite developed by the NSA Research Directorate — featuring a multi-architecture decompiler (x86_64, ARM, AArch64, MIPS, PowerPC, RISC-V), interactive disassembler, binary diffing, collaborative server, and Python/Java scripting.",
     "access": {
       "free_limits": [
-        { "name": "Full Ghidra Reverse Engineering Suite & Decompiler", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Full Ghidra Reverse Engineering Suite & Decompiler",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1053,7 +1237,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1069,7 +1255,7 @@
           "id": "src-ghidra-nsa-software-reverse-engineering",
           "url": "https://ghidra-sre.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1084,12 +1270,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1108,12 +1294,23 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Reverse Engineering", "Binary Exploitation", "Disassembler", "Debugger", "Hex Editor", "LGPLv3"]
+      "tags": [
+        "Reverse Engineering",
+        "Binary Exploitation",
+        "Disassembler",
+        "Debugger",
+        "Hex Editor",
+        "LGPLv3"
+      ]
     },
     "description": "Portable UNIX-like open-source reverse engineering framework and command-line toolset (`r2`, `rabin2`, `radiff2`, `rafind2`) plus the official Iaito Qt GUI for disassembling, debugging, patching, and analyzing binaries across 60+ CPU architectures.",
     "access": {
       "free_limits": [
-        { "name": "Radare2 CLI framework, r2ghidra decompiler & Iaito GUI", "value": "100% free & open source (LGPLv3)", "period": "unlimited" }
+        {
+          "name": "Radare2 CLI framework, r2ghidra decompiler & Iaito GUI",
+          "value": "100% free & open source (LGPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1131,7 +1328,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1147,7 +1346,7 @@
           "id": "src-radare2-rizin-cutter-reverse-engineering",
           "url": "https://rada.re",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1162,12 +1361,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1186,12 +1385,22 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Dynamic Instrumentation", "Mobile App Security", "Android & iOS", "SSL Pinning Bypass", "JavaScript Hooks"]
+      "tags": [
+        "Dynamic Instrumentation",
+        "Mobile App Security",
+        "Android & iOS",
+        "SSL Pinning Bypass",
+        "JavaScript Hooks"
+      ]
     },
     "description": "Dynamic instrumentation toolkit that lets security researchers inject JavaScript/TypeScript snippets (`gumjs`) directly into live native apps on Windows, macOS, GNU/Linux, iOS, Android, and QNX to hook functions, inspect memory, and trace crypto APIs in real time.",
     "access": {
       "free_limits": [
-        { "name": "Frida CLI, frida-server & language bindings", "value": "100% free & open source (wxWindows Library Licence)", "period": "unlimited" }
+        {
+          "name": "Frida CLI, frida-server & language bindings",
+          "value": "100% free & open source (wxWindows Library Licence)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1209,7 +1418,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1225,7 +1436,7 @@
           "id": "src-frida-dynamic-instrumentation-toolkit",
           "url": "https://frida.re",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1240,12 +1451,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1264,12 +1475,22 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Network Protocols", "SMB & MSRPC", "Kerberos", "Active Directory", "Python Security"]
+      "tags": [
+        "Network Protocols",
+        "SMB & MSRPC",
+        "Kerberos",
+        "Active Directory",
+        "Python Security"
+      ]
     },
     "description": "Collection of open-source Python classes and CLI scripts (`psexec.py`, `secretsdump.py`, `ntlmrelayx.py`, `GetNPUsers.py`, `smbserver.py`) for constructing, decoding, and auditing low-level network protocols including IP, TCP, UDP, SMB1-3, MSRPC, NTLM, and Kerberos.",
     "access": {
       "free_limits": [
-        { "name": "Impacket Python Library & 40+ Protocol Assessment Scripts", "value": "100% free & open source", "period": "unlimited" }
+        {
+          "name": "Impacket Python Library & 40+ Protocol Assessment Scripts",
+          "value": "100% free & open source",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1287,7 +1508,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1303,7 +1526,7 @@
           "id": "src-impacket-network-protocols-security-python",
           "url": "https://github.com/fortra/impacket",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1318,12 +1541,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
-      "notes": null
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified on 2026-12-10."
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1342,12 +1565,22 @@
       "subcategory": "Security Testing Tools",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Active Directory Security", "SMB / WinRM / LDAP", "Pentesting", "CrackMapExec Successor", "BSD-2-Clause"]
+      "tags": [
+        "Active Directory Security",
+        "SMB / WinRM / LDAP",
+        "Pentesting",
+        "CrackMapExec Successor",
+        "BSD-2-Clause"
+      ]
     },
     "description": "Community-maintained open-source successor to CrackMapExec (`nxc`) that automates security assessment of large Active Directory networks across SMB, LDAP, WinRM, MSSQL, SSH, FTP, RDP, WMI, and VNC protocols.",
     "access": {
       "free_limits": [
-        { "name": "NetExec (nxc) CLI & protocol modules", "value": "100% free & open source (BSD-2-Clause)", "period": "unlimited" }
+        {
+          "name": "NetExec (nxc) CLI & protocol modules",
+          "value": "100% free & open source (BSD-2-Clause)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1365,7 +1598,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1381,7 +1616,7 @@
           "id": "src-responder-netexec-active-directory-audit",
           "url": "https://www.netexec.wiki",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1396,12 +1631,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1420,12 +1655,22 @@
       "subcategory": "Scanning Utilities",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Active Directory", "Entra ID / Azure", "Graph Theory", "Attack Path Management", "Apache 2.0"]
+      "tags": [
+        "Active Directory",
+        "Entra ID / Azure",
+        "Graph Theory",
+        "Attack Path Management",
+        "Apache 2.0"
+      ]
     },
     "description": "Open-source graph-theory security tool by SpecterOps (`BloodHound CE`, `SharpHound`, and `AzureHound`) that maps hidden identity relationships and privilege escalation paths across Active Directory and Microsoft Entra ID.",
     "access": {
       "free_limits": [
-        { "name": "BloodHound Community Edition Server, SharpHound & AzureHound", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "BloodHound Community Edition Server, SharpHound & AzureHound",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1443,7 +1688,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1459,7 +1706,7 @@
           "id": "src-bloodhound-community-edition-ad-graph",
           "url": "https://bloodhound.specterops.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1474,12 +1721,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1498,12 +1745,22 @@
       "subcategory": "Scanning Utilities",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Linux Hardening", "System Auditing", "Compliance", "Agentless Shell Script", "GPLv3"]
+      "tags": [
+        "Linux Hardening",
+        "System Auditing",
+        "Compliance",
+        "Agentless Shell Script",
+        "GPLv3"
+      ]
     },
     "description": "Battle-tested open-source security auditing tool for Linux, macOS, and BSD systems that runs hundreds of in-depth local host checks covering kernel parameters, SSH configuration, PAM, firewalls, file permissions, and systemd sandboxing.",
     "access": {
       "free_limits": [
-        { "name": "Lynis Security Auditing CLI", "value": "100% free & open source (GPLv3)", "period": "unlimited" }
+        {
+          "name": "Lynis Security Auditing CLI",
+          "value": "100% free & open source (GPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1521,7 +1778,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1537,7 +1796,7 @@
           "id": "src-lynis-cisofy-linux-security-auditing",
           "url": "https://cisofy.com/lynis/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1552,12 +1811,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1576,12 +1835,22 @@
       "subcategory": "SIEM, IDS/IPS & Threat Intelligence",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Endpoint Security", "SQL Telemetry", "Linux / macOS / Windows", "File Integrity Monitoring", "Apache 2.0"]
+      "tags": [
+        "Endpoint Security",
+        "SQL Telemetry",
+        "Linux / macOS / Windows",
+        "File Integrity Monitoring",
+        "Apache 2.0"
+      ]
     },
     "description": "Linux Foundation open-source endpoint visibility agent that exposes an operating system (Linux, macOS, Windows, FreeBSD) as a high-performance relational database — letting you query running processes, open sockets, kernel modules, and persistence hooks using standard SQL.",
     "access": {
       "free_limits": [
-        { "name": "osqueryi interactive shell & osqueryd daemon", "value": "100% free & open source (Apache 2.0 / GPLv2)", "period": "unlimited" }
+        {
+          "name": "osqueryi interactive shell & osqueryd daemon",
+          "value": "100% free & open source (Apache 2.0 / GPLv2)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1599,7 +1868,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1615,7 +1886,7 @@
           "id": "src-osquery-sql-powered-endpoint-visibility",
           "url": "https://osquery.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1630,12 +1901,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1654,12 +1925,22 @@
       "subcategory": "SIEM, IDS/IPS & Threat Intelligence",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["DFIR", "Incident Response", "Threat Hunting", "VQL", "Endpoint Visibility"]
+      "tags": [
+        "DFIR",
+        "Incident Response",
+        "Threat Hunting",
+        "VQL",
+        "Endpoint Visibility"
+      ]
     },
     "description": "Advanced open-source endpoint monitoring, digital forensics, and cyber incident response platform powered by the Velociraptor Query Language (VQL) — enabling real-time artifact collection and threat hunting across thousands of Windows, Linux, and macOS hosts.",
     "access": {
       "free_limits": [
-        { "name": "Velociraptor Server, Agent & Artifact Exchange", "value": "100% free & open source", "period": "unlimited endpoints" }
+        {
+          "name": "Velociraptor Server, Agent & Artifact Exchange",
+          "value": "100% free & open source",
+          "period": "unlimited endpoints"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1677,7 +1958,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1693,7 +1976,7 @@
           "id": "src-velociraptor-digital-forensics-incident-response",
           "url": "https://docs.velociraptor.app",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1708,12 +1991,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1732,12 +2015,22 @@
       "subcategory": "SIEM, IDS/IPS & Threat Intelligence",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Threat Intelligence", "IOC Sharing", "STIX / TAXII", "Suricata / YARA Export", "GPLv3"]
+      "tags": [
+        "Threat Intelligence",
+        "IOC Sharing",
+        "STIX / TAXII",
+        "Suricata / YARA Export",
+        "GPLv3"
+      ]
     },
     "description": "Industry-standard open-source threat intelligence and malware information sharing platform used by CERTs and SOCs worldwide to collect, correlate, and export Indicators of Compromise (IOCs) directly to Suricata, Snort, Zeek, YARA, and SIEMs.",
     "access": {
       "free_limits": [
-        { "name": "MISP Server, Taxonomies, Threat Feeds & PyMISP API", "value": "100% free & open source (GPLv3)", "period": "unlimited" }
+        {
+          "name": "MISP Server, Taxonomies, Threat Feeds & PyMISP API",
+          "value": "100% free & open source (GPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1755,7 +2048,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1771,7 +2066,7 @@
           "id": "src-misp-open-source-threat-intelligence",
           "url": "https://www.misp-project.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1786,12 +2081,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1810,12 +2105,22 @@
       "subcategory": "SIEM, IDS/IPS & Threat Intelligence",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Cyber Threat Intelligence", "MITRE ATT&CK", "STIX 2.1", "Knowledge Graph", "Apache 2.0"]
+      "tags": [
+        "Cyber Threat Intelligence",
+        "MITRE ATT&CK",
+        "STIX 2.1",
+        "Knowledge Graph",
+        "Apache 2.0"
+      ]
     },
     "description": "Modern open-source Cyber Threat Intelligence (CTI) platform built on a STIX 2.1 knowledge graph and MITRE ATT&CK framework with 300+ threat feed connectors (AlienVault OTX, VirusTotal, AbuseIPDB, MISP, Shodan).",
     "access": {
       "free_limits": [
-        { "name": "OpenCTI Community Edition & 300+ Connectors", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "OpenCTI Community Edition & 300+ Connectors",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1833,7 +2138,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1849,7 +2156,7 @@
           "id": "src-opencti-open-cyber-threat-intelligence",
           "url": "https://www.opencti.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1864,12 +2171,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1888,12 +2195,23 @@
       "subcategory": "DNS, Firewall, WAF & DDoS Protection",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["WAF", "OWASP Core Rule Set", "Bot Mitigation", "Auto Let's Encrypt", "NGINX", "AGPLv3"]
+      "tags": [
+        "WAF",
+        "OWASP Core Rule Set",
+        "Bot Mitigation",
+        "Auto Let's Encrypt",
+        "NGINX",
+        "AGPLv3"
+      ]
     },
     "description": "Full-featured open-source Next-Gen Web Application Firewall (WAF) built on NGINX with a modern web UI — integrating ModSecurity OWASP CRS, automated Let's Encrypt TLS, rate limiting, antibot challenges, IP blackholing, and CrowdSec/ClamAV plugins.",
     "access": {
       "free_limits": [
-        { "name": "BunkerWeb WAF Engine, Web UI & Community Plugins", "value": "100% free & open source (AGPLv3)", "period": "unlimited" }
+        {
+          "name": "BunkerWeb WAF Engine, Web UI & Community Plugins",
+          "value": "100% free & open source (AGPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1911,7 +2229,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1927,7 +2247,7 @@
           "id": "src-bunkerweb-open-source-next-gen-waf",
           "url": "https://www.bunkerweb.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1942,12 +2262,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }

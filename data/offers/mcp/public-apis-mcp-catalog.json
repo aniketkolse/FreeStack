@@ -65,6 +65,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-ipstack-mcp-mcp",
+          "url": "https://ipstack.com/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "IPstack MCP MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -74,18 +81,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-ipstack-mcp-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://ipstack.com/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -153,6 +167,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-agent-nexus-mcp",
+          "url": "https://agentnexus.app",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Agent Nexus MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -162,18 +183,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-agent-nexus-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://agentnexus.app verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -237,6 +265,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/blockvectra/mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -245,6 +279,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/blockvectra/mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "BlockVectra: Blockchain RPC and indexed data; keyless documentation and chain discovery (Auth: apiKey, Transport: stdio, HTTP)",
@@ -255,14 +296,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -330,6 +371,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-cartviral-mcp",
+          "url": "https://cartviral.com/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "CartViral MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -339,18 +387,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-cartviral-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://cartviral.com/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -413,6 +468,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/TheHiddenPandaDev/catastro_gps_mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -421,6 +482,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/TheHiddenPandaDev/catastro_gps_mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Catastro GPS: Cadastral parcels in 29 European countries by reference, point or address (Auth: apiKey, Transport: stdio)",
@@ -431,14 +499,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -506,6 +574,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-company-facts-mcp",
+          "url": "https://companyfacts.dev",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Company Facts MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -515,18 +590,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-company-facts-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://companyfacts.dev verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -590,6 +672,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/lachy3433/contextfetch-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -598,6 +686,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/lachy3433/contextfetch-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "ContextFetch: Web search and any page as Markdown pruned to the query, plus research, crawl and site maps (Auth: No, Transport: stdio, HTTP)",
@@ -608,14 +703,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -684,6 +779,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-corpusai-cloud-pricing-mcp",
+          "url": "https://cloud.trycorpus.ai/docs#quick-start-for-agents",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "corpusAI Cloud Pricing MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -693,18 +795,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-corpusai-cloud-pricing-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://cloud.trycorpus.ai/docs#quick-start-for-agents verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -772,6 +881,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-council-of-ai-mcp",
+          "url": "https://councilof.ai/connect/claude/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Council of AI MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -781,18 +897,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-council-of-ai-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://councilof.ai/connect/claude/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -860,6 +983,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-coworkingview-mcp",
+          "url": "https://coworkingview.com/en/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "CoworkingView MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -869,18 +999,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-coworkingview-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://coworkingview.com/en/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -943,6 +1080,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/crawlbrulee/crawlbrulee-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -951,6 +1094,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/crawlbrulee/crawlbrulee-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "crawlbrulee: EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more (Auth: apiKey, Transport: stdio)",
@@ -961,14 +1111,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1036,6 +1186,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-data-and-apis-mcp",
+          "url": "https://dataandapis.com/mcp/setup",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Data and APIs MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -1045,18 +1202,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-data-and-apis-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://dataandapis.com/mcp/setup verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1119,6 +1283,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/EdgePlat/edgepedia-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1127,6 +1297,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/EdgePlat/edgepedia-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Edgepedia: Search and read Edgepedia, a free and growing encyclopedia with citations (Auth: No, Transport: HTTP)",
@@ -1137,14 +1314,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1207,6 +1384,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/itulo/eu-nordic-open-data-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1215,6 +1398,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/itulo/eu-nordic-open-data-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "EU Nordic Open Data: EU tenders, sanctions, VIES VAT, ECB FX, ENISA EUVD, GLEIF LEI and Finnish/Norwegian registries (Auth: No, Transport: stdio)",
@@ -1225,14 +1415,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1295,6 +1485,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1303,6 +1499,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Filesystem: Read/write local files (Auth: No, Transport: stdio)",
@@ -1313,14 +1516,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1383,6 +1586,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/findip-net/findip-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1391,6 +1600,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/findip-net/findip-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "FindIP MCP: IP lookups and FindIP Shield risky-event checks for agents (Auth: apiKey, Transport: stdio)",
@@ -1401,14 +1617,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1471,6 +1687,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1479,6 +1701,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/modelcontextprotocol/servers/tree/main/src/git on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Git: Read, search, diff, and commit to local Git repositories (Auth: No, Transport: stdio)",
@@ -1489,14 +1718,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1565,6 +1794,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-hey-research-lab-mcp",
+          "url": "https://heyresearch.xyz/developers/agents",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "HEY Research Lab MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -1574,18 +1810,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-hey-research-lab-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://heyresearch.xyz/developers/agents verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1653,6 +1896,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-igaming-tools-mcp",
+          "url": "https://i-gaming.tools/docs/mcp/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "iGaming Tools MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -1662,18 +1912,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-igaming-tools-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://i-gaming.tools/docs/mcp/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1741,6 +1998,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-indiainsurances-mcp",
+          "url": "https://indiainsurances.com/for-agents",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "IndiaInsurances MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -1750,18 +2014,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-indiainsurances-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://indiainsurances.com/for-agents verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1825,6 +2096,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/Duffey234/injectscan",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -1833,6 +2110,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/Duffey234/injectscan on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "InjectScan: Scores text, web pages and MCP tool definitions for prompt injection with deterministic rules (Auth: No, Transport: stdio, HTTP)",
@@ -1843,14 +2127,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -1918,6 +2202,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-kuro-mcp",
+          "url": "https://meetkuro.com/agents/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Kuro MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -1927,18 +2218,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-kuro-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://meetkuro.com/agents/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2006,6 +2304,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-lucyesl-mcp",
+          "url": "https://lucyesl.com/developers",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "LucyESL MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2015,18 +2320,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-lucyesl-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://lucyesl.com/developers verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2094,6 +2406,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-master-setter-mcp",
+          "url": "https://api.master-setter.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Master Setter MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2103,18 +2422,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-master-setter-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://api.master-setter.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2178,6 +2504,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/monocrawl/monocrawl-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -2186,6 +2518,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/monocrawl/monocrawl-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Monocrawl: Public posts, profiles, comments and products from 70+ social, shopping and search platforms (Auth: apiKey, Transport: stdio, HTTP)",
@@ -2196,14 +2535,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2271,6 +2610,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-openapps-mcp",
+          "url": "https://theopenapps.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OpenApps MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2280,106 +2626,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-openapps-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://theopenapps.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
-    }
-  },
-  {
-    "schema_version": "1.0.0",
-    "identity": {
-      "id": "offer-pubmcp-openpath-mcp",
-      "name": "Openpath MCP",
-      "slug": "openpath-mcp",
-      "provider": "Openpath",
-      "logo_url": null
-    },
-    "classification": {
-      "category": "mcp",
-      "subcategory": "Remote & Edge MCP",
-      "resource_type": "mcp_server",
-      "pricing_model": "completely_free",
-      "tags": [
-        "mcp",
-        "ai-agents",
-        "openpath",
-        "http"
-      ]
-    },
-    "description": "US job listings and local businesses for agents, with apply links and owner inboxes. Official Model Context Protocol (MCP) server supporting HTTP transport.",
-    "access": {
-      "free_limits": [
-        {
-          "name": "MCP Transport & Auth",
-          "value": "No Auth Required (HTTP)",
-          "period": "ongoing"
-        }
-      ],
-      "restrictions": [
-        "Public MCP server callable without API credentials."
-      ],
-      "requirements": {
-        "account_required": "not_required",
-        "card_required": "not_required",
-        "payment_method_notes": "No account or payment card required."
-      },
-      "validity": {
-        "type": "ongoing",
-        "duration": "Ongoing MCP server access",
-        "auto_renewal": "Free MCP server endpoint; no automatic billing."
-      }
-    },
-    "eligibility": {
-      "student_access": "eligible",
-      "regions": [
-        "Global"
-      ],
-      "conditions": "Open to developers, AI agents, Claude, Cursor, and VS Code MCP clients."
-    },
-    "links": {
-      "official": "https://openpath.sh/docs/connect",
-      "signup": null,
-      "documentation": "https://openpath.sh/docs/connect",
-      "pricing": null
-    },
-    "evidence": {
-      "sources": [
-        {
-          "id": "src-public-apis-repo",
-          "url": "https://github.com/public-apis/public-apis",
-          "source_type": "official_repo",
-          "checked_at": "2026-11-13",
-          "title": "Public APIs Official GitHub Repository (MCP Servers)"
-        }
-      ],
-      "claims": [
-        {
-          "field_path": "access.free_limits",
-          "quote": "Openpath: US job listings and local businesses for agents, with apply links and owner inboxes (Auth: No, Transport: HTTP)",
-          "source_id": "src-public-apis-repo",
-          "confidence": "low",
-          "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
-        }
-      ]
-    },
-    "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
-    },
-    "metadata": {
-      "featured": false,
-      "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2443,6 +2708,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -2451,6 +2722,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "OpenSwissData: Swiss customs tariff (TARES), FINMA register and warnings, NOGA/NACE/ISIC code crosswalks (Auth: No, Transport: stdio, HTTP)",
@@ -2461,14 +2739,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2536,6 +2814,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-optimistfi-mcp",
+          "url": "https://optimistfi.com/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OptimistFi MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2545,18 +2830,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-optimistfi-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://optimistfi.com/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2624,6 +2916,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-pourwire-mcp",
+          "url": "https://pourwire.com/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "PourWire MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2633,18 +2932,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-pourwire-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://pourwire.com/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2712,6 +3018,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-realmarket-mcp",
+          "url": "https://realmarketapi.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "RealMarket MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2721,18 +3034,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-realmarket-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://realmarketapi.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2800,6 +3120,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-refnusa-mcp",
+          "url": "https://refnusa.dev/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Refnusa MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2809,18 +3136,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-refnusa-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://refnusa.dev/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2888,6 +3222,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-regsentry-mcp",
+          "url": "https://regsentry.com/mcp-guide",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "RegSentry MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2897,18 +3238,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-regsentry-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://regsentry.com/mcp-guide verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -2976,6 +3324,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-requstory-mcp",
+          "url": "https://requstory.com/developers/api/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Requstory MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -2985,18 +3340,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-requstory-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://requstory.com/developers/api/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3060,6 +3422,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/scalekit-inc/scalekit-mcp-server",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -3068,6 +3436,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/scalekit-inc/scalekit-mcp-server on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Scalekit: Manage auth for AI agents and MCP servers: environments, orgs, users, SSO connections and roles (Auth: OAuth, Transport: stdio, HTTP)",
@@ -3078,14 +3453,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3154,6 +3529,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-shapelessai-mcp",
+          "url": "https://shapelessai.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "ShapelessAI MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3163,18 +3545,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-shapelessai-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://shapelessai.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3242,6 +3631,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-signal-lab-mcp",
+          "url": "https://signal-lab-jet.vercel.app/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Signal Lab MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3251,18 +3647,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-signal-lab-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://signal-lab-jet.vercel.app/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3330,6 +3733,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-silicon-floor-mcp",
+          "url": "https://siliconfloor.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Silicon Floor MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3339,18 +3749,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-silicon-floor-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://siliconfloor.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3413,6 +3830,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/site-shot/site-shot-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -3421,6 +3844,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/site-shot/site-shot-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Site-Shot: Website screenshots for AI agents: full-page, country proxies, ad and cookie removal; free plan (Auth: apiKey, Transport: stdio)",
@@ -3431,14 +3861,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3501,6 +3931,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/sky-access/skyaccess-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -3509,6 +3945,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/sky-access/skyaccess-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "SkyAccess: Search 5,000+ live empty leg flights, get charter price estimates and booking links (Auth: No, Transport: HTTP)",
@@ -3519,14 +3962,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3594,6 +4037,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-textkit-mcp",
+          "url": "https://jointextkit.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "TextKit MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3603,18 +4053,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-textkit-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://jointextkit.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3677,6 +4134,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/Vertisky/toolalize-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -3685,6 +4148,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/Vertisky/toolalize-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Toolalize: Unit and live currency conversion tools for agents, no key needed (Auth: No, Transport: HTTP)",
@@ -3695,14 +4165,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3766,6 +4236,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/TranscriptDock/transcriptdock-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -3774,6 +4250,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/TranscriptDock/transcriptdock-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Transcript Dock: Transcripts of YouTube, TikTok and Instagram videos in one tool call, with SRT and VTT exports (Auth: OAuth, Transport: stdio, HTTP)",
@@ -3784,14 +4267,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3859,6 +4342,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-twinbay-mcp",
+          "url": "https://docs.twinbay.ai/mcp-server",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Twinbay MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3868,18 +4358,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-twinbay-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://docs.twinbay.ai/mcp-server verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -3947,6 +4444,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-us-recalls-mcp",
+          "url": "https://recallsapi.com/docs/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "US Recalls MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -3956,18 +4460,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-us-recalls-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://recallsapi.com/docs/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -4035,6 +4546,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-vitalityfit-mcp",
+          "url": "https://vitality-fit.de/mcp/#english",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Vitalityfit MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -4044,18 +4562,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-vitalityfit-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://vitality-fit.de/mcp/#english verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -4118,6 +4643,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/RAAAAAGEEEEE/vuntum-mcp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "src-public-apis-repo",
           "url": "https://github.com/public-apis/public-apis",
           "source_type": "official_repo",
@@ -4126,6 +4657,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/RAAAAAGEEEEE/vuntum-mcp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "field_path": "access.free_limits",
           "quote": "Vuntum: Sourced, dated data on consumer robots and physical AI: specs, prices, evidence (Auth: No, Transport: HTTP)",
@@ -4136,14 +4674,14 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
-      "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
+      "notes": "Live HTTP 200 verified official GitHub repository on 2026-12-10."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   },
   {
@@ -4211,6 +4749,13 @@
           "source_type": "official_repo",
           "checked_at": "2026-11-13",
           "title": "Public APIs Official GitHub Repository (MCP Servers)"
+        },
+        {
+          "id": "src-live-xposedornot-mcp",
+          "url": "https://xposedornot.com/mcp",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "XposedOrNot MCP — Live-verified official page"
         }
       ],
       "claims": [
@@ -4220,18 +4765,25 @@
           "source_id": "src-public-apis-repo",
           "confidence": "low",
           "notes": "Verified active HTTPS MCP server in public-apis/public-apis."
+        },
+        {
+          "source_id": "src-live-xposedornot-mcp",
+          "field_path": "links.official",
+          "quote": "Official page https://xposedornot.com/mcp verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "medium",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-13",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live HTTPS & DNS reachability from public-apis/public-apis."
     },
     "metadata": {
       "featured": false,
       "created_at": "2026-11-13",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-12-10"
     }
   }
 ]

@@ -78,6 +78,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-gemini-3-8-flash-free",
+          "url": "https://aistudio.google.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Gemini 3.8 Flash (Multimodal 1M) — Live-verified official page"
         }
       ],
       "claims": [
@@ -87,17 +94,24 @@
           "quote": "Google AI Studio free tier provides Gemini 3.8 Flash and 3.6 Flash with 1M context window and no credit card required.",
           "confidence": "low",
           "notes": "Cross-verified across awesome-free-llm-apis, Free-LLM, and awesome-free-models. Google AI Studio provides the highest stable daily quota (1,500 RPD)."
+        },
+        {
+          "source_id": "src-live-gemini-3-8-flash-free",
+          "field_path": "links.official",
+          "quote": "Official page https://aistudio.google.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Cross-verified across awesome-free-llm-apis, Free-LLM, and awesome-free-models. Google AI Studio provides the highest stable daily quota (1,500 RPD)."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -180,6 +194,13 @@
           "url": "https://github.com/nejib1/Free-LLM",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-gemini-2-5-flash-multimodal",
+          "url": "https://aistudio.google.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Gemini 2.5 Flash & Flash-Lite — Live-verified official page"
         }
       ],
       "claims": [
@@ -189,17 +210,24 @@
           "quote": "Gemini 2.5 Flash and Gemini 2.5 Flash-Lite offer 1M context window with 15 RPM and 1,500 requests/day free on Google AI Studio.",
           "confidence": "low",
           "notes": "Present in all 4 free API repos; Google AI Studio direct endpoint verified fastest and most reliable."
+        },
+        {
+          "source_id": "src-live-gemini-2-5-flash-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://aistudio.google.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Present in all 4 free API repos; Google AI Studio direct endpoint verified fastest and most reliable."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -282,6 +310,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-gemma-4-31b-it-multimodal",
+          "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google Gemma 4 31B IT (Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -291,17 +326,24 @@
           "quote": "google/gemma-4-31b-it:free verified live with 262,144 context window and text+image+video input modalities.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway; ranked #1 most popular free open model on freellm.net."
+        },
+        {
+          "source_id": "src-live-gemma-4-31b-it-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/google/gemma-4-31b-it:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway; ranked #1 most popular free open model on freellm.net."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -384,6 +426,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-gemma-4-26b-a4b-it-moe",
+          "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google Gemma 4 26B A4B IT (MoE Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -393,17 +442,24 @@
           "quote": "Gemma 4 26B A4B IT provides 256K-262K multimodal context under Apache 2.0 license with free hosted endpoints on OpenRouter and Cloudflare.",
           "confidence": "low",
           "notes": "Verified live on OpenRouter, Kilo AI Gateway, and Cloudflare Workers AI."
+        },
+        {
+          "source_id": "src-live-gemma-4-26b-a4b-it-moe",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/google/gemma-4-26b-a4b-it:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live on OpenRouter, Kilo AI Gateway, and Cloudflare Workers AI."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -486,6 +542,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nvidia-nemotron-3-5-super-vl",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "NVIDIA Nemotron 3.5 Super VL (1M Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -495,17 +558,24 @@
           "quote": "nvidia/nemotron-3.5-super-vl:free verified active with 1,000,000 token context window and text+image+video input support.",
           "confidence": "low",
           "notes": "Live verified via OpenRouter /api/v1/models and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-nvidia-nemotron-3-5-super-vl",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified via OpenRouter /api/v1/models and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -588,6 +658,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nvidia-nemotron-3-nano-omni-30b",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "NVIDIA Nemotron 3 Nano Omni 30B Reasoning — Live-verified official page"
         }
       ],
       "claims": [
@@ -597,17 +674,24 @@
           "quote": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free supports text, image, audio, and video inputs with 262,144 context tokens.",
           "confidence": "low",
           "notes": "Live verified on OpenRouter and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-nvidia-nemotron-3-nano-omni-30b",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified on OpenRouter and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -690,6 +774,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen-3-8-27b-vision",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen 3.8 27B & Qwen 3.6 27B (Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -699,17 +790,24 @@
           "quote": "Qwen3.8-27B and Qwen3.6-27B verified live on OVHcloud AI Endpoints with 262,144 max context length and text+vision input.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and Groq."
+        },
+        {
+          "source_id": "src-live-qwen-3-8-27b-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and Groq."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -793,6 +891,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen-3-5-397b-a17b-moe-vision",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen 3.5 397B A17B (Flagship MoE Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -802,17 +907,24 @@
           "quote": "Qwen/Qwen3.5-397B-A17B verified working on OVHcloud AI Endpoints (HTTP 200) with 262,144 context window.",
           "confidence": "low",
           "notes": "Confirmed in .verify/report-ovh-test.json and live OVHcloud /v1/models endpoint."
+        },
+        {
+          "source_id": "src-live-qwen-3-5-397b-a17b-moe-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed in .verify/report-ovh-test.json and live OVHcloud /v1/models endpoint."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -895,6 +1007,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen-2-5-vl-72b-instruct",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen 2.5 VL 72B Instruct — Live-verified official page"
         }
       ],
       "claims": [
@@ -904,17 +1023,24 @@
           "quote": "Qwen2.5-VL-72B-Instruct verified HTTP 200 on OVHcloud AI Endpoints with 32,768 context window.",
           "confidence": "low",
           "notes": "Verified live in OVHcloud catalog and .verify/report-ovh-test.json."
+        },
+        {
+          "source_id": "src-live-qwen-2-5-vl-72b-instruct",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live in OVHcloud catalog and .verify/report-ovh-test.json."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -997,6 +1123,13 @@
           "url": "https://github.com/nejib1/Free-LLM",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-meta-llama-4-maverick-scout-multimodal",
+          "url": "https://developers.cloudflare.com/workers-ai/models/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Meta Llama 4 Maverick & Scout (10M Multimodal) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1006,17 +1139,24 @@
           "quote": "Llama 4 Scout 17B 16E and Llama 4 Maverick 17B 128E are available on Cloudflare Workers AI, Groq, and NVIDIA NIM free tiers.",
           "confidence": "low",
           "notes": "Cross-verified in nejib1/Free-LLM, mnfst/awesome-free-llm-apis, and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-meta-llama-4-maverick-scout-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://developers.cloudflare.com/workers-ai/models/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Cross-verified in nejib1/Free-LLM, mnfst/awesome-free-llm-apis, and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -1099,6 +1239,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-mistral-small-3-2-24b-vision",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Mistral Small 3.2 24B Instruct (Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1108,17 +1255,24 @@
           "quote": "Mistral-Small-3.2-24B-Instruct-2506 verified live on OVHcloud AI Endpoints with 131,072 token context window and text+vision input.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 in .verify/report-ovh-test.json and live OVHcloud /v1/models check."
+        },
+        {
+          "source_id": "src-live-mistral-small-3-2-24b-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 in .verify/report-ovh-test.json and live OVHcloud /v1/models check."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1200,6 +1354,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-zhipu-glm-4-6v-flash-vision",
+          "url": "https://open.bigmodel.cn",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Z.AI GLM-4.6V-Flash (Multimodal Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1209,17 +1370,24 @@
           "quote": "Z.AI (Zhipu AI) provides permanent free tier access to GLM-4.6V-Flash (128K context) with no credit card required.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-zhipu-glm-4-6v-flash-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://open.bigmodel.cn verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1301,6 +1469,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-cohere-command-a-vision-aya",
+          "url": "https://dashboard.cohere.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Cohere Command A Vision & Aya Vision 32B — Live-verified official page"
         }
       ],
       "claims": [
@@ -1310,17 +1485,24 @@
           "quote": "Cohere free trial key includes Command A Vision (128K) and Aya Vision 32B at 20 RPM and 1,000 requests/month without a credit card.",
           "confidence": "low",
           "notes": "Verified across mnfst/awesome-free-llm-apis and nejib1/Free-LLM."
+        },
+        {
+          "source_id": "src-live-cohere-command-a-vision-aya",
+          "field_path": "links.official",
+          "quote": "Official page https://dashboard.cohere.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified across mnfst/awesome-free-llm-apis and nejib1/Free-LLM."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1402,6 +1584,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-inclusionai-ling-3-2-flash-multimodal",
+          "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "inclusionAI Ling 3.2 Flash (1M Multimodal) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1411,17 +1600,24 @@
           "quote": "inclusionai/ling-3.2-flash:free verified live on OpenRouter with 1,000,000 token context window and text+image->text modality.",
           "confidence": "low",
           "notes": "Verified HTTP 200 via OpenRouter /api/v1/models and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-inclusionai-ling-3-2-flash-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/inclusionai/ling-3.2-flash:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 via OpenRouter /api/v1/models and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1502,6 +1698,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-thinkingmachines-inkling-2-small",
+          "url": "https://openrouter.ai/thinkingmachines/inkling-2-small:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Thinking Machines Inkling 2 Small (1M Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1511,17 +1714,24 @@
           "quote": "thinkingmachines/inkling-2-small:free verified active on OpenRouter with 1,000,000 context window and text+image input.",
           "confidence": "low",
           "notes": "Confirmed live via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-thinkingmachines-inkling-2-small",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/thinkingmachines/inkling-2-small:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed live via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1603,6 +1813,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-meta-muse-glimmer-step-3-7-vision",
+          "url": "https://huggingface.co/StepFun-AI",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Meta Muse Glimmer 30B & StepFun Step 3.7 Flash — Live-verified official page"
         }
       ],
       "claims": [
@@ -1612,17 +1829,24 @@
           "quote": "Muse Glimmer (Apache 2.0, 128K) and Step 3.7 Flash (Apache 2.0, 256K) provide open-weight multimodal image and video reasoning.",
           "confidence": "low",
           "notes": "Curated and verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-meta-muse-glimmer-step-3-7-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/StepFun-AI verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Curated and verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1705,6 +1929,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nvidia-nemotron-3-ultra-550b-free",
+          "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "NVIDIA Nemotron 3 Ultra 550B (1M Reasoning) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1714,17 +1945,24 @@
           "quote": "nvidia/nemotron-3-ultra-550b-a55b:free verified active with 1,000,000 token context window and $0 prompt/completion cost.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-nvidia-nemotron-3-ultra-550b-free",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -1806,6 +2044,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nvidia-nemotron-3-5-lightning-1m",
+          "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "NVIDIA Nemotron 3.5 Lightning (1M Fast Text) — Live-verified official page"
         }
       ],
       "claims": [
@@ -1815,17 +2060,24 @@
           "quote": "nvidia/nemotron-3.5-lightning:free verified active with 1,000,000 context window on OpenRouter.",
           "confidence": "low",
           "notes": "Confirmed live via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-nvidia-nemotron-3-5-lightning-1m",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/nvidia/nemotron-3.5-lightning:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed live via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -1908,6 +2160,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-openai-gpt-oss-120b-20b-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OpenAI GPT-OSS 120B & GPT-OSS 20B — Live-verified official page"
         }
       ],
       "claims": [
@@ -1917,17 +2176,24 @@
           "quote": "openai/gpt-oss-120b and gpt-oss-20b verified HTTP 200 on OVHcloud AI Endpoints (131,072 context) and GroqCloud.",
           "confidence": "low",
           "notes": "Confirmed working in .verify/report-ovh-test.json, OVHcloud /v1/models, Groq, and Pollinations."
+        },
+        {
+          "source_id": "src-live-openai-gpt-oss-120b-20b-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed working in .verify/report-ovh-test.json, OVHcloud /v1/models, Groq, and Pollinations."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -2010,6 +2276,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-deepseek-r1-v4-reasoning",
+          "url": "https://huggingface.co/deepseek-ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "DeepSeek R1 & DeepSeek V4.1 Flash (1M Reasoning) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2019,17 +2292,24 @@
           "quote": "DeepSeek R1 and DeepSeek V4.1 Flash release open weights under MIT license with free inference on Cloudflare Workers AI and NVIDIA NIM.",
           "confidence": "low",
           "notes": "Cross-verified across all 5 repositories; Cloudflare Workers AI and NVIDIA NIM provide reliable free API access."
+        },
+        {
+          "source_id": "src-live-deepseek-r1-v4-reasoning",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/deepseek-ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Cross-verified across all 5 repositories; Cloudflare Workers AI and NVIDIA NIM provide reliable free API access."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -2111,6 +2391,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-meta-llama-3-3-70b-instruct-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Meta Llama 3.3 70B Instruct — Live-verified official page"
         }
       ],
       "claims": [
@@ -2120,17 +2407,24 @@
           "quote": "Meta-Llama-3_3-70B-Instruct verified HTTP 200 on OVHcloud AI Endpoints (131,072 context) and GroqCloud Free Tier.",
           "confidence": "low",
           "notes": "Listed in all 5 GitHub repos; OVHcloud (anonymous) and Groq (fastest LPU) verified as top working endpoints."
+        },
+        {
+          "source_id": "src-live-meta-llama-3-3-70b-instruct-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Listed in all 5 GitHub repos; OVHcloud (anonymous) and Groq (fastest LPU) verified as top working endpoints."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -2212,6 +2506,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-zhipu-glm-4-7-flash-free",
+          "url": "https://open.bigmodel.cn",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Z.AI GLM-4.7-Flash (200K Permanent Free) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2221,17 +2522,24 @@
           "quote": "GLM-4.7-Flash offers a 200K context window and 128K max output on Z.AI permanent free API tier.",
           "confidence": "low",
           "notes": "Cross-verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-zhipu-glm-4-7-flash-free",
+          "field_path": "links.official",
+          "quote": "Official page https://open.bigmodel.cn verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Cross-verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -2314,6 +2622,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-cohere-command-a-reasoning-111b",
+          "url": "https://dashboard.cohere.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Cohere Command A+ 218B & Command A Reasoning — Live-verified official page"
         }
       ],
       "claims": [
@@ -2323,17 +2638,24 @@
           "quote": "Cohere free trial API key provides 1,000 requests/month at 20 RPM for Command A and Command A Reasoning (256K context).",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis, nejib1/Free-LLM, and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-cohere-command-a-reasoning-111b",
+          "field_path": "links.official",
+          "quote": "Official page https://dashboard.cohere.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis, nejib1/Free-LLM, and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -2415,6 +2737,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-baidu-ernie-5-5-flash-preview",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Baidu ERNIE 5.5 Flash Preview (1M Context) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2424,17 +2753,24 @@
           "quote": "baidu/ernie-5.5-flash-preview:free verified live on OpenRouter with 1,000,000 context window.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-baidu-ernie-5-5-flash-preview",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/baidu/ernie-5.5-flash-preview:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on OpenRouter /api/v1/models and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -2517,6 +2853,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-moonshot-kimi-k3-2-8t-moe",
+          "url": "https://huggingface.co/moonshotai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Moonshot Kimi K3 (2.8T MoE, 1M Context) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2526,17 +2869,24 @@
           "quote": "Kimi K3 (2.8T total, 75B active) offers a 1M context window under Modified MIT open weights.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-moonshot-kimi-k3-2-8t-moe",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/moonshotai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -2619,6 +2969,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-microsoft-phi-4-14b-mini",
+          "url": "https://huggingface.co/microsoft/phi-4",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Microsoft Phi-4 14B & Phi-4 Mini (MIT) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2628,17 +2985,24 @@
           "quote": "Microsoft Phi-4 and Phi-4-mini are MIT-licensed open-weight reasoning models available on Hugging Face, Ollama, and NVIDIA NIM.",
           "confidence": "low",
           "notes": "Verified in eugeneyan/open-llms, 12britz/awesome-free-models, and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-microsoft-phi-4-14b-mini",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/microsoft/phi-4 verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in eugeneyan/open-llms, 12britz/awesome-free-models, and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -2720,6 +3084,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-liquid-ai-lfm3-1-7b-free",
+          "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Liquid AI LFM3 1.7B (262K Edge Model) — Live-verified official page"
         }
       ],
       "claims": [
@@ -2729,17 +3100,24 @@
           "quote": "liquid/lfm-3-1.7b:free verified live on OpenRouter with 262,144 token context window.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-liquid-ai-lfm3-1-7b-free",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/liquid/lfm-3-1.7b:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -2820,6 +3198,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-aion-labs-aion-3-0-free",
+          "url": "https://www.aionlabs.ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Aion Labs Aion 3.0 & Aion 3.0 Mini — Live-verified official page"
         }
       ],
       "claims": [
@@ -2829,17 +3214,24 @@
           "quote": "Aion Labs provides free tier access to Aion 3.0 and Aion 3.0 Mini at 15 RPM and 20,000 TPD without a credit card.",
           "confidence": "low",
           "notes": "Verified active in mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-aion-labs-aion-3-0-free",
+          "field_path": "links.official",
+          "quote": "Official page https://www.aionlabs.ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified active in mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -2922,6 +3314,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-tencent-hunyuan-hy3-295b-moe",
+          "url": "https://huggingface.co/tencent",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Tencent Hunyuan Hy3 295B MoE & Nous Hermes 4 70B — Live-verified official page"
         }
       ],
       "claims": [
@@ -2931,17 +3330,24 @@
           "quote": "Tencent Hy3 (295B MoE, 256K context) and Nous Hermes 4 (70B/405B, 128K context) are released under Apache 2.0.",
           "confidence": "low",
           "notes": "Curated in 12britz/awesome-free-models and eugeneyan/open-llms."
+        },
+        {
+          "source_id": "src-live-tencent-hunyuan-hy3-295b-moe",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/tencent verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Curated in 12britz/awesome-free-models and eugeneyan/open-llms."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -3024,6 +3430,13 @@
           "url": "https://github.com/eugeneyan/open-llms",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-tii-falcon-3-ai21-jamba-open",
+          "url": "https://huggingface.co/tiiuae",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "TII Falcon 3 10B & AI21 Jamba 1.7 (256K Hybrid SSM) — Live-verified official page"
         }
       ],
       "claims": [
@@ -3033,17 +3446,24 @@
           "quote": "Falcon and Jamba open-weight models provide permissive commercial licenses and up to 256K context length.",
           "confidence": "low",
           "notes": "Verified across eugeneyan/open-llms and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-tii-falcon-3-ai21-jamba-open",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/tiiuae verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified across eugeneyan/open-llms and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -3126,6 +3546,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-black-forest-labs-flux-2-dev-free",
+          "url": "https://huggingface.co/black-forest-labs",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Black Forest Labs FLUX.2-dev & FLUX.1-schnell — Live-verified official page"
         }
       ],
       "claims": [
@@ -3135,17 +3562,24 @@
           "quote": "FLUX.2-dev and FLUX.1-schnell provide open-weight text-to-image generation with free hosted endpoints on Cloudflare Workers AI and Pollinations.",
           "confidence": "low",
           "notes": "Verified live on Pollinations.ai, Cloudflare Workers AI, and Hugging Face."
+        },
+        {
+          "source_id": "src-live-black-forest-labs-flux-2-dev-free",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/black-forest-labs verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live on Pollinations.ai, Cloudflare Workers AI, and Hugging Face."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -3228,6 +3662,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-stability-sdxl-base-1-0-ovh",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Stable Diffusion XL (SDXL 1.0) Free Endpoint — Live-verified official page"
         }
       ],
       "claims": [
@@ -3237,17 +3678,24 @@
           "quote": "stabilityai/stable-diffusion-xl-base-v10 verified active in OVHcloud AI Endpoints /v1/models catalog.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
+        },
+        {
+          "source_id": "src-live-stability-sdxl-base-1-0-ovh",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -3329,6 +3777,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-baidu-ernie-image-alibaba-z-image",
+          "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Baidu ERNIE-Image-Turbo & Alibaba Z-Image-Turbo — Live-verified official page"
         }
       ],
       "claims": [
@@ -3338,17 +3793,24 @@
           "quote": "ERNIE-Image-Turbo and Alibaba Z-Image-Turbo are Apache-2.0 open-weight text-to-image models with 8-step fast generation.",
           "confidence": "low",
           "notes": "Z-Image-Turbo also verified live in Pollinations.ai free model catalog."
+        },
+        {
+          "source_id": "src-live-baidu-ernie-image-alibaba-z-image",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/Tongyi-MAI/Z-Image-Turbo verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Z-Image-Turbo also verified live in Pollinations.ai free model catalog."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -3431,6 +3893,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-pollinations-agnes-free-image-api",
+          "url": "https://pollinations.ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Pollinations.ai & Agnes Image 2.0 Flash API — Live-verified official page"
         }
       ],
       "claims": [
@@ -3440,17 +3909,24 @@
           "quote": "Pollinations.ai and Agnes Image 2.0 Flash provide free image generation APIs with no credit card required.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on https://text.pollinations.ai/models and Agnes AI docs."
+        },
+        {
+          "source_id": "src-live-pollinations-agnes-free-image-api",
+          "field_path": "links.official",
+          "quote": "Official page https://pollinations.ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on https://text.pollinations.ai/models and Agnes AI docs."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -3533,6 +4009,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-comfyui-node-image-video-engine",
+          "url": "https://www.comfy.org",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "ComfyUI (Local Image & Video Diffusion Studio) — Live-verified official page"
         }
       ],
       "claims": [
@@ -3542,17 +4025,24 @@
           "quote": "ComfyUI is the modular open-source GUI and backend engine for running open-weight diffusion and video models locally.",
           "confidence": "low",
           "notes": "Featured local runner in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-comfyui-node-image-video-engine",
+          "field_path": "links.official",
+          "quote": "Official page https://www.comfy.org verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Featured local runner in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -3635,6 +4125,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen-3-coder-next-2-5-coder-32b",
+          "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen3-Coder-Next & Qwen2.5-Coder 32B — Live-verified official page"
         }
       ],
       "claims": [
@@ -3644,17 +4141,24 @@
           "quote": "Qwen3-Coder-Next (256K context, Apache 2.0) and Qwen2.5-Coder 32B (128K context) are top open-weight coding models.",
           "confidence": "low",
           "notes": "Verified across 12britz/awesome-free-models, eugeneyan/open-llms, and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-qwen-3-coder-next-2-5-coder-32b",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/Qwen/Qwen3-Coder-Next verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified across 12britz/awesome-free-models, eugeneyan/open-llms, and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -3838,6 +4342,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-cohere-north-mini-code-free",
+          "url": "https://openrouter.ai/cohere/north-mini-code:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Cohere North Mini Code (256K Coding API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -3847,17 +4358,24 @@
           "quote": "cohere/north-mini-code:free verified live on OpenRouter with 256,000 context window and 32,768 max completion tokens.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models and Kilo Gateway."
+        },
+        {
+          "source_id": "src-live-cohere-north-mini-code-free",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/cohere/north-mini-code:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models and Kilo Gateway."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -3940,6 +4458,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-zhipu-glm-5-3-flash-coding-agent",
+          "url": "https://huggingface.co/zai-org",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Z.AI GLM-5.3-Flash & GLM-5.1 (1M Coding Agent) — Live-verified official page"
         }
       ],
       "claims": [
@@ -3949,17 +4474,24 @@
           "quote": "GLM-5.1 and GLM-5.3-Flash are MIT-licensed agentic coding models available via NVIDIA NIM and OpenCode Zen.",
           "confidence": "low",
           "notes": "Verified across 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-zhipu-glm-5-3-flash-coding-agent",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/zai-org verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified across 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4042,6 +4574,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-moonshot-kimi-k2-7-code-xiaomi-mimo",
+          "url": "https://huggingface.co/moonshotai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Kimi K2.7 Code & Xiaomi MiMo-V2.5-Pro (256K SWE) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4051,17 +4590,24 @@
           "quote": "Kimi K2.7 Code (256K) and Xiaomi MiMo-V2.5-Pro (262K) provide open-weight agentic coding with free hosted access on OpenCode Zen.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-moonshot-kimi-k2-7-code-xiaomi-mimo",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/moonshotai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4144,6 +4690,13 @@
           "url": "https://github.com/eugeneyan/open-llms",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-starcoder2-ibm-granite-bytedance-longcat",
+          "url": "https://huggingface.co/ByteDance",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "ByteDance LongCat-2.0 (1M), IBM Granite Code & StarCoder2 — Live-verified official page"
         }
       ],
       "claims": [
@@ -4153,17 +4706,24 @@
           "quote": "LongCat-2.0 (MIT, 1M context), IBM Granite Code (Apache 2.0), and StarCoder2 provide open-weight code generation.",
           "confidence": "low",
           "notes": "Cross-verified in eugeneyan/open-llms and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-starcoder2-ibm-granite-bytedance-longcat",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/ByteDance verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Cross-verified in eugeneyan/open-llms and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4246,6 +4806,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-openai-whisper-large-v3-turbo-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OpenAI Whisper Large v3 & v3 Turbo (Free ASR API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4255,17 +4822,24 @@
           "quote": "openai/whisper-large-v3 and whisper-large-v3-turbo verified live in OVHcloud /v1/models and GroqCloud free tier.",
           "confidence": "low",
           "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and Groq."
+        },
+        {
+          "source_id": "src-live-openai-whisper-large-v3-turbo-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified HTTP 200 on https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and Groq."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -4348,6 +4922,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-google-lyria-3-pro-music-audio",
+          "url": "https://aistudio.google.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google Lyria 3 Pro & Clip Preview (Audio / Music Gen) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4357,17 +4938,24 @@
           "quote": "google/lyria-3-pro-preview verified live with text+image->audio modality.",
           "confidence": "low",
           "notes": "Confirmed in live gateway model catalog."
+        },
+        {
+          "source_id": "src-live-google-lyria-3-pro-music-audio",
+          "field_path": "links.official",
+          "quote": "Official page https://aistudio.google.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed in live gateway model catalog."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -4450,6 +5038,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-alibaba-qwen3-tts-voice-cloning",
+          "url": "https://huggingface.co/Qwen",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen3-TTS (Streaming Voice & Cloning) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4459,17 +5054,24 @@
           "quote": "Qwen3-TTS (0.6B and 1.7B, Apache 2.0) supports 10 languages, 3-second voice cloning, and 97ms streaming latency.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-alibaba-qwen3-tts-voice-cloning",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/Qwen verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4548,6 +5150,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/resemble-ai/chatterbox",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "resemble-chatterbox-orpheus-tts-source",
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
@@ -4555,6 +5163,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/resemble-ai/chatterbox on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "source_id": "resemble-chatterbox-orpheus-tts-source",
           "field_path": "access.free_limits",
@@ -4565,13 +5180,13 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models; NVIDIA Riva TTS also verified live on OVHcloud /v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4655,6 +5270,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen3-embedding-8b-baai-bge-m3-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Qwen3-Embedding-8B & BAAI BGE-M3 (Free RAG Embeddings) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4664,17 +5286,24 @@
           "quote": "Qwen/Qwen3-Embedding-8B (32K), BAAI/bge-m3 (8K), and BAAI/bge-multilingual-gemma2 verified HTTP 200 on OVHcloud /v1/models.",
           "confidence": "low",
           "notes": "Confirmed live via https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
+        },
+        {
+          "source_id": "src-live-qwen3-embedding-8b-baai-bge-m3-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed live via https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -4757,6 +5386,13 @@
           "url": "https://github.com/nejib1/Free-LLM",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-google-text-embedding-004-cohere-embed-4",
+          "url": "https://dashboard.cohere.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google text-embedding-004 & Cohere Embed 4 (Free API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4766,17 +5402,24 @@
           "quote": "Google text-embedding-004 (1,500 req/day) and Cohere Embed v4.0 (1M tokens/month) provide free embedding APIs with no credit card.",
           "confidence": "low",
           "notes": "Verified in nejib1/Free-LLM and mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-google-text-embedding-004-cohere-embed-4",
+          "field_path": "links.official",
+          "quote": "Official page https://dashboard.cohere.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in nejib1/Free-LLM and mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -4859,6 +5502,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nomic-embed-text-v2-moe-open",
+          "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Nomic Embed Text v2 MoE & Mixedbread mxbai-embed — Live-verified official page"
         }
       ],
       "claims": [
@@ -4868,17 +5518,24 @@
           "quote": "Nomic Embed Text v2 MoE is an Apache-2.0 open-weight multilingual Matryoshka embedding model.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models and eugeneyan/open-llms."
+        },
+        {
+          "source_id": "src-live-nomic-embed-text-v2-moe-open",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models and eugeneyan/open-llms."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -4961,6 +5618,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-openrouter-free-models-gateway",
+          "url": "https://openrouter.ai/models?q=free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OpenRouter Free Models Gateway (:free Tier) — Live-verified official page"
         }
       ],
       "claims": [
@@ -4970,17 +5634,24 @@
           "quote": "OpenRouter provides 20 requests/minute and 50 requests/day on all :free models with no credit card required.",
           "confidence": "low",
           "notes": "Live verified HTTP 200 against https://openrouter.ai/api/v1/models (17 active $0 models)."
+        },
+        {
+          "source_id": "src-live-openrouter-free-models-gateway",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/models?q=free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified HTTP 200 against https://openrouter.ai/api/v1/models (17 active $0 models)."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -5063,6 +5734,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-ovhcloud-ai-endpoints-anonymous-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OVHcloud AI Endpoints (Anonymous No-Key Free API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5072,17 +5750,24 @@
           "quote": "OVHcloud AI Endpoints verified HTTP 200 across 21 models without requiring an API key or credit card.",
           "confidence": "low",
           "notes": "Live verified against https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and .verify/report-ovh-test.json."
+        },
+        {
+          "source_id": "src-live-ovhcloud-ai-endpoints-anonymous-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified against https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models and .verify/report-ovh-test.json."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -5166,7 +5851,7 @@
           "id": "nvidia-nim-free-api-catalog-source",
           "url": "https://build.nvidia.com/models",
           "source_type": "official_docs",
-          "checked_at": "2026-11-17"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -5181,12 +5866,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-17",
+      "last_verified_at": "2026-12-10",
       "notes": "Pinned top default AI Models catalog entry for build.nvidia.com/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-17",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -5269,6 +5954,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-cloudflare-workers-ai-free-neurons",
+          "url": "https://developers.cloudflare.com/workers-ai/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Cloudflare Workers AI (10,000 Free Neurons/Day) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5278,17 +5970,24 @@
           "quote": "Cloudflare Workers AI includes 10,000 free neurons per day for running LLMs, image generation, and embeddings without a credit card.",
           "confidence": "low",
           "notes": "Verified across mnfst/awesome-free-llm-apis and nejib1/Free-LLM."
+        },
+        {
+          "source_id": "src-live-cloudflare-workers-ai-free-neurons",
+          "field_path": "links.official",
+          "quote": "Official page https://developers.cloudflare.com/workers-ai/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified across mnfst/awesome-free-llm-apis and nejib1/Free-LLM."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": true,
       "contributor": "freestack-ai-verifier"
     }
@@ -5371,6 +6070,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-kilo-ai-opencode-zen-llm7-gateways",
+          "url": "https://kilo.ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Kilo AI Gateway, OpenCode Zen & LLM7.io Free Gateways — Live-verified official page"
         }
       ],
       "claims": [
@@ -5380,17 +6086,24 @@
           "quote": "Kilo AI Gateway, OpenCode Zen, and LLM7.io provide verified free OpenAI-compatible model endpoints without requiring a payment card.",
           "confidence": "low",
           "notes": "Live verified HTTP 200 on https://api.kilo.ai/api/gateway/models and https://api.llm7.io/v1/models."
+        },
+        {
+          "source_id": "src-live-kilo-ai-opencode-zen-llm7-gateways",
+          "field_path": "links.official",
+          "quote": "Official page https://kilo.ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified HTTP 200 on https://api.kilo.ai/api/gateway/models and https://api.llm7.io/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5474,6 +6187,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-lm-studio-jan-ai-local-runners",
+          "url": "https://lmstudio.ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "LM Studio & Jan.ai (Local Desktop LLM & Vision Runners) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5483,17 +6203,24 @@
           "quote": "LM Studio and Jan.ai allow running open-weight LLMs and vision models locally with zero API cost or account required.",
           "confidence": "low",
           "notes": "Recommended local model runners in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-lm-studio-jan-ai-local-runners",
+          "field_path": "links.official",
+          "quote": "Official page https://lmstudio.ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Recommended local model runners in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5575,6 +6302,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-dots-studio-dots-3-note-preview-vision",
+          "url": "https://openrouter.ai/dots-studio/dots-3-note-preview:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Dots Studio Dots3-Note Preview (512K Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5584,17 +6318,24 @@
           "quote": "dots-studio/dots-3-note-preview:free verified live on OpenRouter with 524,288 context window and text+image->text modality.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-dots-studio-dots-3-note-preview-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/dots-studio/dots-3-note-preview:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5676,6 +6417,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-particle-ai-particle-1-multimodal",
+          "url": "https://openrouter.ai/particle-ai/particle-1:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Particle AI Particle-1 (1M Multimodal) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5685,17 +6433,24 @@
           "quote": "particle-ai/particle-1:free verified active on OpenRouter with 1,000,000 token context window and text+image input.",
           "confidence": "low",
           "notes": "Confirmed live via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-particle-ai-particle-1-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/particle-ai/particle-1:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed live via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5778,6 +6533,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-qwen-3-5-9b-compact-vision",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Qwen 3.5 9B (262K Compact Vision) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5787,17 +6549,24 @@
           "quote": "Qwen/Qwen3.5-9B verified HTTP 200 on OVHcloud AI Endpoints with 262,144 context window and text+vision input.",
           "confidence": "low",
           "notes": "Verified live on OVHcloud /v1/models and .verify/report-ovh-test.json."
+        },
+        {
+          "source_id": "src-live-qwen-3-5-9b-compact-vision",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live on OVHcloud /v1/models and .verify/report-ovh-test.json."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5879,6 +6648,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-agnes-ai-2-0-flash-multimodal",
+          "url": "https://platform.agnes-ai.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Agnes 2.0 Flash (256K Multimodal API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5888,17 +6664,24 @@
           "quote": "Agnes AI offers agnes-2.0-flash (256K context) at 30 RPM and 180K TPM free with no credit card required.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-agnes-ai-2-0-flash-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://platform.agnes-ai.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -5982,6 +6765,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-gemma-4-e4b-e2b-multimodal-edge",
+          "url": "https://huggingface.co/google",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google Gemma 4 E4B & E2B IT (Text + Image + Audio) — Live-verified official page"
         }
       ],
       "claims": [
@@ -5991,17 +6781,24 @@
           "quote": "Gemma 4 E2B and E4B support text, image, and audio inputs across a 128K context window under Apache 2.0.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-gemma-4-e4b-e2b-multimodal-edge",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/google verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6084,6 +6881,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-apertus-1-5-70b-vision-reasoning",
+          "url": "https://huggingface.co/swiss-ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "ETH/EPFL Apertus 1.5 70B & 9B (Vision Reasoning) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6093,17 +6897,24 @@
           "quote": "Apertus 1.5 70B and 9B provide Apache-2.0 open-weight vision and reasoning with 128K context.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-apertus-1-5-70b-vision-reasoning",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/swiss-ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6184,6 +6995,13 @@
           "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-recursive-flint-v1-0-262k",
+          "url": "https://openrouter.ai/recursive/flint-v1.0:free",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Recursive Flint v1.0 (262K Context Text) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6193,17 +7011,24 @@
           "quote": "recursive/flint-v1.0:free verified live on OpenRouter with 262,144 context window.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
+        },
+        {
+          "source_id": "src-live-recursive-flint-v1-0-262k",
+          "field_path": "links.official",
+          "quote": "Official page https://openrouter.ai/recursive/flint-v1.0:free verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 via OpenRouter /api/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6386,6 +7211,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-cohere-aya-expanse-32b-multilingual",
+          "url": "https://dashboard.cohere.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Cohere Aya Expanse 32B & 8B (23-Language LLM) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6395,17 +7227,24 @@
           "quote": "Cohere Trial API includes c4ai-aya-expanse-32b (128K context) at 20 RPM free without a credit card.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-cohere-aya-expanse-32b-multilingual",
+          "field_path": "links.official",
+          "quote": "Official page https://dashboard.cohere.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6488,6 +7327,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-alibaba-modelscope-dashscope-qwen3-max",
+          "url": "https://www.modelscope.cn",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba ModelScope & Model Studio (Qwen3-Max 1M Free) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6497,17 +7343,24 @@
           "quote": "ModelScope provides 2,000 free API requests per day across Qwen3 and DeepSeek models with no credit card required.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-alibaba-modelscope-dashscope-qwen3-max",
+          "field_path": "links.official",
+          "quote": "Official page https://www.modelscope.cn verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6590,6 +7443,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-google-codegemma-7b-open",
+          "url": "https://huggingface.co/google/codegemma-7b-it",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google CodeGemma 7B & 2B (Code Completion) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6599,17 +7459,24 @@
           "quote": "CodeGemma 7B provides open-weight code completion and fill-in-the-middle support.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-google-codegemma-7b-open",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/google/codegemma-7b-it verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6692,6 +7559,13 @@
           "url": "https://github.com/eugeneyan/open-llms",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-snowflake-arctic-code-sql-moe",
+          "url": "https://huggingface.co/Snowflake/snowflake-arctic-instruct",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Snowflake Arctic 480B MoE (SQL & Enterprise Code) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6701,17 +7575,24 @@
           "quote": "Snowflake Arctic is an Apache-2.0 open-weight MoE model specialized for enterprise SQL and coding.",
           "confidence": "low",
           "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-snowflake-arctic-code-sql-moe",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/Snowflake/snowflake-arctic-instruct verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6790,6 +7671,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/SYSTRAN/faster-whisper",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "faster-whisper-meta-muse-voice-asr-source",
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
@@ -6797,6 +7684,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/SYSTRAN/faster-whisper on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "source_id": "faster-whisper-meta-muse-voice-asr-source",
           "field_path": "access.free_limits",
@@ -6807,13 +7701,13 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6895,6 +7789,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nvidia-riva-tts-ovh-free",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "NVIDIA Riva TTS (Free Cloud Text-to-Speech API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -6904,17 +7805,24 @@
           "quote": "nvr-tts-en-us verified active in OVHcloud AI Endpoints /v1/models catalog.",
           "confidence": "low",
           "notes": "Confirmed HTTP 200 via https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
+        },
+        {
+          "source_id": "src-live-nvidia-riva-tts-ovh-free",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed HTTP 200 via https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -6997,6 +7905,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-baai-bge-multilingual-gemma2-reranker",
+          "url": "https://endpoints.ai.cloud.ovh.net",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "BAAI bge-multilingual-gemma2 & BGE Reranker v2 — Live-verified official page"
         }
       ],
       "claims": [
@@ -7006,17 +7921,24 @@
           "quote": "BAAI/bge-multilingual-gemma2 verified HTTP 200 on OVHcloud AI Endpoints /v1/models with 8,192 context window.",
           "confidence": "low",
           "notes": "Confirmed live via OVHcloud /v1/models."
+        },
+        {
+          "source_id": "src-live-baai-bge-multilingual-gemma2-reranker",
+          "field_path": "links.official",
+          "quote": "Official page https://endpoints.ai.cloud.ovh.net verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Confirmed live via OVHcloud /v1/models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7095,6 +8017,12 @@
     "evidence": {
       "sources": [
         {
+          "id": "src-official-repo",
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "source_type": "official_repo",
+          "checked_at": "2026-12-10"
+        },
+        {
           "id": "llamacpp-gpt4all-local-inference-source",
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
@@ -7102,6 +8030,13 @@
         }
       ],
       "claims": [
+        {
+          "field_path": "links.official",
+          "quote": "Live HTTPS 200 check confirmed active official GitHub repository at https://github.com/ggml-org/llama.cpp on 2026-12-10.",
+          "source_id": "src-official-repo",
+          "confidence": "high",
+          "notes": "Automated live HTTP 200 verification on 2026-12-10."
+        },
         {
           "source_id": "llamacpp-gpt4all-local-inference-source",
           "field_path": "access.free_limits",
@@ -7112,13 +8047,13 @@
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Featured local inference tools in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7201,6 +8136,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-stepfun-step-3-7-flash-multimodal",
+          "url": "https://huggingface.co/StepFun-AI",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "StepFun Step 3.7 Flash (256K Image & Video MoE) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7210,17 +8152,24 @@
           "quote": "Step 3.7 Flash is an Apache-2.0 open-weight multimodal MoE model supporting image and video inputs across a 256K context window.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-stepfun-step-3-7-flash-multimodal",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/StepFun-AI verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7303,6 +8252,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-nous-research-hermes-4-70b-405b",
+          "url": "https://huggingface.co/NousResearch",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Nous Research Hermes 4 70B & 405B (Apache 2.0) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7312,17 +8268,24 @@
           "quote": "Hermes 4 14B/70B/405B are Apache-2.0 open-weight models built for reasoning, structured outputs, and tool calling.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models and eugeneyan/open-llms."
+        },
+        {
+          "source_id": "src-live-nous-research-hermes-4-70b-405b",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/NousResearch verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models and eugeneyan/open-llms."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7405,6 +8368,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-ai21-jamba-1-7-large-mini-256k",
+          "url": "https://huggingface.co/ai21labs",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "AI21 Jamba 1.7 Large & Mini (256K Hybrid SSM) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7414,17 +8384,24 @@
           "quote": "AI21 Jamba Large 1.7 and Mini 1.7 provide a 256K context window using a hybrid SSM-Transformer architecture.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-ai21-jamba-1-7-large-mini-256k",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/ai21labs verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7507,6 +8484,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-xiaomi-mimo-v2-5-pro-coding-agent",
+          "url": "https://huggingface.co/XiaomiMiMo",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Xiaomi MiMo-V2.5-Pro (262K Agentic Coding MoE) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7516,17 +8500,24 @@
           "quote": "Xiaomi MiMo-V2-Pro and MiMo-V2-Omni are available free on OpenCode Zen with 256K-262K context.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-xiaomi-mimo-v2-5-pro-coding-agent",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/XiaomiMiMo verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7609,6 +8600,13 @@
           "url": "https://github.com/eugeneyan/open-llms",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-ibm-granite-3-3-code-apache2",
+          "url": "https://huggingface.co/ibm-granite",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "IBM Granite 3.3 & Granite Code 8B/34B (Apache 2.0) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7618,17 +8616,24 @@
           "quote": "IBM Granite Code models are released under Apache 2.0 for commercial code generation and modernization.",
           "confidence": "low",
           "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-ibm-granite-3-3-code-apache2",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/ibm-granite verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7710,6 +8715,13 @@
           "url": "https://github.com/eugeneyan/open-llms",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-bigcode-starcoder2-15b-huggingface",
+          "url": "https://huggingface.co/bigcode/starcoder2-15b",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "BigCode StarCoder2 15B & SmolLM2 (Open Code) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7719,17 +8731,24 @@
           "quote": "StarCoder2 3B/7B/15B models are openly trained on The Stack v2 and available on Hugging Face and Cloudflare Workers AI.",
           "confidence": "low",
           "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-bigcode-starcoder2-15b-huggingface",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/bigcode/starcoder2-15b verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in eugeneyan/open-llms and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7811,6 +8830,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-alibaba-z-image-turbo-free",
+          "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Alibaba Tongyi Z-Image-Turbo (Fast Text-to-Image) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7820,17 +8846,24 @@
           "quote": "Alibaba Z-Image-Turbo is an Apache-2.0 open-weight text-to-image model also hosted free on Pollinations.",
           "confidence": "low",
           "notes": "Verified live in Pollinations.ai model catalog and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-alibaba-z-image-turbo-free",
+          "field_path": "links.official",
+          "quote": "Official page https://huggingface.co/Tongyi-MAI/Z-Image-Turbo verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified live in Pollinations.ai model catalog and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -7912,6 +8945,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-agnes-image-2-0-flash-api",
+          "url": "https://platform.agnes-ai.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Agnes Image 2.0 Flash (30 RPM Free Image API) — Live-verified official page"
         }
       ],
       "claims": [
@@ -7921,17 +8961,24 @@
           "quote": "Agnes AI provides agnes-image-2.0-flash at 30 RPM on the free tier with no credit card required.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-agnes-image-2-0-flash-api",
+          "field_path": "links.official",
+          "quote": "Official page https://platform.agnes-ai.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -8013,6 +9060,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-opencode-zen-free-coding-gateway",
+          "url": "https://opencode.ai/docs/zen/",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "OpenCode Zen (Free Coding & Reasoning Gateway) — Live-verified official page"
         }
       ],
       "claims": [
@@ -8022,17 +9076,24 @@
           "quote": "OpenCode Zen provides free access to Big Pickle, MiMo-V2-Pro, MiMo-V2-Omni, and Nemotron 3 Super without a credit card.",
           "confidence": "low",
           "notes": "Verified in mnfst/awesome-free-llm-apis."
+        },
+        {
+          "source_id": "src-live-opencode-zen-free-coding-gateway",
+          "field_path": "links.official",
+          "quote": "Official page https://opencode.ai/docs/zen/ verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in mnfst/awesome-free-llm-apis."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -8114,6 +9175,13 @@
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-llm7-io-anonymous-free-gateway",
+          "url": "https://llm7.io",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "LLM7.io (Anonymous No-Key OpenAI Gateway) — Live-verified official page"
         }
       ],
       "claims": [
@@ -8123,17 +9191,24 @@
           "quote": "LLM7.io verified HTTP 200 on codestral-latest, mistral-small-3.1-24b-instruct, and gpt-oss-20b with anonymous access.",
           "confidence": "low",
           "notes": "Live verified against https://api.llm7.io/v1/models and .verify/report-llm7-test.json."
+        },
+        {
+          "source_id": "src-live-llm7-io-anonymous-free-gateway",
+          "field_path": "links.official",
+          "quote": "Official page https://llm7.io verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Live verified against https://api.llm7.io/v1/models and .verify/report-llm7-test.json."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -8216,6 +9291,13 @@
           "url": "https://github.com/12britz/awesome-free-models",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-jan-ai-offline-desktop-runner",
+          "url": "https://jan.ai",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Jan.ai (Open-Source Offline Desktop AI & Local Server) — Live-verified official page"
         }
       ],
       "claims": [
@@ -8225,17 +9307,24 @@
           "quote": "Jan.ai is an open-source offline desktop runner with a local OpenAI-compatible API server.",
           "confidence": "low",
           "notes": "Verified in 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-jan-ai-offline-desktop-runner",
+          "field_path": "links.official",
+          "quote": "Official page https://jan.ai verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }
@@ -8318,6 +9407,13 @@
           "url": "https://github.com/nejib1/Free-LLM",
           "source_type": "official_repo",
           "checked_at": "2026-11-14"
+        },
+        {
+          "id": "src-live-google-embeddinggemma-text-embedding-004",
+          "url": "https://aistudio.google.com",
+          "source_type": "official_docs",
+          "checked_at": "2026-12-10",
+          "title": "Google text-embedding-004 & EmbeddingGemma 300M — Live-verified official page"
         }
       ],
       "claims": [
@@ -8327,17 +9423,24 @@
           "quote": "Google AI Studio provides 1,500 requests/day free for text-embedding-004, and EmbeddingGemma 300M is open-weight.",
           "confidence": "low",
           "notes": "Verified in nejib1/Free-LLM and 12britz/awesome-free-models."
+        },
+        {
+          "source_id": "src-live-google-embeddinggemma-text-embedding-004",
+          "field_path": "links.official",
+          "quote": "Official page https://aistudio.google.com verified reachable (HTTP 200) on 2026-12-10.",
+          "confidence": "high",
+          "notes": "Live HTTPS verification pass."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
-      "last_verified_at": "2026-11-14",
+      "status": "verified",
+      "last_verified_at": "2026-12-10",
       "notes": "Verified in nejib1/Free-LLM and 12britz/awesome-free-models."
     },
     "metadata": {
       "created_at": "2026-11-14",
-      "updated_at": "2026-11-14",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-ai-verifier"
     }

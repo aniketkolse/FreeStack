@@ -12,7 +12,14 @@
     "subcategory": "Certifications & Learning Benefits",
     "resource_type": "student_benefit",
     "pricing_model": "student_exclusive",
-    "tags": ["Student ID / .edu Required", "certification", "github", "git", "exam-voucher", "student-pack"]
+    "tags": [
+      "Student ID / .edu Required",
+      "certification",
+      "github",
+      "git",
+      "exam-voucher",
+      "student-pack"
+    ]
   },
   "description": "Free exam voucher for the official GitHub Foundations certification exam included with verified GitHub Student Developer Pack membership, covering Git, repositories, collaboration, and GitHub Actions fundamentals.",
   "access": {
@@ -45,13 +52,15 @@
   },
   "eligibility": {
     "student_access": "exclusive",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Verified degree- or diploma-granting student aged 13+ enrolled in an accredited institution and approved for GitHub Education."
   },
   "links": {
     "official": "https://education.github.com/pack",
     "signup": "https://education.github.com/discount_requests/application",
-    "documentation": "https://docs.github.com/en/get-started/learning-about-github/about-github-certifications",
+    "documentation": "https://learn.github.com/certifications",
     "pricing": "https://education.github.com/pack"
   },
   "evidence": {
@@ -60,13 +69,13 @@
         "id": "src-gh-cert-pack",
         "url": "https://education.github.com/pack",
         "source_type": "student_page",
-        "checked_at": "2026-11-10"
+        "checked_at": "2026-12-10"
       },
       {
         "id": "src-gh-cert-docs",
-        "url": "https://docs.github.com/en/get-started/learning-about-github/about-github-certifications",
+        "url": "https://learn.github.com/certifications",
         "source_type": "official_docs",
-        "checked_at": "2026-11-10"
+        "checked_at": "2026-12-10"
       }
     ],
     "claims": [
@@ -81,12 +90,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified via GitHub Education partner directory and GitHub Certifications documentation."
   },
   "metadata": {
     "created_at": "2026-10-18",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

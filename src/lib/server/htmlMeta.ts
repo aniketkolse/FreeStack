@@ -48,14 +48,14 @@ export interface RouteMetaResult {
 
 const STATIC_ROUTES: Record<string, { title: string; description: string; noindex?: boolean }> = {
   '/': {
-    title: 'FreeStack — 7,800+ Free Dev Tools, AI, MCP & APIs',
+    title: 'FreeStack — 8,400+ Free Dev Tools, AI, MCP & APIs',
     description:
-      'Discover 7,800+ free AI APIs, MCP servers, public APIs, cloud tiers, and databases with no credit card required, clear limits, and official docs.',
+      'Discover 8,400+ free AI APIs, MCP servers, public APIs, cloud tiers, and databases with no credit card required, clear limits, and official docs.',
   },
   '/explore': {
-    title: 'Explore 7,800+ Free Dev Tools, AI & APIs | FreeStack',
+    title: 'Explore 8,400+ Free Dev Tools, AI & APIs | FreeStack',
     description:
-      'Filter 7,800+ free AI APIs, MCP servers, public APIs, cloud tiers, and databases by no-credit-card rules, pricing model, and verified limits.',
+      'Filter 8,400+ free AI APIs, MCP servers, public APIs, cloud tiers, and databases by no-credit-card rules, pricing model, and verified limits.',
   },
   '/collections': {
     title: 'Curated Free Developer Stacks & Guides | FreeStack',
@@ -92,7 +92,7 @@ const STATIC_ROUTES: Record<string, { title: string; description: string; noinde
   '/about': {
     title: 'About FreeStack & Verification Policy — FreeStack',
     description:
-      'Learn how FreeStack reviews 7,800+ free developer tools, usage quotas, payment card rules, and official HTTPS documentation sources.',
+      'Learn how FreeStack reviews 8,400+ free developer tools, usage quotas, payment card rules, and official HTTPS documentation sources.',
   },
   '/privacy': {
     title: 'Privacy Policy (GDPR, CCPA & DPDP) — FreeStack',

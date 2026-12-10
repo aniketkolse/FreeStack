@@ -12,15 +12,40 @@
     "subcategory": "SQL Databases",
     "resource_type": "cloud_service",
     "pricing_model": "free_tier",
-    "tags": ["PostgreSQL", "PostgreSQL Hosting", "Hosting", "pgvector", "Serverless", "SQL", "Branching", "No Card"]
+    "tags": [
+      "PostgreSQL",
+      "PostgreSQL Hosting",
+      "Hosting",
+      "pgvector",
+      "Serverless",
+      "SQL",
+      "Branching",
+      "No Card"
+    ]
   },
   "description": "Free serverless PostgreSQL hosting with instant database branching, scale-to-zero compute, and pgvector support for AI embeddings.",
   "access": {
     "free_limits": [
-      { "name": "Storage", "value": "0.5 GB", "period": "per project" },
-      { "name": "Compute hours", "value": 100, "period": "CU-hours per month" },
-      { "name": "Projects", "value": 10, "period": "concurrent" },
-      { "name": "Data transfer", "value": "5 GB", "period": "per month" }
+      {
+        "name": "Storage",
+        "value": "0.5 GB",
+        "period": "per project"
+      },
+      {
+        "name": "Compute hours",
+        "value": 100,
+        "period": "CU-hours per month"
+      },
+      {
+        "name": "Projects",
+        "value": 10,
+        "period": "concurrent"
+      },
+      {
+        "name": "Data transfer",
+        "value": "5 GB",
+        "period": "per month"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -38,7 +63,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["AWS US, EU, and APAC regions"],
+    "regions": [
+      "AWS US, EU, and APAC regions"
+    ],
     "conditions": "Open to all developers."
   },
   "links": {
@@ -68,12 +95,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-10",
-    "updated_at": "2026-11-10",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

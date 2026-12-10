@@ -12,7 +12,15 @@
     "subcategory": "Public APIs",
     "resource_type": "api",
     "pricing_model": "free_tier",
-    "tags": ["api", "rest", "graphql", "github", "webhooks", "oauth", "git"]
+    "tags": [
+      "api",
+      "rest",
+      "graphql",
+      "github",
+      "webhooks",
+      "oauth",
+      "git"
+    ]
   },
   "description": "Official GitHub REST v3 and GraphQL v4 APIs with webhooks and Octokit SDKs for querying repositories, commits, releases, issues, and developer activity.",
   "access": {
@@ -49,7 +57,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Open to all developers globally."
   },
   "links": {
@@ -79,12 +89,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2026-12-10",
     "notes": "Verified hourly REST and GraphQL rate limits."
   },
   "metadata": {
     "created_at": "2026-11-12",
-    "updated_at": "2026-11-12",
+    "updated_at": "2026-12-10",
     "featured": true,
     "contributor": "freestack-core"
   }

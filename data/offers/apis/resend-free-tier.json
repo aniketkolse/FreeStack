@@ -12,14 +12,32 @@
     "subcategory": "SDKs & Webhooks",
     "resource_type": "api",
     "pricing_model": "free_tier",
-    "tags": ["Email", "API", "Webhooks", "React", "No Card"]
+    "tags": [
+      "Email",
+      "API",
+      "Webhooks",
+      "React",
+      "No Card"
+    ]
   },
   "description": "Developer-first transactional email API with React Email templates, webhooks, and custom domain verification on a free monthly tier.",
   "access": {
     "free_limits": [
-      { "name": "Monthly emails", "value": 3000, "period": "per month" },
-      { "name": "Daily send cap", "value": 100, "period": "per day" },
-      { "name": "Custom domains", "value": 1, "period": "domain" }
+      {
+        "name": "Monthly emails",
+        "value": 3000,
+        "period": "per month"
+      },
+      {
+        "name": "Daily send cap",
+        "value": 100,
+        "period": "per day"
+      },
+      {
+        "name": "Custom domains",
+        "value": 1,
+        "period": "domain"
+      }
     ],
     "requirements": {
       "account_required": "required",
@@ -37,7 +55,9 @@
   },
   "eligibility": {
     "student_access": "eligible",
-    "regions": ["Global"],
+    "regions": [
+      "Global"
+    ],
     "conditions": "Available to any developer."
   },
   "links": {
@@ -67,12 +87,12 @@
   },
   "verification": {
     "status": "verified",
-    "last_verified_at": "2026-11-08",
+    "last_verified_at": "2026-12-10",
     "notes": null
   },
   "metadata": {
     "created_at": "2026-10-16",
-    "updated_at": "2026-11-08",
+    "updated_at": "2026-12-10",
     "featured": false,
     "contributor": "freestack-core"
   }

@@ -71,7 +71,7 @@ const HOME_CURATED_STACKS: ReadonlyArray<{
   {
     slug: 'no-credit-card',
     label: 'No Credit Card Required',
-    subtitle: '7,800+ tools · Zero billing card',
+    subtitle: '8,400+ tools · Zero billing card',
     color: 'grass-green',
   },
   {

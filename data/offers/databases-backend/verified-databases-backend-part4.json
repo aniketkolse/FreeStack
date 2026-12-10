@@ -13,13 +13,28 @@
       "subcategory": "SQL Databases",
       "resource_type": "cloud_service",
       "pricing_model": "free_tier",
-      "tags": ["Graph-Relational", "PostgreSQL", "EdgeQL", "TypeScript", "Python", "Auth & AI Built-in"]
+      "tags": [
+        "Graph-Relational",
+        "PostgreSQL",
+        "EdgeQL",
+        "TypeScript",
+        "Python",
+        "Auth & AI Built-in"
+      ]
     },
     "description": "Next-generation open-source graph-relational database built on PostgreSQL featuring declarative object schemas, strictly typed EdgeQL queries, built-in authentication, and pgvector AI embeddings — plus a free Gel Cloud serverless tier.",
     "access": {
       "free_limits": [
-        { "name": "Gel Open-Source Database Server & CLI", "value": "Unlimited", "period": "open source (Apache 2.0)" },
-        { "name": "Gel Cloud Free Tier instance", "value": "1 free cloud instance (0.25 compute units, 1 GB storage)", "period": "always free" }
+        {
+          "name": "Gel Open-Source Database Server & CLI",
+          "value": "Unlimited",
+          "period": "open source (Apache 2.0)"
+        },
+        {
+          "name": "Gel Cloud Free Tier instance",
+          "value": "1 free cloud instance (0.25 compute units, 1 GB storage)",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -37,7 +52,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -68,12 +85,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -92,13 +109,27 @@
       "subcategory": "SQL Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["MySQL", "Postgres", "Git for Data", "Branch & Merge", "Open Source"]
+      "tags": [
+        "MySQL",
+        "Postgres",
+        "Git for Data",
+        "Branch & Merge",
+        "Open Source"
+      ]
     },
     "description": "The world's first version-controlled SQL database (Dolt for MySQL and DoltgreSQL for PostgreSQL) allowing you to fork, clone, branch, merge, diff, and push/pull relational database tables just like Git repositories — with free public hosting on DoltHub.",
     "access": {
       "free_limits": [
-        { "name": "Dolt & DoltgreSQL open-source database engine", "value": "Unlimited", "period": "open source (Apache 2.0)" },
-        { "name": "DoltHub public versioned SQL repositories", "value": "Unlimited public databases (up to 100 GB)", "period": "always free" }
+        {
+          "name": "Dolt & DoltgreSQL open-source database engine",
+          "value": "Unlimited",
+          "period": "open source (Apache 2.0)"
+        },
+        {
+          "name": "DoltHub public versioned SQL repositories",
+          "value": "Unlimited public databases (up to 100 GB)",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -116,7 +147,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -132,7 +165,7 @@
           "id": "src-dolt-dolthub-version-controlled-sql",
           "url": "https://www.dolthub.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -147,12 +180,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -171,12 +204,22 @@
       "subcategory": "SQL Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["MySQL", "Horizontal Sharding", "CNCF Graduated", "Kubernetes", "High Availability"]
+      "tags": [
+        "MySQL",
+        "Horizontal Sharding",
+        "CNCF Graduated",
+        "Kubernetes",
+        "High Availability"
+      ]
     },
     "description": "CNCF-graduated database clustering system for horizontal scaling of MySQL through generalized sharding, connection pooling, automated failover, and online schema migrations at planet scale.",
     "access": {
       "free_limits": [
-        { "name": "Vitess cluster engine & Kubernetes operator", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Vitess cluster engine & Kubernetes operator",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -194,7 +237,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -210,7 +255,7 @@
           "id": "src-vitess-horizontal-mysql-clustering",
           "url": "https://vitess.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -225,12 +270,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -249,12 +294,22 @@
       "subcategory": "SQL Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["PostgreSQL", "Distributed SQL", "Sharding", "Columnar Storage", "Multi-Tenant"]
+      "tags": [
+        "PostgreSQL",
+        "Distributed SQL",
+        "Sharding",
+        "Columnar Storage",
+        "Multi-Tenant"
+      ]
     },
     "description": "Open-source PostgreSQL extension that transforms Postgres into a distributed database with transparent table sharding, distributed query execution, reference tables, and columnar compression.",
     "access": {
       "free_limits": [
-        { "name": "Citus PostgreSQL extension & Docker packages", "value": "100% free & open source (AGPLv3)", "period": "unlimited" }
+        {
+          "name": "Citus PostgreSQL extension & Docker packages",
+          "value": "100% free & open source (AGPLv3)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -272,7 +327,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -288,7 +345,7 @@
           "id": "src-citus-distributed-postgresql-extension",
           "url": "https://www.citusdata.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -303,12 +360,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -327,13 +384,28 @@
       "subcategory": "Backend-as-a-Service",
       "resource_type": "cloud_service",
       "pricing_model": "open_source",
-      "tags": ["Real-Time Sync", "WebAssembly", "Rust", "C#", "Multiplayer Backend", "In-Memory SQL"]
+      "tags": [
+        "Real-Time Sync",
+        "WebAssembly",
+        "Rust",
+        "C#",
+        "Multiplayer Backend",
+        "In-Memory SQL"
+      ]
     },
     "description": "Ultra-low-latency relational database and backend server combined into one engine where application logic runs as Rust or C# WebAssembly modules directly inside the database with automatic real-time client state synchronization.",
     "access": {
       "free_limits": [
-        { "name": "SpacetimeDB Standalone Server & CLI", "value": "Free & source-available", "period": "unlimited" },
-        { "name": "SpacetimeDB Maincloud Free Testnet/Developer Hosting", "value": "Free developer modules", "period": "ongoing" }
+        {
+          "name": "SpacetimeDB Standalone Server & CLI",
+          "value": "Free & source-available",
+          "period": "unlimited"
+        },
+        {
+          "name": "SpacetimeDB Maincloud Free Testnet/Developer Hosting",
+          "value": "Free developer modules",
+          "period": "ongoing"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -351,7 +423,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -367,7 +441,7 @@
           "id": "src-spacetimedb-multiplayer-relational-db",
           "url": "https://spacetimedb.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -382,12 +456,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -406,12 +480,23 @@
       "subcategory": "Backend-as-a-Service",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["PostgreSQL", "Local-First", "Real-Time Sync", "PGlite", "React", "TanStack DB"]
+      "tags": [
+        "PostgreSQL",
+        "Local-First",
+        "Real-Time Sync",
+        "PGlite",
+        "React",
+        "TanStack DB"
+      ]
     },
     "description": "Open-source PostgreSQL sync engine that streams partial-replica 'Shapes' from any Postgres database over HTTP directly into browser/mobile apps, PGlite, React hooks, and edge caches with sub-millisecond reactivity.",
     "access": {
       "free_limits": [
-        { "name": "Electric Sync Service & Client SDKs", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Electric Sync Service & Client SDKs",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -429,7 +514,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -445,7 +532,7 @@
           "id": "src-electric-sql-postgres-local-first-sync",
           "url": "https://electric-sql.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -460,12 +547,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -484,12 +571,22 @@
       "subcategory": "Backend-as-a-Service",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Local-First", "Reactive Queries", "PostgreSQL", "TypeScript", "Zero-Latency UI"]
+      "tags": [
+        "Local-First",
+        "Reactive Queries",
+        "PostgreSQL",
+        "TypeScript",
+        "Zero-Latency UI"
+      ]
     },
     "description": "Open-source general-purpose sync engine from the creators of Replicache (`zero-cache`) that replicates PostgreSQL subsets to an embedded client-side IndexedDB store with incremental view maintenance for instant UI rendering.",
     "access": {
       "free_limits": [
-        { "name": "Zero Sync Engine (zero-cache & zero-client)", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Zero Sync Engine (zero-cache & zero-client)",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -507,7 +604,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -523,7 +622,7 @@
           "id": "src-zero-rocicorp-instant-web-sync",
           "url": "https://zero.rocicorp.dev",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -538,12 +637,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -562,13 +661,28 @@
       "subcategory": "Backend-as-a-Service",
       "resource_type": "cloud_service",
       "pricing_model": "free_tier",
-      "tags": ["Offline-First", "SQLite", "PostgreSQL", "MongoDB", "Supabase", "Flutter & React Native"]
+      "tags": [
+        "Offline-First",
+        "SQLite",
+        "PostgreSQL",
+        "MongoDB",
+        "Supabase",
+        "Flutter & React Native"
+      ]
     },
     "description": "Bidirectional sync layer that keeps server-side PostgreSQL, Supabase, or MongoDB databases continuously synchronized with local client-side SQLite across Web, React Native, Flutter, Kotlin, and Swift — available as both a self-hosted Open Edition and a Cloud Free Tier.",
     "access": {
       "free_limits": [
-        { "name": "PowerSync Self-Hosted Open Edition", "value": "Free forever", "period": "unlimited" },
-        { "name": "PowerSync Cloud Free Plan", "value": "2 GB storage & 5 GB data synced/month", "period": "monthly" }
+        {
+          "name": "PowerSync Self-Hosted Open Edition",
+          "value": "Free forever",
+          "period": "unlimited"
+        },
+        {
+          "name": "PowerSync Cloud Free Plan",
+          "value": "2 GB storage & 5 GB data synced/month",
+          "period": "monthly"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -586,7 +700,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -617,12 +733,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -641,12 +757,22 @@
       "subcategory": "Caching & NoSQL",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Redis Alternative", "RESP Protocol", ".NET", "Tiered Storage", "MIT License"]
+      "tags": [
+        "Redis Alternative",
+        "RESP Protocol",
+        ".NET",
+        "Tiered Storage",
+        "MIT License"
+      ]
     },
     "description": "Open-source remote cache-store from Microsoft Research supporting the Redis RESP wire protocol with multi-threaded scalability, Tsavorite larger-than-memory tiered storage (RAM + SSD), clustering, and ultra-low tail latency.",
     "access": {
       "free_limits": [
-        { "name": "Garnet cache server, Docker image & NuGet library", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "Garnet cache server, Docker image & NuGet library",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -664,7 +790,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -680,7 +808,7 @@
           "id": "src-garnet-microsoft-remote-cache-store",
           "url": "https://microsoft.github.io/garnet/",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -695,12 +823,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -719,12 +847,22 @@
       "subcategory": "Caching & NoSQL",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["In-Memory Database", "Distributed Caching", "ANSI SQL", "ACID Transactions", "Java"]
+      "tags": [
+        "In-Memory Database",
+        "Distributed Caching",
+        "ANSI SQL",
+        "ACID Transactions",
+        "Java"
+      ]
     },
     "description": "Distributed in-memory computing platform and multi-tiered database combining key-value caching, ANSI-99 SQL queries, ACID transactions, and co-located distributed compute across petabytes of RAM and SSD.",
     "access": {
       "free_limits": [
-        { "name": "Apache Ignite distributed cluster engine", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Apache Ignite distributed cluster engine",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -742,7 +880,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -758,7 +898,7 @@
           "id": "src-apache-ignite-distributed-in-memory-db",
           "url": "https://ignite.apache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -773,12 +913,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -797,12 +937,22 @@
       "subcategory": "Caching & NoSQL",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["LSM-Tree", "Embedded Database", "Key-Value Store", "C++", "Rust & Go Bindings"]
+      "tags": [
+        "LSM-Tree",
+        "Embedded Database",
+        "Key-Value Store",
+        "C++",
+        "Rust & Go Bindings"
+      ]
     },
     "description": "Embeddable persistent key-value store based on Log-Structured Merge-Trees (LSM) developed by Meta Engineering and optimized for fast NVMe flash storage — powering TiKV, CockroachDB, MyRocks, Kafka Streams, and Flink.",
     "access": {
       "free_limits": [
-        { "name": "RocksDB C++ library & language bindings", "value": "100% free & open source (Apache 2.0 / GPLv2)", "period": "unlimited" }
+        {
+          "name": "RocksDB C++ library & language bindings",
+          "value": "100% free & open source (Apache 2.0 / GPLv2)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -820,7 +970,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -836,7 +988,7 @@
           "id": "src-rocksdb-meta-embedded-key-value-store",
           "url": "https://rocksdb.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -851,12 +1003,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -875,12 +1027,22 @@
       "subcategory": "Caching & NoSQL",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Wide-Column NoSQL", "Cassandra Compatible", "DynamoDB Alternator", "C++", "Seastar"]
+      "tags": [
+        "Wide-Column NoSQL",
+        "Cassandra Compatible",
+        "DynamoDB Alternator",
+        "C++",
+        "Seastar"
+      ]
     },
     "description": "Monstrously fast wide-column NoSQL database written in C++ on the Seastar async framework — drop-in wire-compatible with both Apache Cassandra (CQL) and Amazon DynamoDB (Alternator API) with sub-millisecond P99 latencies.",
     "access": {
       "free_limits": [
-        { "name": "ScyllaDB Docker, Linux & Kubernetes Operator", "value": "Free & source-available", "period": "unlimited" }
+        {
+          "name": "ScyllaDB Docker, Linux & Kubernetes Operator",
+          "value": "Free & source-available",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -898,7 +1060,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -914,7 +1078,7 @@
           "id": "src-scylladb-open-source-nosql-database",
           "url": "https://www.scylladb.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -929,12 +1093,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -953,13 +1117,28 @@
       "subcategory": "Vector, Graph & Search Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Vector Database", "Multimodal AI", "Apache Arrow", "Rust", "Python & TypeScript", "RAG"]
+      "tags": [
+        "Vector Database",
+        "Multimodal AI",
+        "Apache Arrow",
+        "Rust",
+        "Python & TypeScript",
+        "RAG"
+      ]
     },
     "description": "Open-source developer-friendly vector database built in Rust on the Lance columnar format — running embedded in-process (like SQLite/DuckDB for vectors and multimodal data) or serverless on object storage with zero infrastructure to manage.",
     "access": {
       "free_limits": [
-        { "name": "LanceDB Open Source (Python, TypeScript, Rust)", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" },
-        { "name": "LanceDB Cloud Starter", "value": "Free starter credits on signup", "period": "one-time" }
+        {
+          "name": "LanceDB Open Source (Python, TypeScript, Rust)",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        },
+        {
+          "name": "LanceDB Cloud Starter",
+          "value": "Free starter credits on signup",
+          "period": "one-time"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -977,7 +1156,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -993,7 +1174,7 @@
           "id": "src-lancedb-serverless-multimodal-vector-db",
           "url": "https://lancedb.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1008,12 +1189,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1032,12 +1213,22 @@
       "subcategory": "Vector, Graph & Search Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Vector Search", "Hybrid BM25 + HNSW", "ColBERT", "RAG", "Tensor Compute"]
+      "tags": [
+        "Vector Search",
+        "Hybrid BM25 + HNSW",
+        "ColBERT",
+        "RAG",
+        "Tensor Compute"
+      ]
     },
     "description": "Battle-tested open-source big data serving engine supporting billion-scale vector search (HNSW), lexical BM25 search, multi-vector ColBERT late interaction, and real-time ONNX machine-learning ranking in a single query.",
     "access": {
       "free_limits": [
-        { "name": "Vespa Open Source Engine & Container Image", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Vespa Open Source Engine & Container Image",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1055,7 +1246,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1071,7 +1264,7 @@
           "id": "src-vespa-ai-big-data-vector-search-engine",
           "url": "https://vespa.ai",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1086,12 +1279,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1110,12 +1303,22 @@
       "subcategory": "Vector, Graph & Search Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Full-Text Search", "k-NN Vector Search", "Log Analytics", "OpenSearch Dashboards", "Apache 2.0"]
+      "tags": [
+        "Full-Text Search",
+        "k-NN Vector Search",
+        "Log Analytics",
+        "OpenSearch Dashboards",
+        "Apache 2.0"
+      ]
     },
     "description": "Community-driven Apache 2.0 search, analytics, and vector database suite governed by the Linux Foundation — including distributed full-text search, k-NN vector search, OpenSearch Dashboards, anomaly detection, and enterprise security plugins.",
     "access": {
       "free_limits": [
-        { "name": "OpenSearch Engine, Dashboards & all enterprise security/ML plugins", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "OpenSearch Engine, Dashboards & all enterprise security/ML plugins",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1133,7 +1336,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1149,7 +1354,7 @@
           "id": "src-opensearch-open-source-search-analytics",
           "url": "https://opensearch.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1164,12 +1369,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1188,13 +1393,27 @@
       "subcategory": "Vector, Graph & Search Databases",
       "resource_type": "cloud_service",
       "pricing_model": "free_tier",
-      "tags": ["Graph Database", "GraphRAG", "OpenCypher", "Sparse Matrices", "AI Knowledge Graph"]
+      "tags": [
+        "Graph Database",
+        "GraphRAG",
+        "OpenCypher",
+        "Sparse Matrices",
+        "AI Knowledge Graph"
+      ]
     },
     "description": "High-speed property graph database powered by GraphBLAS sparse matrix algebra and OpenCypher queries — purpose-built for multi-tenant LLM Knowledge Graphs and GraphRAG with both self-hosted Docker images and a FalkorDB Cloud Free Tier.",
     "access": {
       "free_limits": [
-        { "name": "FalkorDB Self-Hosted Server & GraphRAG SDK", "value": "Free & source-available", "period": "unlimited" },
-        { "name": "FalkorDB Cloud Free Sandbox", "value": "Free managed graph database instance", "period": "always free" }
+        {
+          "name": "FalkorDB Self-Hosted Server & GraphRAG SDK",
+          "value": "Free & source-available",
+          "period": "unlimited"
+        },
+        {
+          "name": "FalkorDB Cloud Free Sandbox",
+          "value": "Free managed graph database instance",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1212,7 +1431,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1228,7 +1449,7 @@
           "id": "src-falkordb-low-latency-graph-database",
           "url": "https://www.falkordb.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1243,12 +1464,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1267,12 +1488,22 @@
       "subcategory": "Time-Series & Analytics Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Time-Series Database", "Prometheus Compatible", "MetricsQL", "VictoriaLogs", "Go"]
+      "tags": [
+        "Time-Series Database",
+        "Prometheus Compatible",
+        "MetricsQL",
+        "VictoriaLogs",
+        "Go"
+      ]
     },
     "description": "High-performance, cost-effective open-source time-series database and monitoring solution compatible with Prometheus, InfluxDB, Graphite, and OpenTelemetry — using up to 7x less RAM and 7x less disk space.",
     "access": {
       "free_limits": [
-        { "name": "VictoriaMetrics Single-Node, Cluster & VictoriaLogs", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "VictoriaMetrics Single-Node, Cluster & VictoriaLogs",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1290,7 +1521,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1306,7 +1539,7 @@
           "id": "src-victoria-metrics-time-series-database",
           "url": "https://victoriametrics.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1321,12 +1554,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1345,12 +1578,22 @@
       "subcategory": "Time-Series & Analytics Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Real-Time OLAP", "Kafka Streaming", "User-Facing Analytics", "Columnar Index", "Apache 2.0"]
+      "tags": [
+        "Real-Time OLAP",
+        "Kafka Streaming",
+        "User-Facing Analytics",
+        "Columnar Index",
+        "Apache 2.0"
+      ]
     },
     "description": "Real-time distributed OLAP datastore originally built at LinkedIn and Uber to ingest streaming data from Apache Kafka/Pulsar and serve millisecond-latency analytical SQL queries to hundreds of thousands of concurrent users.",
     "access": {
       "free_limits": [
-        { "name": "Apache Pinot distributed OLAP engine", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Apache Pinot distributed OLAP engine",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1368,7 +1611,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1384,7 +1629,7 @@
           "id": "src-apache-pinot-realtime-distributed-olap",
           "url": "https://pinot.apache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1399,12 +1644,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1423,12 +1668,22 @@
       "subcategory": "Time-Series & Analytics Databases",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["Real-Time Analytics", "Time-Series OLAP", "Columnar Storage", "Streaming Ingestion", "SQL"]
+      "tags": [
+        "Real-Time Analytics",
+        "Time-Series OLAP",
+        "Columnar Storage",
+        "Streaming Ingestion",
+        "SQL"
+      ]
     },
     "description": "Column-oriented, open-source distributed data store designed for sub-second slice-and-dice OLAP queries, interactive dashboards, and real-time event stream ingestion from Kafka, Kinesis, and S3.",
     "access": {
       "free_limits": [
-        { "name": "Apache Druid cluster & web console", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Apache Druid cluster & web console",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1446,7 +1701,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1462,7 +1719,7 @@
           "id": "src-apache-druid-realtime-analytics-db",
           "url": "https://druid.apache.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1477,12 +1734,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1501,12 +1758,23 @@
       "subcategory": "ORMs, Schema & Database Tooling",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["TypeScript ORM", "Unit of Work", "Identity Map", "PostgreSQL", "MySQL", "MongoDB"]
+      "tags": [
+        "TypeScript ORM",
+        "Unit of Work",
+        "Identity Map",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB"
+      ]
     },
     "description": "TypeScript ORM for Node.js based on the Data Mapper, Unit of Work, and Identity Map patterns — offering automatic transaction batching, strict type-safe QueryBuilder, schema migrations, and support for PostgreSQL, MySQL, MariaDB, SQLite, libSQL, and MongoDB.",
     "access": {
       "free_limits": [
-        { "name": "MikroORM Core, CLI, Migrations & Entity Generator", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "MikroORM Core, CLI, Migrations & Entity Generator",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1524,7 +1792,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1540,7 +1810,7 @@
           "id": "src-mikro-orm-typescript-data-mapper-orm",
           "url": "https://mikro-orm.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1555,12 +1825,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1579,12 +1849,24 @@
       "subcategory": "ORMs, Schema & Database Tooling",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Node.js ORM", "TypeScript", "PostgreSQL", "MySQL", "MariaDB", "SQLite", "SQL Server"]
+      "tags": [
+        "Node.js ORM",
+        "TypeScript",
+        "PostgreSQL",
+        "MySQL",
+        "MariaDB",
+        "SQLite",
+        "SQL Server"
+      ]
     },
     "description": "Feature-rich open-source Node.js and TypeScript ORM supporting PostgreSQL, MySQL, MariaDB, SQLite, Microsoft SQL Server, Oracle, and DB2 with eager/lazy associations, transactions, read replication, and CLI migrations.",
     "access": {
       "free_limits": [
-        { "name": "Sequelize ORM & CLI", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "Sequelize ORM & CLI",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1602,7 +1884,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1618,7 +1902,7 @@
           "id": "src-sequelize-nodejs-typescript-sql-orm",
           "url": "https://sequelize.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1633,12 +1917,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1657,13 +1941,28 @@
       "subcategory": "Authentication",
       "resource_type": "cloud_service",
       "pricing_model": "free_tier",
-      "tags": ["Authentication", "OIDC", "SAML 2.0", "Passkeys", "Multi-Tenancy", "Open Source"]
+      "tags": [
+        "Authentication",
+        "OIDC",
+        "SAML 2.0",
+        "Passkeys",
+        "Multi-Tenancy",
+        "Open Source"
+      ]
     },
     "description": "Turnkey open-source identity and access management (IAM) platform written in Go on PostgreSQL — offering OAuth 2.0/OIDC, SAML 2.0, Passkeys/WebAuthn, B2B multi-tenancy, and audit trails with both Apache 2.0 self-hosting and a ZITADEL Cloud Free Plan (25,000 free daily authenticated requests).",
     "access": {
       "free_limits": [
-        { "name": "ZITADEL Self-Hosted Open Source", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" },
-        { "name": "ZITADEL Cloud Free Tier", "value": "Up to 25,000 authenticated requests/day & unlimited B2B organizations", "period": "always free" }
+        {
+          "name": "ZITADEL Self-Hosted Open Source",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        },
+        {
+          "name": "ZITADEL Cloud Free Tier",
+          "value": "Up to 25,000 authenticated requests/day & unlimited B2B organizations",
+          "period": "always free"
+        }
       ],
       "requirements": {
         "account_required": "required",
@@ -1681,7 +1980,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1712,12 +2013,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1736,12 +2037,24 @@
       "subcategory": "Authentication",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["IAM", "SSO", "OAuth 2.0", "OIDC", "SAML", "Casbin RBAC", "WebAuthn"]
+      "tags": [
+        "IAM",
+        "SSO",
+        "OAuth 2.0",
+        "OIDC",
+        "SAML",
+        "Casbin RBAC",
+        "WebAuthn"
+      ]
     },
     "description": "UI-first open-source Identity and Access Management (IAM) / Single-Sign-On (SSO) platform powered by Casbin — supporting OAuth 2.0, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, and 70+ social login providers out of the box.",
     "access": {
       "free_limits": [
-        { "name": "Casdoor Server, Admin UI & SDKs", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "Casdoor Server, Admin UI & SDKs",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1759,7 +2072,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1775,7 +2090,7 @@
           "id": "src-casdoor-open-source-ui-first-iam-sso",
           "url": "https://casdoor.org",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1790,12 +2105,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1814,12 +2129,22 @@
       "subcategory": "Storage",
       "resource_type": "software",
       "pricing_model": "open_source",
-      "tags": ["S3 Object Storage", "Distributed File System", "POSIX FUSE", "Erasure Coding", "Apache 2.0"]
+      "tags": [
+        "S3 Object Storage",
+        "Distributed File System",
+        "POSIX FUSE",
+        "Erasure Coding",
+        "Apache 2.0"
+      ]
     },
     "description": "Fast, simple, highly scalable open-source distributed file system and Amazon S3-compatible object store with O(1) disk seek time, POSIX FUSE mount, WebDAV, HDFS replacement, erasure coding, and cloud tiering.",
     "access": {
       "free_limits": [
-        { "name": "SeaweedFS S3 Gateway, Filer & Volume Servers", "value": "100% free & open source (Apache 2.0)", "period": "unlimited" }
+        {
+          "name": "SeaweedFS S3 Gateway, Filer & Volume Servers",
+          "value": "100% free & open source (Apache 2.0)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1837,7 +2162,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to everyone."
     },
     "links": {
@@ -1853,7 +2180,7 @@
           "id": "src-seaweedfs-distributed-object-file-storage",
           "url": "https://seaweedfs.com",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1868,12 +2195,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
@@ -1892,12 +2219,23 @@
       "subcategory": "Message Queues, Workflows & Realtime",
       "resource_type": "developer_tool",
       "pricing_model": "open_source",
-      "tags": ["Job Queue", "Redis", "Node.js", "Python", "Parent-Child Flows", "Cron Jobs"]
+      "tags": [
+        "Job Queue",
+        "Redis",
+        "Node.js",
+        "Python",
+        "Parent-Child Flows",
+        "Cron Jobs"
+      ]
     },
     "description": "Fast, robust, Redis-backed distributed message queue and background job processing library for Node.js, TypeScript, Python, and Elixir — supporting parent-child job DAG flows, rate limiting, retries, delayed jobs, and repeatable cron schedules.",
     "access": {
       "free_limits": [
-        { "name": "BullMQ Library (Node.js, Python & Elixir)", "value": "100% free & open source (MIT)", "period": "unlimited" }
+        {
+          "name": "BullMQ Library (Node.js, Python & Elixir)",
+          "value": "100% free & open source (MIT)",
+          "period": "unlimited"
+        }
       ],
       "requirements": {
         "account_required": "not_required",
@@ -1915,7 +2253,9 @@
     },
     "eligibility": {
       "student_access": "eligible",
-      "regions": ["Global"],
+      "regions": [
+        "Global"
+      ],
       "conditions": "Open to all developers."
     },
     "links": {
@@ -1931,7 +2271,7 @@
           "id": "src-bullmq-redis-distributed-queues-jobs",
           "url": "https://bullmq.io",
           "source_type": "official_docs",
-          "checked_at": "2026-11-16"
+          "checked_at": "2026-12-10"
         }
       ],
       "claims": [
@@ -1946,12 +2286,12 @@
     },
     "verification": {
       "status": "verified",
-      "last_verified_at": "2026-11-16",
+      "last_verified_at": "2026-12-10",
       "notes": null
     },
     "metadata": {
       "created_at": "2026-11-16",
-      "updated_at": "2026-11-16",
+      "updated_at": "2026-12-10",
       "featured": false,
       "contributor": "freestack-core"
     }
