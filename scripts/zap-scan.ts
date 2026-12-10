@@ -15,7 +15,7 @@ import path from 'node:path';
  *   ZAP_TARGET_URL      Target URL to scan (default: http://localhost:3000)
  *   ZAP_PORT            Port ZAP listens on (default: 8090)
  *   ZAP_FAIL_ON_RISK    high | medium | low | none (default: medium)
- *   ZAP_SCAN_TIMEOUT    Scan timeout in minutes (default: 15)
+ *   ZAP_SCAN_TIMEOUT    Scan timeout in minutes (default: 30)
  *   ZAP_DIR             Directory containing zap.sh/zap.bat (default: ./tools/zap)
  *   ZAP_DOWNLOAD_URL    Direct URL to a ZAP Linux tarball to download if ZAP_DIR is empty
  *   ZAP_OUTPUT_DIR      Directory for reports (default: ./zap-reports)
@@ -28,7 +28,7 @@ const ZAP_FAIL_ON_RISK = (process.env.ZAP_FAIL_ON_RISK || 'medium') as
   | 'medium'
   | 'low'
   | 'none';
-const ZAP_SCAN_TIMEOUT_MINUTES = Number(process.env.ZAP_SCAN_TIMEOUT || 15);
+const ZAP_SCAN_TIMEOUT_MINUTES = Number(process.env.ZAP_SCAN_TIMEOUT || 30);
 const ZAP_DIR = process.env.ZAP_DIR || path.resolve('tools/zap');
 const ZAP_DOWNLOAD_URL = process.env.ZAP_DOWNLOAD_URL;
 const ZAP_OUTPUT_DIR = process.env.ZAP_OUTPUT_DIR || path.resolve('zap-reports');
