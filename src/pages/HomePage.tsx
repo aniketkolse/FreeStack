@@ -1,5 +1,6 @@
 import React, { useCallback, useMemo, useRef, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import type { CategoryColorToken } from '../types/resource';
 import {
   CATEGORIES,
   getCategoryCounts,
@@ -16,64 +17,92 @@ import { ResourceCard } from '../components/offers/ResourceCard';
 import { LearningCard } from '../components/offers/LearningCard';
 import { CategoryTile } from '../components/categories/CategoryTile';
 import {
+  CuratedStackSticker,
+  getCategoryBgClass,
   HeroBoltSticker,
   HeroHeartSticker,
   SlabIllustration,
   SparkBurstDoodle,
+  type CuratedStackSlug,
 } from '../components/illustrations/TocaStickers';
 
 interface HomePageProps {
   onNavigate: (path: string) => void;
 }
 
+// Desktop 3-col psychological order (AI Models, MCP, APIs fixed at top; zero adjacent same-color tiles;
+// no yellow on bottom row above the yellow Learning Highlights banner).
 const HOME_POPULAR_CATEGORY_ORDER: string[] = [
   'ai-ml',
   'mcp',
   'apis-integrations',
   'design-creative',
-  'databases-backend',
-  'cloud-hosting',
-  'developer-tools',
   'security-networking',
-  'productivity-collaboration',
+  'cloud-hosting',
+  'databases-backend',
   'learning',
+  'developer-tools',
+  'productivity-collaboration',
   'student-benefits',
 ];
 
+// Separate CSS Grid visual ordering for mobile (2-col) vs desktop (3-col) so neither viewport
+// ever places identical colors adjacent horizontally/vertically or places yellow at the bottom.
+const HOME_CATEGORY_RESPONSIVE_ORDER_CLASS: Record<string, string> = {
+  'ai-ml': 'order-1 lg:order-1',
+  mcp: 'order-2 lg:order-2',
+  'apis-integrations': 'order-3 lg:order-3',
+  'design-creative': 'order-4 lg:order-4',
+  'cloud-hosting': 'order-5 lg:order-6',
+  'security-networking': 'order-6 lg:order-5',
+  learning: 'order-7 lg:order-8',
+  'databases-backend': 'order-8 lg:order-7',
+  'developer-tools': 'order-9 lg:order-9',
+  'student-benefits': 'order-10 lg:order-11',
+  'productivity-collaboration': 'order-11 lg:order-10 col-span-2 sm:col-span-1',
+};
+
 const HOME_CURATED_STACKS: ReadonlyArray<{
-  slug: string;
+  slug: CuratedStackSlug;
   label: string;
   subtitle: string;
+  color: CategoryColorToken;
 }> = [
   {
     slug: 'no-credit-card',
     label: 'No Credit Card Required',
-    subtitle: '7,800+ tools you can start without a billing card',
+    subtitle: '7,800+ tools · Zero billing card',
+    color: 'grass-green',
   },
   {
     slug: 'free-llm-apis',
     label: 'Free AI & LLM APIs',
-    subtitle: 'Verified free inference quotas & context limits',
-  },
-  {
-    slug: 'no-api-key-apis',
-    label: 'No-API-Key Public APIs',
-    subtitle: '1,050+ instant JSON & REST endpoints',
+    subtitle: 'Verified quotas · RPM & context limits',
+    color: 'sky-blue',
   },
   {
     slug: 'official-mcp-servers',
     label: 'Official MCP Servers',
-    subtitle: '450+ first-party servers for Claude & Cursor',
+    subtitle: '450+ first-party · Claude & Cursor',
+    color: 'sunshine-yellow',
+  },
+  {
+    slug: 'no-api-key-apis',
+    label: 'No-API-Key Public APIs',
+    subtitle: '1,050+ endpoints · Instant JSON',
+    color: 'tangerine',
   },
   {
     slug: 'cors-enabled-apis',
     label: 'CORS-Enabled Web APIs',
-    subtitle: '990+ APIs callable directly from browsers',
+    subtitle: '990+ web APIs · Direct browser fetch()',
+    color: 'bubblegum-pink',
   },
   {
     slug: 'free-databases-no-card',
     label: 'Free Databases (No Card)',
-    subtitle: 'PostgreSQL, Redis, MongoDB & edge backends',
+    subtitle: 'Postgres, Redis & edge SQL · $0',
+    color: 'grass-green',
   },
 ];
 
@@ -218,11 +247,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
               onNavigate={onNavigate}
               showWave={idx % 2 === 0}
               detailed
-              className={
-                popularCategories.length % 2 === 1 && idx === popularCategories.length - 1
-                  ? 'col-span-2 sm:col-span-1'
-                  : undefined
-              }
+              className={HOME_CATEGORY_RESPONSIVE_ORDER_CLASS[cat.slug]}
             />
           ))}
         </div>
@@ -404,59 +429,70 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </div>
       </section>
 
-      {/* 6. Curated Free Developer Stacks (Direct links to high-intent SEO hubs) */}
+      {/* 6. Curated Free Developer Stacks (Compact Expressive Sticker Tiles + Semantic SEO Links) */}
       <section className="max-w-[1360px] w-full mx-auto px-3 sm:px-6 lg:px-8 content-visibility-auto">
-        <div className="bg-daylight rounded-[16px] sm:rounded-[26px] p-3.5 sm:p-8 md:p-10 flex flex-col gap-3 sm:gap-6">
-          <div className="text-center max-w-2xl mx-auto">
-            <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[32px] lg:text-[38px] leading-[1.08] tracking-[-0.03em] text-midnight-mouth">
-              Popular free developer stacks
-            </h2>
-            <p className="font-[var(--font-inter)] text-[12px] sm:text-[15.5px] leading-[1.38] sm:leading-[1.45] text-ink/80 mt-1 sm:mt-2">
-              Curated guides filtered by no-card rules, no-API-key REST endpoints, CORS support, and official MCP servers.
-            </p>
-          </div>
+        <div className="text-center max-w-2xl mx-auto mb-3 sm:mb-5">
+          <h2 className="font-[var(--font-wallop)] font-extrabold text-[19px] sm:text-[30px] lg:text-[34px] leading-[1.08] tracking-[-0.03em] text-midnight-mouth">
+            Popular free developer stacks
+          </h2>
+          <p className="font-[var(--font-inter)] text-[12px] sm:text-[14.5px] leading-[1.38] sm:leading-[1.45] text-ink/80 mt-1 sm:mt-1.5">
+            Curated guides filtered by no-card rules, no-API-key REST endpoints, CORS support, and official MCP servers.
+          </p>
+        </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3.5">
-            {HOME_CURATED_STACKS.map((stack) => {
-              const href = `/collections/${stack.slug}`;
-              return (
-                <a
-                  key={stack.slug}
-                  href={href}
-                  onClick={(e) => go(e, href)}
-                  onMouseEnter={() => prefetchRouteWithData(href)}
-                  onFocus={() => prefetchRouteWithData(href)}
-                  className="bg-paper rounded-[13px] sm:rounded-[18px] px-3.5 sm:px-5 py-3 sm:py-4 flex items-center justify-between gap-3 border border-midnight-mouth/8 hover:border-midnight-mouth/25 transition-colors group"
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+          {HOME_CURATED_STACKS.map((stack) => {
+            const href = `/collections/${stack.slug}`;
+            const swatchClass = getCategoryBgClass(stack.color);
+            return (
+              <a
+                key={stack.slug}
+                href={href}
+                onClick={(e) => go(e, href)}
+                onMouseEnter={() => prefetchRouteWithData(href)}
+                onFocus={() => prefetchRouteWithData(href)}
+                onPointerDown={() => prefetchRouteWithData(href)}
+                onTouchStart={() => prefetchRouteWithData(href)}
+                className="bg-daylight rounded-[14px] sm:rounded-[18px] p-2.5 sm:p-3 flex items-center gap-2.5 sm:gap-3.5 spring-card group min-w-0 focus-visible:outline-2 focus-visible:outline-offset-4"
+              >
+                <div
+                  className={`${swatchClass} w-10 h-10 sm:w-12 sm:h-12 rounded-[10px] sm:rounded-[13px] flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:-rotate-3 group-hover:scale-105`}
                 >
-                  <div className="min-w-0">
-                    <p className="font-[var(--font-wallop)] font-bold text-[13.5px] sm:text-[16px] text-midnight-mouth leading-[1.2] group-hover:underline underline-offset-4">
-                      {stack.label}
-                    </p>
-                    <p className="font-[var(--font-inter)] text-[11.5px] sm:text-[13px] text-ink/75 mt-0.5 leading-[1.35]">
-                      {stack.subtitle}
-                    </p>
-                  </div>
-                  <ArrowRight
-                    className="w-4 h-4 text-midnight-mouth shrink-0 transition-transform group-hover:translate-x-0.5"
-                    aria-hidden="true"
+                  <CuratedStackSticker
+                    slug={stack.slug}
+                    className="w-6.5 h-6.5 sm:w-8 sm:h-8"
                   />
-                </a>
-              );
-            })}
-          </div>
+                </div>
 
-          <div className="flex justify-center">
-            <a
-              href="/collections"
-              onClick={(e) => go(e, '/collections')}
-              onMouseEnter={() => prefetchRouteWithData('/collections')}
-              onFocus={() => prefetchRouteWithData('/collections')}
-              className="bg-midnight-mouth text-daylight font-[var(--font-wallop)] font-semibold text-[12.5px] sm:text-[15px] rounded-full px-4 sm:px-5 py-1.5 sm:py-2.5 min-h-[34px] sm:min-h-[40px] inline-flex items-center gap-1.5 sm:gap-2 spring-pill"
-            >
-              <span>View all 12 curated guides</span>
-              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
-            </a>
-          </div>
+                <div className="min-w-0 flex-1">
+                  <h3 className="font-[var(--font-wallop)] font-extrabold text-[13.5px] sm:text-[15.5px] leading-[1.2] tracking-[-0.02em] text-midnight-mouth truncate group-hover:underline underline-offset-4">
+                    {stack.label}
+                  </h3>
+                  <p className="font-[var(--font-inter)] text-[11.5px] sm:text-[12.5px] leading-[1.35] text-ink/75 truncate mt-0.5 tabular-nums">
+                    {stack.subtitle}
+                  </p>
+                </div>
+
+                <span className="w-6.5 h-6.5 sm:w-7.5 sm:h-7.5 rounded-full bg-midnight-mouth text-daylight inline-flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-110">
+                  <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
+                </span>
+              </a>
+            );
+          })}
+        </div>
+
+        <div className="mt-3 sm:mt-5 flex justify-center">
+          <a
+            href="/collections"
+            onClick={(e) => go(e, '/collections')}
+            onMouseEnter={() => prefetchRouteWithData('/collections')}
+            onFocus={() => prefetchRouteWithData('/collections')}
+            onPointerDown={() => prefetchRouteWithData('/collections')}
+            className="bg-midnight-mouth text-daylight font-[var(--font-wallop)] font-semibold text-[12.5px] sm:text-[14.5px] rounded-full px-4 sm:px-5 py-1.5 sm:py-2 min-h-[34px] sm:min-h-[38px] inline-flex items-center gap-1.5 sm:gap-2 spring-pill"
+          >
+            <span>View all 12 curated guides</span>
+            <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
+          </a>
         </div>
       </section>
 

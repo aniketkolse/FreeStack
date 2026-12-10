@@ -324,7 +324,7 @@
     "name": "APIs",
     "shortName": "APIs",
     "description": "Public REST & GraphQL APIs, webhooks, and sandboxes.",
-    "color": "sky-blue",
+    "color": "tangerine",
     "popular": true,
     "subcategories": [
       {
@@ -600,7 +600,7 @@
     "name": "Cloud & Hosting",
     "shortName": "Cloud & Hosting",
     "description": "Hosting, serverless compute, cloud credits, and CDN.",
-    "color": "grass-green",
+    "color": "sky-blue",
     "popular": true,
     "subcategories": [
       {
@@ -800,7 +800,7 @@
     "name": "Student Benefits",
     "shortName": "Students",
     "description": "Student packs, IDE licenses, and cloud credits.",
-    "color": "grass-green",
+    "color": "sky-blue",
     "popular": true,
     "subcategories": [
       {
@@ -850,7 +850,7 @@
     "name": "Security & Networking",
     "shortName": "Security",
     "description": "VPNs, scanners, TLS/secrets, DNS, and WAF tools.",
-    "color": "tangerine",
+    "color": "grass-green",
     "popular": true,
     "subcategories": [
       {
@@ -900,7 +900,7 @@
     "name": "Productivity & Collaboration",
     "shortName": "Productivity",
     "description": "Notes, docs, whiteboards, chat, and automation.",
-    "color": "sunshine-yellow",
+    "color": "grass-green",
     "popular": true,
     "subcategories": [
       {

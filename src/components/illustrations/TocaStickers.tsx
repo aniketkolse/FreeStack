@@ -415,3 +415,83 @@ export function CategoryStickerIcon({
       );
   }
 }
+
+export type CuratedStackSlug =
+  | 'no-credit-card'
+  | 'free-llm-apis'
+  | 'official-mcp-servers'
+  | 'no-api-key-apis'
+  | 'cors-enabled-apis'
+  | 'free-databases-no-card';
+
+export function CuratedStackSticker({
+  slug,
+  className = 'w-7 h-7 sm:w-8 sm:h-8',
+}: {
+  slug: CuratedStackSlug;
+  className?: string;
+}) {
+  switch (slug) {
+    case 'no-credit-card':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="7" y="14" width="44" height="32" rx="10" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M7 25H51" stroke="#101014" strokeWidth="4" />
+          <rect x="14" y="32" width="14" height="6" rx="3" fill="#ffe359" stroke="#101014" strokeWidth="2.5" />
+          <circle cx="46" cy="44" r="13" fill="#62d962" stroke="#101014" strokeWidth="4" />
+          <path d="M40.5 44L44.2 47.8L51.8 40.2" stroke="#101014" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'free-llm-apis':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="9" y="13" width="46" height="38" rx="14" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <circle cx="24" cy="30" r="4" fill="#101014" />
+          <circle cx="40" cy="30" r="4" fill="#101014" />
+          <path d="M25 40C28 43 36 43 39 40" stroke="#101014" strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M32 5V13" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <circle cx="32" cy="6" r="3.5" fill="#59acff" stroke="#101014" strokeWidth="2.5" />
+        </svg>
+      );
+    case 'official-mcp-servers':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="8" y="8" width="48" height="48" rx="14" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M20 42V22L32 33L44 22V42" stroke="#101014" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="20" cy="22" r="4.5" fill="#59acff" stroke="#101014" strokeWidth="2.5" />
+          <circle cx="44" cy="22" r="4.5" fill="#62d962" stroke="#101014" strokeWidth="2.5" />
+          <circle cx="32" cy="33" r="4.5" fill="#ffe359" stroke="#101014" strokeWidth="2.5" />
+        </svg>
+      );
+    case 'no-api-key-apis':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="8" y="10" width="48" height="44" rx="14" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M24 22C19 22 18 25 18 28V30C18 31.5 16.5 32 15 32C16.5 32 18 32.5 18 34V36C18 39 19 42 24 42" stroke="#101014" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M40 22C45 22 46 25 46 28V30C46 31.5 47.5 32 49 32C47.5 32 46 32.5 46 34V36C46 39 45 42 40 42" stroke="#101014" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M34 21L27 33H33L30 43L38 31H32L34 21Z" fill="#ffa94d" stroke="#101014" strokeWidth="2.5" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'cors-enabled-apis':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <rect x="8" y="11" width="48" height="42" rx="13" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M8 23H56" stroke="#101014" strokeWidth="4" />
+          <circle cx="17" cy="17" r="2.5" fill="#ff8cbc" />
+          <circle cx="25" cy="17" r="2.5" fill="#ffe359" />
+          <circle cx="33" cy="17" r="2.5" fill="#62d962" />
+          <path d="M22 37H42" stroke="#101014" strokeWidth="4" strokeLinecap="round" />
+          <path d="M36 31L42 37L36 43" stroke="#101014" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M28 31L22 37L28 43" stroke="#ff8cbc" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      );
+    case 'free-databases-no-card':
+      return (
+        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
+          <ellipse cx="32" cy="17" rx="19" ry="7.5" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M13 17V31C13 35.2 21.5 38.5 32 38.5C42.5 38.5 51 35.2 51 31V17" fill="#ffffff" stroke="#101014" strokeWidth="4" />
+          <path d="M13 31V45C13 49.2 21.5 52.5 32 52.5C42.5 52.5 51 49.2 51 45V31" fill="#62d962" stroke="#101014" strokeWidth="4" />
+        </svg>
+      );
+  }
+}

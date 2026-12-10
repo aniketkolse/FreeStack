@@ -5174,13 +5174,13 @@
           "source_id": "nvidia-nim-free-api-catalog-source",
           "field_path": "access.free_limits",
           "quote": "NVIDIA Build (build.nvidia.com/models) provides free OpenAI-compatible NIM prototyping access to hosted foundation models with no credit card required.",
-          "confidence": "low",
+          "confidence": "high",
           "notes": "Verified live model catalog at build.nvidia.com/models and NVIDIA NIM endpoint documentation."
         }
       ]
     },
     "verification": {
-      "status": "needs_review",
+      "status": "verified",
       "last_verified_at": "2026-11-17",
       "notes": "Pinned top default AI Models catalog entry for build.nvidia.com/models."
     },
