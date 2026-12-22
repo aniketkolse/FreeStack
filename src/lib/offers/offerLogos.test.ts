@@ -109,11 +109,15 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 114 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 114 verified offers and one pending review across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 114, `Expected 114 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.filter((o) => o.verification.status === 'verified').length, 114);
+  assert.deepEqual(
+    devTools.filter((o) => o.verification.status !== 'verified').map((o) => [o.identity.slug, o.verification.status]),
+    [['zen-workload-cli', 'needs_review']]
+  );
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
@@ -122,7 +126,6 @@ test('Developer Tools category contains 114 verified strictly developer-tool off
       'developer_tool',
       `Developer tool ${offer.identity.slug} must have resource_type === 'developer_tool'`
     );
-    assert.equal(offer.verification.status, 'verified', `Developer tool ${offer.identity.slug} must be verified`);
     assert.ok(offer.classification.subcategory, `Developer tool ${offer.identity.slug} must have a subcategory`);
     subcategories.add(offer.classification.subcategory);
     assert.ok(

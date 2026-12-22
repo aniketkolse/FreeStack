@@ -426,6 +426,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'agnost-ai-agent-evals': '/logos/brand-agnost-ai.png',
   'remynd': '/logos/remynd.png',
   'hoppscotch-api-client': '/logos/hoppscotch.webp',
+  'zen-workload-cli': '/logos/zen-workload-cli.svg',
   'visual-studio-code': '/logos/vscode.svg',
   'vscodium-open-source-editor': '/logos/brand-vscodium.svg',
   'zed-high-performance-editor': '/logos/brand-zedindustries.svg',
