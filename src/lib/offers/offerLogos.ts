@@ -1,6 +1,7 @@
 import type { Offer } from '../../types/resource.ts';
 
 const SLUG_TO_LOGO_PATH: Record<string, string> = {
+  '1ndependence-supplier-csv-checker': '/logos/1ndependence.svg',
   // AI Models & Specific Model Logos
   'nvidia-nim-free-api-catalog': '/logos/brand-nvidia.svg',
   'google-ai-studio-gemini-free': '/logos/brand-aistudio.svg',
