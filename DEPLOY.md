@@ -12,7 +12,7 @@ Running `npm run build:pages` executes [`scripts/build-pages.ts`](./scripts/buil
   - `/` (Homepage), `/explore`, `/categories`, `/collections`, `/learning`, `/students`, `/about`, `/privacy`, `/privacy-requests`, `/terms`, `/design-system`, `/search`, `/saved`, and native `/404.html`
   - All **13 Curated Collections** (`/collections/<slug>`)
   - All **11 Categories** (`/category/<slug>`) plus all crawlable paginated pages (`/category/<slug>/page/<n>`)
-  - All **8,468 Offers** (`/offer/<slug>`; 8,272 verified = indexable, 196 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
+  - All **8,470 Offers** (`/offer/<slug>`; 8,273 verified = indexable, 197 `needs_review` pre-rendered but `noindex, follow` and excluded from the sitemap)
 - **Zero-API-Latency Client Search & Sharded Details (`/_data/`)**:
   - `/_data/catalog-index.json` (lazy-loaded once when filtering/searching in SPA mode, running the exact `OfferCatalogIndex` engine client-side)
   - `/_data/details/000.json`..`199.json` (200 deterministic FNV-1a shards so SPA offer-detail clicks fetch ~35 KB gzip from Cloudflare's edge)
