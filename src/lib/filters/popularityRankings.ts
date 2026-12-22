@@ -238,6 +238,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'anilist-anime-api',
     'alpha-vantage-finance-api',
     'finnhub-finance-api',
+    'tickwire-metatrader-sandbox-api',
     'frankfurter-currency-exchange-api',
     'exchangerate-api-currency-exchange-api',
     'ipinfo-development-api',

@@ -76,6 +76,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
 
   // APIs & Integrations
   'github-rest-graphql-api': '/logos/github.svg',
+  'tickwire-metatrader-sandbox-api': '/logos/tickwire.svg',
   'melega-space-public-read-api': '/logos/brand-melegaspace.webp',
   'open-meteo-weather-api': '/logos/open-meteo.webp',
   'resend-free-tier': '/logos/resend.svg',
