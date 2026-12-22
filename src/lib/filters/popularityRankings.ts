@@ -735,6 +735,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'zen-workload-cli',
     'binorytools-json-formatter',
     'amafloat-local-inference',
+    'difftape-git-diff-animation',
   ],
 
   'security-networking': [

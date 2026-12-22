@@ -421,6 +421,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
 
   // Developer Tools
   'github-free': '/logos/github.svg',
+  'difftape-git-diff-animation': '/logos/difftape-git-diff-animation.svg',
   'maxgrowth-ai-search-tools': '/logos/brand-maxgrowth.webp',
   'kunavo-api-error-diagnoser': '/logos/brand-kunavo.png',
   'agnost-ai-agent-evals': '/logos/brand-agnost-ai.png',
