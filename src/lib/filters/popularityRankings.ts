@@ -735,6 +735,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'taskrail-agent-cli',
     'zen-workload-cli',
     'binorytools-json-formatter',
+    'copyhop-artifact-debugger',
     'amafloat-local-inference',
   ],
 

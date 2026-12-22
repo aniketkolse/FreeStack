@@ -429,6 +429,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'binorytools-json-formatter': '/logos/binorytools.svg',
   'zen-workload-cli': '/logos/zen-workload-cli.svg',
   'taskrail-agent-cli': '/logos/taskrail-agent-cli.svg',
+  'copyhop-artifact-debugger': '/logos/copyhop.svg',
   'gh-pull-dashboard': '/logos/gh-pull-dashboard.svg',
   'remynd': '/logos/remynd.png',
   'hoppscotch-api-client': '/logos/hoppscotch.webp',
