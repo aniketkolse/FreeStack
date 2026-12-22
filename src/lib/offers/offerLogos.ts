@@ -446,6 +446,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'codeberg-forgejo-hosting': '/logos/brand-codeberg.svg',
   'gitea-self-hosted-git': '/logos/brand-gitea.svg',
   'github-cli-official': '/logos/github.svg',
+  'gh-pull-dashboard': '/logos/gh-pull-dashboard.svg',
   'lazygit-terminal-ui': '/logos/brand-lazygit.webp',
   'gitkraken-gitlens-free': '/logos/brand-gitkraken.svg',
   'jujutsu-jj-vcs': '/logos/brand-jujutsu.webp',

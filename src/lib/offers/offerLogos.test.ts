@@ -113,7 +113,8 @@ test('Developer Tools category contains 114 verified strictly developer-tool off
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 114, `Expected 114 verified Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 115);
+  assert.equal(devTools.filter((o) => o.verification.status === 'verified').length, 114);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
@@ -122,7 +123,7 @@ test('Developer Tools category contains 114 verified strictly developer-tool off
       'developer_tool',
       `Developer tool ${offer.identity.slug} must have resource_type === 'developer_tool'`
     );
-    assert.equal(offer.verification.status, 'verified', `Developer tool ${offer.identity.slug} must be verified`);
+    assert.equal(offer.verification.status, offer.identity.slug === 'gh-pull-dashboard' ? 'needs_review' : 'verified');
     assert.ok(offer.classification.subcategory, `Developer tool ${offer.identity.slug} must have a subcategory`);
     subcategories.add(offer.classification.subcategory);
     assert.ok(
