@@ -43,6 +43,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'cerebras-inference-free-api': '/logos/brand-cerebras.svg',
   'sambanova-cloud-free-api': '/logos/brand-sambanova.svg',
   'voyage-ai-free-embeddings-api': '/logos/brand-voyage.svg',
+  'aniwaffle-free-tts-api': '/logos/aniwaffle.svg',
   'elevenlabs-free-voice-tts-api': '/logos/brand-elevenlabs.svg',
   'recraft-ai-free-image-vector-gen': '/logos/brand-recraft.svg',
   'suno-ai-free-music-generation': '/logos/brand-suno.svg',

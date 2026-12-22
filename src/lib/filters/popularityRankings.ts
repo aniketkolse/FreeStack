@@ -103,6 +103,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'meta-muse-glimmer-step-3-7-vision',
     'faster-whisper-meta-muse-voice-asr',
     'resemble-chatterbox-orpheus-tts',
+    'aniwaffle-free-tts-api',
     'ai21-jamba-1-7-large-mini-256k',
     'tii-falcon-3-ai21-jamba-open',
     'opencode-zen-free-coding-gateway',
