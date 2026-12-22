@@ -165,6 +165,21 @@
         "primary_fetcher": "crawl4ai"
       },
       "active": true
+    },
+    {
+      "id": "src-1ndependence-supplier-csv",
+      "name": "1ndependence Supplier CSV Checker",
+      "domain": "onendependence-stock-check.onrender.com",
+      "entry_url": "https://onendependence-stock-check.onrender.com/",
+      "source_type": "official_docs",
+      "category": "developer-tools",
+      "crawl_policy": {
+        "respect_robots_txt": true,
+        "rate_limit_rpm": 1,
+        "max_retries": 1,
+        "primary_fetcher": "http_head"
+      },
+      "active": false
     }
   ]
 }
