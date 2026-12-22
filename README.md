@@ -18,7 +18,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/aniketkolse/FreeStack?style=for-the-badge&color=FFE359&labelColor=101014)](https://github.com/aniketkolse/FreeStack/stargazers)
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
-[![Verified](https://img.shields.io/badge/Verified-8%2C279_%2F_8%2C475_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
+[![Verified](https://img.shields.io/badge/Verified-8%2C279_%2F_8%2C476_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-5%2C004-59ACFF?style=for-the-badge&labelColor=101014)](https://thefreestack.com/category/mcp)
 [![No Card Required](https://img.shields.io/badge/No_Credit_Card-8%2C439_Tools-FF8CBC?style=for-the-badge&labelColor=101014)](https://thefreestack.com/collections/no-credit-card)
 
