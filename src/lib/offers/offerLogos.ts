@@ -1053,6 +1053,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'priceguard-woo': '/logos/priceguard-woo.svg',
   'copyhop-artifact-debugger': '/logos/copyhop.svg',
   'difftape-git-diff-animation': '/logos/difftape-git-diff-animation.svg',
+  'repoready-repository-checklist': '/logos/repoready.svg',
   '1ndependence-supplier-csv-checker': '/logos/1ndependence.svg',
   'aniwaffle-free-tts-api': '/logos/aniwaffle.svg',
 };
