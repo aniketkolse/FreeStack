@@ -741,6 +741,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'copyhop-artifact-debugger',
     'difftape-git-diff-animation',
     '1ndependence-supplier-csv-checker',
+    'termexo-terminal-workbench',
   ],
 
   'security-networking': [

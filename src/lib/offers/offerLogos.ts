@@ -428,6 +428,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'amafloat-local-inference': '/logos/amafloat.webp',
   'binorytools-json-formatter': '/logos/binorytools.svg',
   'zen-workload-cli': '/logos/zen-workload-cli.svg',
+  'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
   'taskrail-agent-cli': '/logos/taskrail-agent-cli.svg',
   'gh-pull-dashboard': '/logos/gh-pull-dashboard.svg',
   'remynd': '/logos/remynd.png',
