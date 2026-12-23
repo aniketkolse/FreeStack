@@ -58,6 +58,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'gradio-open-source-ai-ui-builder': '/logos/brand-gradio.svg',
 
   // MCP
+  'conductor-local-mcp': '/logos/conductor.svg',
   'model-context-protocol-sdk': '/logos/mcp.svg',
   'official-mcp-registry': '/logos/mcp.svg',
   'official-mcp-inspector': '/logos/mcp.svg',

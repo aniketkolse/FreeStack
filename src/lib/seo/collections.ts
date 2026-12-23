@@ -320,7 +320,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     heroEyebrow: 'Node.js & TypeScript',
     heroHeading: 'Free TypeScript & Node.js MCP Servers',
     heroSummary:
-      'Explore 2,745 open-source TypeScript Model Context Protocol servers you can install via npx or deploy remotely for AI agents, developer tooling, browser automation, and databases.',
+      'Explore 2,746 open-source TypeScript Model Context Protocol servers you can install via npx or deploy remotely for AI agents, developer tooling, browser automation, and databases.',
     editorialIntro:
       'TypeScript is the largest ecosystem in the Model Context Protocol community, making it fast to run servers locally with npx or deploy to Node.js and edge runtimes. Browse verified and community TypeScript MCP servers organized by use case and execution scope.',
     apiQueryString: 'category=mcp&lang=typescript&sort=relevance',
@@ -343,7 +343,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       {
         question: 'How many TypeScript MCP servers are indexed in FreeStack?',
         answer:
-          'FreeStack indexes 2,745 TypeScript MCP servers spanning developer tools, search, databases, browser automation, finance, and productivity workflows.',
+          'FreeStack indexes 2,746 TypeScript MCP servers spanning developer tools, search, databases, browser automation, finance, and productivity workflows.',
       },
       {
         question: 'Are TypeScript MCP servers free and open source?',
@@ -408,9 +408,9 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     heroEyebrow: 'Local Stdio Runtime',
     heroHeading: 'Free Local MCP Servers You Run on Your Machine',
     heroSummary:
-      'Run 2,856 local MCP servers directly on your laptop or workstation for private file access, git workflows, local databases, browser automation, and offline developer tooling.',
+      'Run 2,857 local MCP servers directly on your laptop or workstation for private file access, git workflows, local databases, browser automation, and offline developer tooling.',
     editorialIntro:
-      'Local MCP servers run on your own computer over stdio. Your files stay private and never go through a hosted relay. Browse 2,856 local servers for macOS, Linux, and Windows.',
+      'Local MCP servers run on your own computer over stdio. Your files stay private and never go through a hosted relay. Browse 2,857 local servers for macOS, Linux, and Windows.',
     apiQueryString: 'category=mcp&scope=local&sort=relevance',
     parentCategory: 'mcp',
     accentColor: 'tangerine',
