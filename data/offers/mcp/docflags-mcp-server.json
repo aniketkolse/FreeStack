@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-docflags-mcp-server",
+    "name": "DocFlags MCP Server",
+    "slug": "docflags-mcp-server",
+    "provider": "KronossAi",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Developer Tools",
+    "resource_type": "mcp_server",
+    "pricing_model": "open_source",
+    "tags": [
+      "mcp",
+      "developer-tools",
+      "documentation",
+      "cli",
+      "open-source",
+      "lang:python",
+      "scope:local"
+    ]
+  },
+  "description": "MIT-licensed local stdio MCP server that checks documented CLI examples against captured versioned help or built-in presets without executing the commands. Reports stale flags, version migration and known deprecated options for review.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Markdown characters",
+        "value": 64000,
+        "period": "per lint request"
+      },
+      {
+        "name": "CLI help snapshots",
+        "value": 8,
+        "period": "per lint_markdown request"
+      },
+      {
+        "name": "Characters per help snapshot",
+        "value": 24000,
+        "period": "per snapshot"
+      },
+      {
+        "name": "Combined help snapshot characters",
+        "value": 96000,
+        "period": "per lint_markdown request"
+      },
+      {
+        "name": "Characters per line",
+        "value": 2000,
+        "period": "per line"
+      },
+      {
+        "name": "Returned findings",
+        "value": 100,
+        "period": "per lint report"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The official local MCP instructions state “No arguments or environment secrets.” They do not explicitly state payment-card or account requirements."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Runs as a local stdio MCP server; requires an MCP client.",
+      "Complex shell syntax and commands outside the catalog are skipped.",
+      "Zero matches does not mean the docs are valid."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Python 3.10 or later; a local MCP client."
+  },
+  "links": {
+    "official": "https://github.com/KronossAi/docflags",
+    "signup": null,
+    "documentation": "https://github.com/KronossAi/docflags/blob/main/docs/mcp.md",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "docflags-repo",
+        "url": "https://github.com/KronossAi/docflags",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "docflags-mcp-docs",
+        "url": "https://github.com/KronossAi/docflags/blob/main/docs/mcp.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "docflags-pypi",
+        "url": "https://pypi.org/project/docflags/1.3.0/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "docflags-repo",
+        "field_path": "classification.pricing_model",
+        "quote": "MIT license.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docflags-repo",
+        "field_path": "eligibility.conditions",
+        "quote": "Python 3.10+; the core Python CLI has no runtime dependencies.",
+        "confidence": "high",
+        "notes": "The MCP extra installs the additional SDK."
+      },
+      {
+        "source_id": "docflags-pypi",
+        "field_path": "eligibility.conditions",
+        "quote": "Python 3.10+; the core Python CLI has no runtime dependencies.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "No arguments or environment secrets.",
+        "confidence": "high",
+        "notes": "Card requirement is not expressly stated; classified unknown."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "No arguments or environment secrets.",
+        "confidence": "high",
+        "notes": "Account requirement is not expressly stated; classified unknown."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.validity.type",
+        "quote": "DocFlags can run as a local stdio MCP server.",
+        "confidence": "high",
+        "notes": "MIT-licensed local software; no expiration documented."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[0].value",
+        "quote": "Input limits: Markdown 64,000 characters, 1–8 snapshots, 24,000 characters per snapshot and 96,000 combined, 2,000 characters per line.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[1].value",
+        "quote": "Input limits: Markdown 64,000 characters, 1–8 snapshots, 24,000 characters per snapshot and 96,000 combined, 2,000 characters per line.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[2].value",
+        "quote": "Input limits: Markdown 64,000 characters, 1–8 snapshots, 24,000 characters per snapshot and 96,000 combined, 2,000 characters per line.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[3].value",
+        "quote": "Input limits: Markdown 64,000 characters, 1–8 snapshots, 24,000 characters per snapshot and 96,000 combined, 2,000 characters per line.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[4].value",
+        "quote": "Input limits: Markdown 64,000 characters, 1–8 snapshots, 24,000 characters per snapshot and 96,000 combined, 2,000 characters per line.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.free_limits[5].value",
+        "quote": "The report returns at most the first 100 findings.",
+        "confidence": "high",
+        "notes": "Documented local tool input or output cap, not a time-based quota."
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.restrictions",
+        "quote": "DocFlags can run as a local stdio MCP server.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.restrictions",
+        "quote": "Complex shell syntax and commands outside the catalog are skipped.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "docflags-mcp-docs",
+        "field_path": "access.restrictions",
+        "quote": "Zero matches does not mean the docs are valid.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submitted by DocFlags maintainer with AI assistance; official source quotes checked 2026-12-24. Independent FreeStack maintainer review pending."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "evidence_type": "github_repo",
+    "contributor": "KronossAi"
+  }
+}
