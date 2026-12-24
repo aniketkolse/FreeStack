@@ -1103,6 +1103,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'flexbox-froggy-css-grid-garden',
     'kubernetes-io-interactive-tutorials',
     'docker-curriculum-hands-on',
+    'codingkit-docker-tutorial',
     'linux-journey-interactive-linux',
     'sadservers-linux-troubleshooting-labs',
     'cryptohack-modern-cryptography-puzzles',

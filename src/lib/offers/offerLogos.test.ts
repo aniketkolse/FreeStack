@@ -475,23 +475,23 @@ test('Student Benefits category contains 107 verified offers across 10 subcatego
   );
 });
 
-test('Learning & Study Materials category contains 119 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Learning & Study Materials category contains 120 offers (119 verified) across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const learningOffers = offers.filter((o) => o.classification.category === 'learning');
 
   assert.equal(
     learningOffers.length,
-    119,
-    `Expected 119 verified Learning & Study Materials offers, found ${learningOffers.length}`
+    120,
+    `Expected 120 Learning & Study Materials offers, found ${learningOffers.length}`
   );
+  assert.equal(learningOffers.filter((o) => o.verification.status === 'verified').length, 119);
 
   const subcategories = new Set<string>();
   for (const offer of learningOffers) {
-    assert.equal(
-      offer.verification.status,
-      'verified',
-      `Learning & Study Materials offer ${offer.identity.slug} must be verified`
+    assert.ok(
+      offer.verification.status === 'verified' || offer.verification.status === 'needs_review',
+      `Learning & Study Materials offer ${offer.identity.slug} must be verified or awaiting review`
     );
     subcategories.add(offer.classification.subcategory);
     assert.ok(
@@ -536,6 +536,6 @@ test('Learning & Study Materials category contains 119 verified offers across 10
   assert.equal(
     defaultSorted[defaultSorted.length - 1].identity.slug,
     'seeing-theory-brown-probability',
-    'Least popular Learning & Study Materials offer in the curated 119-item popularity sequence must appear at the bottom (#119)'
+    'Least popular Learning & Study Materials offer in the curated 120-item popularity sequence must appear at the bottom (#120)'
   );
 });

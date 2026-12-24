@@ -916,6 +916,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'nextjs-learn-official-courses': '/logos/brand-nextjs.svg',
   'kubernetes-io-interactive-tutorials': '/logos/brand-kubernetes.svg',
   'docker-curriculum-hands-on': '/logos/brand-docker.svg',
+  'codingkit-docker-tutorial': '/logos/codingkit.svg',
   'linux-journey-interactive-linux': '/logos/brand-linuxjourney.webp',
   'sadservers-linux-troubleshooting-labs': '/logos/brand-sadservers.webp',
   'cryptohack-modern-cryptography-puzzles': '/logos/brand-cryptohack.webp',
