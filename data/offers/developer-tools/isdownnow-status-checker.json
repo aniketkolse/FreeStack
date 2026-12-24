@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "isdownnow-status-checker",
+    "name": "IsDownNow",
+    "slug": "isdownnow-status-checker",
+    "provider": "IsDownNow",
+    "logo_url": "https://isdownnow.com/wp-content/plugins/downradar-core/assets/images/downradar-icon-512.png"
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "monitoring-security",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "status-page",
+      "outage-monitor",
+      "uptime",
+      "monitoring",
+      "web"
+    ]
+  },
+  "description": "Live website and server status checker with real-time service status, outage alerts, and 24-hour report history across 3,300+ popular online platforms (3,281 listed on homepage on 2026-12-24).",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Monitored platforms",
+        "value": "3,281 platforms (3,300+ Services) checked 2026-12-24",
+        "period": "ongoing"
+      },
+      {
+        "name": "Status check quota",
+        "value": null,
+        "period": "no published request quota"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "Public homepage does not publish explicit account or card policy text."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": []
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://isdownnow.com/",
+    "signup": null,
+    "documentation": "https://isdownnow.com/",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-isdownnow-home",
+        "url": "https://isdownnow.com/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-isdownnow-home",
+        "field_path": "description",
+        "quote": "Check if a website is down for everyone or just you — live internet outage map and real-time service status across 3,300+ popular online platforms.",
+        "confidence": "high",
+        "notes": "Verified on rendered homepage on 2026-12-24."
+      },
+      {
+        "source_id": "src-isdownnow-home",
+        "field_path": "description",
+        "quote": "Real-time status and 24-hour report history for all popular online platforms.",
+        "confidence": "high",
+        "notes": "Verified on rendered homepage on 2026-12-24."
+      },
+      {
+        "source_id": "src-isdownnow-home",
+        "field_path": "access.free_limits",
+        "quote": "31 / 3281 Platforms",
+        "confidence": "high",
+        "notes": "Visible monitored count on 2026-12-24; counts change over time."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": "2026-12-24",
+    "notes": "Affiliated submission (responding to Issue #150). Submitted as needs_review per maintainer note regarding offerLogos.test.ts and explicit account/card policy verification."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "featured": false,
+    "contributor": "isdownnow-network",
+    "evidence_type": "docs"
+  }
+}
