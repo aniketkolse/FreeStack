@@ -1,6 +1,8 @@
 import type { Offer } from '../../types/resource.ts';
 
 const SLUG_TO_LOGO_PATH: Record<string, string> = {
+  'llm-handover-migration-checker': '/logos/brand-volansaquilae.svg',
+  'llm-judge-agreement-calibration': '/logos/brand-volansaquilae.svg',
   // AI Models & Specific Model Logos
   'nvidia-nim-free-api-catalog': '/logos/brand-nvidia.svg',
   'opencode-zen-free-coding-gateway': '/logos/brand-opencode.svg',
