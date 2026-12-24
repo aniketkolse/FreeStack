@@ -18,11 +18,6 @@ export function clampText(raw: string, maxLen = 156): string {
 
 const ABBREVIATION_END_RE = /\b(?:e\.g|i\.e|vs|etc|approx|incl|esp|prof|dr|mr|ms|st|jr|sr|u\.s|u\.k|no|vol|fig|ch|sec|min|max|v\d+)\.$/i;
 
-/**
- * Truncates a meta description cleanly at a sentence boundary when one fits
- * within `maxLen` (avoiding mid-sentence ellipsis cuts on thousands of pages).
- * Falls back to a clean word-boundary cut only when a single sentence exceeds `maxLen`.
- */
 // Pixel-width estimates calibrated against Screaming Frog measurements of the
 // live pages (TITLE MAE ~3.5px, META MAE ~5.3px over the 444-page sample).
 // Budgets keep a safety margin under SF's 561px / 985px thresholds.
@@ -64,6 +59,12 @@ function fitMetaPixelWidth(text: string): string {
   return result;
 }
 
+/**
+ * Truncates a meta description cleanly at a sentence boundary when one fits
+ * within `maxLen` (avoiding mid-sentence ellipsis cuts on thousands of pages).
+ * Falls back to a clean word-boundary cut only when a single sentence exceeds `maxLen`.
+ * The result is then fitted to the pixel budget at word boundaries.
+ */
 export function clampDescription(raw: string, maxLen = 155): string {
   const clean = raw.replace(/\s+/g, ' ').trim();
   if (clean.length <= maxLen) return fitMetaPixelWidth(clean);
@@ -216,11 +217,27 @@ export function buildOfferTitle(offerName: string, categorySlug?: string): strin
   while (words.length > 3 && overBudget(words)) {
     words.splice(2, 1);
   }
-  let truncated = words.join(' ').replace(/[\s.,;:—–-]+$/u, '');
-  if ((truncated.match(/\(/g) ?? []).length > (truncated.match(/\)/g) ?? []).length) {
-    truncated = truncated.replace(/\)\s*$/u, '').replace(/\s*\([^()]*$/u, '').trim();
+  return `${balanceParens(words.join(' '))} | FreeStack`;
+}
+
+/** Removes unmatched or unclosed parentheses left behind by truncation. */
+function balanceParens(text: string): string {
+  const out: string[] = [];
+  const openStack: number[] = [];
+  for (const ch of text) {
+    if (ch === '(') {
+      openStack.push(out.length);
+      out.push(ch);
+    } else if (ch === ')') {
+      if (openStack.length === 0) continue;
+      openStack.pop();
+      out.push(ch);
+    } else {
+      out.push(ch);
+    }
   }
-  return `${truncated} | FreeStack`;
+  if (openStack.length > 0) out.length = openStack[0];
+  return out.join('').replace(/[\s.,;:—–&-]+$/u, '').trim();
 }
 
 /**
@@ -243,7 +260,7 @@ export function buildOfferH1(offerName: string): string {
     if (cut < 12) break;
     base = base.slice(0, cut).replace(/[\s.,;:—–-]+$/u, '');
   }
-  return base;
+  return balanceParens(base);
 }
 
 export interface SeoFaqItem {
