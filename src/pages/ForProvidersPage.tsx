@@ -105,6 +105,25 @@ export function ForProvidersPage({ onNavigate, onBack }: ForProvidersPageProps) 
             .
           </p>
         </div>
+
+        <div className="bg-daylight rounded-[16px] sm:rounded-[22px] p-4 sm:p-6 border border-midnight-mouth/8 flex flex-col gap-2">
+          <FileCheck2 className="w-5 h-5 text-midnight-mouth" aria-hidden="true" />
+          <h2 className="font-[var(--font-wallop)] font-extrabold text-[16px] sm:text-[19px] text-midnight-mouth">
+            What happens after you submit an update
+          </h2>
+          <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[13.5px] leading-[1.5] text-ink/85">
+            A maintainer re-checks the official HTTPS URL you cite against the current listing. If the provider's
+            terms changed, the listing's limits, card rule and checked date are updated and the change appears in
+            the{' '}
+            <a href="/changelog" onClick={(e) => go(e, '/changelog')} className="underline underline-offset-2 font-semibold text-midnight-mouth">
+              Verification Changelog
+            </a>
+            . If the official docs still say the same thing, the listing stays as it is and the issue is closed
+            with a note. Rankings never change in exchange for payment: FreeStack charges no listing fees and
+            sells no sponsored placements, so the fastest way to improve your listing is to publish clear, official
+            free-tier documentation.
+          </p>
+        </div>
       </section>
 
       <section className="bg-daylight rounded-[16px] sm:rounded-[24px] p-4 sm:p-7 border border-midnight-mouth/8 flex flex-col gap-4">

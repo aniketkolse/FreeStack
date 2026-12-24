@@ -42,6 +42,7 @@ import { shareOrCopyOffer, useSavedOffers } from '../lib/saved/savedOffers';
 import { getBackNavigationMeta } from '../lib/router/navigationHistory';
 import { prefetchRouteWithData } from '../lib/router/routePrefetch';
 import { buildOfferFaqItems, getMatchingCollectionsForOffer } from '../lib/seo/collections';
+import { buildOfferH1 } from '../lib/seo/faqs';
 import {
   ALTERNATIVE_HUBS,
   COMPARISON_HUBS,
@@ -309,7 +310,7 @@ export function OfferDetailPage({
 
           <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 shrink-0">
             <a
-              href={`/compare?a=${encodeURIComponent(offer.identity.slug)}`}
+              href="/compare"
               data-testid="detail-compare-btn"
               onMouseEnter={() => prefetchRouteWithData('/compare')}
               onClick={(e) => {
@@ -363,7 +364,7 @@ export function OfferDetailPage({
         </div>
 
         <h1 className="font-[var(--font-wallop)] font-extrabold text-[20px] sm:text-[36px] lg:text-[44px] leading-[1.08] sm:leading-[1.05] tracking-[-0.03em] text-midnight-mouth">
-          {offer.identity.name}
+          {buildOfferH1(offer.identity.name)}
         </h1>
 
         <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[15.5px] leading-[1.45] sm:leading-[1.5] text-ink max-w-3xl">
@@ -386,7 +387,7 @@ export function OfferDetailPage({
           <section className="bg-daylight rounded-[15px] sm:rounded-[24px] p-3.5 sm:p-6 md:p-7 flex flex-col gap-3 sm:gap-4">
             <div>
               <h2 className="font-[var(--font-wallop)] font-bold text-[16.5px] sm:text-[22px] leading-[1.15] tracking-[-0.02em] text-midnight-mouth">
-                What is actually free
+                What is actually free in {buildOfferH1(offer.identity.name)}
               </h2>
               <p className="font-[var(--font-inter)] text-[12px] sm:text-[14px] text-ink/80 mt-0.5 sm:mt-1">
                 Classification:{' '}
@@ -440,7 +441,7 @@ export function OfferDetailPage({
               <div className="flex items-center gap-2">
                 <BookOpen className="w-4 h-4 sm:w-5 sm:h-5 text-midnight-mouth shrink-0" aria-hidden="true" />
                 <h2 className="font-[var(--font-wallop)] font-bold text-[16.5px] sm:text-[22px] leading-[1.15] text-midnight-mouth">
-                  Study material profile
+                  Study material profile for {buildOfferH1(offer.identity.name)}
                 </h2>
               </div>
               <dl className="grid grid-cols-3 gap-1.5 sm:gap-3">
@@ -472,7 +473,7 @@ export function OfferDetailPage({
           {/* Eligibility, Validity & Auto-Renewal */}
           <section className="bg-daylight rounded-[15px] sm:rounded-[24px] p-3.5 sm:p-6 md:p-7 flex flex-col gap-3 sm:gap-4">
             <h2 className="font-[var(--font-wallop)] font-bold text-[16.5px] sm:text-[22px] leading-[1.15] tracking-[-0.02em] text-midnight-mouth">
-              Eligibility, validity &amp; expiry rules
+              Eligibility, validity &amp; expiry rules for {buildOfferH1(offer.identity.name)}
             </h2>
 
             <dl className="grid grid-cols-1 md:grid-cols-2 gap-2 sm:gap-3">
@@ -634,7 +635,7 @@ export function OfferDetailPage({
           >
             <div>
               <h2 className="font-[var(--font-wallop)] font-bold text-[16.5px] sm:text-[22px] leading-[1.15] tracking-[-0.02em] text-midnight-mouth">
-                10-point FreeStack verification summary
+                10-point FreeStack verification summary for {buildOfferH1(offer.identity.name)}
               </h2>
               <p className="font-[var(--font-inter)] text-[12px] sm:text-[13.5px] text-ink/80 mt-0.5 sm:mt-1">
                 Every listing in FreeStack answers these 10 core questions without hidden assumptions.
@@ -710,7 +711,7 @@ export function OfferDetailPage({
               <div className="flex items-center gap-1.5 sm:gap-2">
                 <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-midnight-mouth shrink-0" aria-hidden="true" />
                 <h2 className="font-[var(--font-wallop)] font-bold text-[16.5px] sm:text-[22px] leading-[1.15] tracking-[-0.02em] text-midnight-mouth">
-                  Official evidence &amp; sources
+                  Official evidence &amp; sources for {buildOfferH1(offer.identity.name)}
                 </h2>
               </div>
               <span className="font-[var(--font-inter)] text-[11px] sm:text-[12.5px] text-ink/75 tabular-nums">
@@ -1046,7 +1047,7 @@ export function OfferDetailPage({
         <section className="flex flex-col gap-2.5 sm:gap-4 pt-1 sm:pt-2">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-[var(--font-wallop)] font-extrabold text-[18px] sm:text-[28px] leading-[1.1] tracking-[-0.025em] text-midnight-mouth">
-              More in {category?.name}
+              More in {category?.name} like {buildOfferH1(offer.identity.name)}
             </h2>
             <a
               href={backMeta.targetHref}

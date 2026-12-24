@@ -23,9 +23,50 @@ const ABBREVIATION_END_RE = /\b(?:e\.g|i\.e|vs|etc|approx|incl|esp|prof|dr|mr|ms
  * within `maxLen` (avoiding mid-sentence ellipsis cuts on thousands of pages).
  * Falls back to a clean word-boundary cut only when a single sentence exceeds `maxLen`.
  */
+// Pixel-width estimates calibrated against Screaming Frog measurements of the
+// live pages (TITLE MAE ~3.5px, META MAE ~5.3px over the 444-page sample).
+// Budgets keep a safety margin under SF's 561px / 985px thresholds.
+const TITLE_PX = { space: 5.67, narrow: 4.35, wide: 17.14, capsDigit: 10.9, mid: 6.68, amp: 13.29, other: 10.87 };
+const META_PX = { space: 3.58, narrow: 3.4, wide: 11.96, capsDigit: 8.7, mid: 4.71, amp: 10.13, other: 7.72 };
+const META_PIXEL_BUDGET = 950;
+const TITLE_PIXEL_BUDGET = 538;
+
+function estimatePixelWidth(text: string, table: typeof TITLE_PX): number {
+  let width = 0;
+  for (const ch of text) {
+    if (ch === ' ') width += table.space;
+    else if ("ilj.,:;!|'`".includes(ch)) width += table.narrow;
+    else if ('mwMW@%'.includes(ch)) width += table.wide;
+    else if (ch === '&') width += table.amp;
+    else if ('ftr()[]-'.includes(ch)) width += table.mid;
+    else if ((ch >= 'A' && ch <= 'Z') || (ch >= '0' && ch <= '9')) width += table.capsDigit;
+    else width += table.other;
+  }
+  return width;
+}
+
+export function estimateTitlePixelWidth(text: string): number {
+  return estimatePixelWidth(text, TITLE_PX);
+}
+
+export function estimateMetaPixelWidth(text: string): number {
+  return estimatePixelWidth(text, META_PX);
+}
+
+/** Drops trailing words until the meta description fits the pixel budget. */
+function fitMetaPixelWidth(text: string): string {
+  let result = text;
+  while (result.length > 80 && estimateMetaPixelWidth(result) > META_PIXEL_BUDGET) {
+    const cut = result.lastIndexOf(' ');
+    if (cut < 40) break;
+    result = result.slice(0, cut).replace(/[\s.,;:!?—–-]+$/u, '');
+  }
+  return result;
+}
+
 export function clampDescription(raw: string, maxLen = 155): string {
   const clean = raw.replace(/\s+/g, ' ').trim();
-  if (clean.length <= maxLen) return clean;
+  if (clean.length <= maxLen) return fitMetaPixelWidth(clean);
 
   const minAcceptable = Math.min(50, Math.floor(maxLen * 0.45));
   let bestSentenceEnd = -1;
@@ -41,10 +82,10 @@ export function clampDescription(raw: string, maxLen = 155): string {
     bestSentenceEnd = i + 1;
   }
   if (bestSentenceEnd >= minAcceptable) {
-    return clean.slice(0, bestSentenceEnd).trim();
+    return fitMetaPixelWidth(clean.slice(0, bestSentenceEnd).trim());
   }
 
-  return clampText(clean, maxLen);
+  return fitMetaPixelWidth(clampText(clean, maxLen));
 }
 
 export function buildClampedTitle(prefix: string, suffix: string, maxLen = 60): string {
@@ -134,8 +175,13 @@ export function buildOfferTitle(offerName: string, categorySlug?: string): strin
         ];
   };
 
+  const fitsTitle = (candidate: string): boolean =>
+    candidate.length >= 30 &&
+    candidate.length <= 60 &&
+    estimateTitlePixelWidth(candidate) <= TITLE_PIXEL_BUDGET;
+
   for (const candidate of candidatesFor(cleanName)) {
-    if (candidate.length >= 30 && candidate.length <= 60) {
+    if (fitsTitle(candidate)) {
       return candidate;
     }
   }
@@ -145,15 +191,59 @@ export function buildOfferTitle(offerName: string, categorySlug?: string): strin
     !AMBIGUOUS_PAREN_PREFIXES.has(strippedParen.toLowerCase())
   ) {
     for (const candidate of candidatesFor(strippedParen)) {
-      if (candidate.length >= 30 && candidate.length <= 60) {
+      if (fitsTitle(candidate)) {
         return candidate;
       }
     }
   }
-  // Never return the bare offer name (which duplicates <h1>).
-  // Respects the existing test invariant: fit <= 60 chars unless the untouched
-  // offer name + " | FreeStack" itself exceeds 60 chars (zero ellipsis/clipping).
-  return `${cleanName} | FreeStack`;
+  // Long names: word-boundary truncate WITHOUT an ellipsis (keeps the
+  // no-ellipsis invariant); Google would truncate these titles mid-word
+  // anyway, and the "| FreeStack" suffix now always survives.
+  const fallbackBase =
+    strippedParen.length >= 3 &&
+    strippedParen !== cleanName &&
+    !AMBIGUOUS_PAREN_PREFIXES.has(strippedParen.toLowerCase())
+      ? strippedParen
+      : cleanName;
+  // Drop words from the middle (after the first two words) so the
+  // distinguishing tail of long names survives — end-truncation collides
+  // for offers that share a long identical prefix (e.g. two SeaweedFS
+  // listings differing only in their final words).
+  const words = fallbackBase.split(' ').filter(Boolean);
+  const overBudget = (ws: string[]): boolean =>
+    ws.join(' ').length + ' | FreeStack'.length > 60 ||
+    estimateTitlePixelWidth(`${ws.join(' ')} | FreeStack`) > TITLE_PIXEL_BUDGET;
+  while (words.length > 3 && overBudget(words)) {
+    words.splice(2, 1);
+  }
+  let truncated = words.join(' ').replace(/[\s.,;:—–-]+$/u, '');
+  if ((truncated.match(/\(/g) ?? []).length > (truncated.match(/\)/g) ?? []).length) {
+    truncated = truncated.replace(/\)\s*$/u, '').replace(/\s*\([^()]*$/u, '').trim();
+  }
+  return `${truncated} | FreeStack`;
+}
+
+/**
+ * Display H1 for an offer page: the full catalog name unless it exceeds 70
+ * chars, in which case the parenthetical spec tail is dropped (the full name
+ * still appears in the lead paragraph, FAQ questions and JSON-LD inputs).
+ */
+export function buildOfferH1(offerName: string): string {
+  const clean = offerName.replace(/\s+/g, ' ').trim();
+  if (clean.length <= 70) return clean;
+  const stripped = clean.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+  let base =
+    stripped.length >= 3 &&
+    stripped !== clean &&
+    !AMBIGUOUS_PAREN_PREFIXES.has(stripped.toLowerCase())
+      ? stripped
+      : clean;
+  while (base.length > 70) {
+    const cut = base.lastIndexOf(' ');
+    if (cut < 12) break;
+    base = base.slice(0, cut).replace(/[\s.,;:—–-]+$/u, '');
+  }
+  return base;
 }
 
 export interface SeoFaqItem {

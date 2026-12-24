@@ -118,6 +118,31 @@ export function ContactPage({ onNavigate }: ContactPageProps) {
           .
         </p>
       </section>
+
+      <section className="bg-daylight rounded-[16px] sm:rounded-[26px] p-3.5 sm:p-7 md:p-9 flex flex-col gap-2 sm:gap-3">
+        <h2 className="font-[var(--font-wallop)] font-extrabold text-[18px] sm:text-[28px] tracking-[-0.02em] text-midnight-mouth">
+          What to include in a correction report
+        </h2>
+        <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[15px] leading-[1.5] text-ink/85 max-w-3xl">
+          A useful correction report names the listing exactly as it appears on FreeStack, links the provider's
+          official pricing or documentation page that shows the current terms, and says which field is wrong: the
+          free limit, the credit-card rule, the eligibility note, or a dead link. Reports with an official source
+          can be checked and fixed quickly. Reports without one are treated as unverified tips and queued for a
+          maintainer check. For a tool that is not listed yet, use the{' '}
+          <a
+            href="/submit"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('/submit');
+            }}
+            className="text-midnight-mouth underline underline-offset-4 hover:text-sky-blue"
+          >
+            submission guide
+          </a>{' '}
+          instead — new listings need an ongoing free tier, an open-source release, or a verified student benefit
+          backed by official documentation.
+        </p>
+      </section>
     </div>
   );
 }

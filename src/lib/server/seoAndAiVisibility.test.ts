@@ -24,7 +24,15 @@ import {
   STACK_BLUEPRINTS,
 } from '../seo/seoHubs';
 import { STACK_BLUEPRINTS_COUNT } from '../seo/seoHubCounts';
-import { buildCategoryTitle, buildOfferFaqItems, buildOfferTitle, clampDescription } from '../seo/faqs';
+import {
+  buildCategoryTitle,
+  buildOfferFaqItems,
+  buildOfferH1,
+  buildOfferTitle,
+  clampDescription,
+  estimateMetaPixelWidth,
+  estimateTitlePixelWidth,
+} from '../seo/faqs';
 import { OfferCatalogIndex } from './offerCatalogIndex';
 import { parseOffersQuery } from './offersQueryParams';
 import { assessOfferQualityTier, isQualityTierNoindexEnabled } from '../seo/qualityTier';
@@ -196,6 +204,15 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
         `Offer title must fit 60 chars unless it is the untouched offer name + brand: ${label}`
       );
       assert.ok(meta.title.length >= 30, `Offer title must be >= 30 chars: ${label}`);
+      assert.ok(
+        estimateTitlePixelWidth(meta.title) <= 561,
+        `Offer title must fit 561px (SF threshold): ${label} (~${Math.round(estimateTitlePixelWidth(meta.title))}px)`
+      );
+      assert.ok(meta.description.length <= 155, `Offer meta must fit 155 chars: ${label}`);
+      assert.ok(
+        estimateMetaPixelWidth(meta.description) <= 985,
+        `Offer meta must fit 985px (SF threshold): ${label} (~${Math.round(estimateMetaPixelWidth(meta.description))}px)`
+      );
       if (/\bFree\b/i.test(offer.identity.name)) {
         const suffixOnly = meta.title.split(offer.identity.name).join('');
         assert.ok(
@@ -204,6 +221,64 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
         );
       }
     }
+  });
+
+  it('caps every offer H1 at 70 chars and parameterizes template H2s with the page entity', () => {
+    for (const offer of ALL_OFFERS) {
+      const h1 = buildOfferH1(offer.identity.name);
+      assert.ok(h1.length <= 70, `Offer H1 must fit 70 chars: ${offer.identity.slug} -> "${h1}"`);
+    }
+    const longOffer = ALL_OFFERS.find((o) => o.identity.name.length > 70);
+    assert.ok(longOffer, 'Expected at least one offer with a >70-char name in the catalog');
+    const offerSnap = buildRouteSsrSnapshot({
+      pathname: `/offer/${longOffer.identity.slug}`,
+      categories: CATEGORIES,
+      offers: ALL_OFFERS,
+      offerBySlug,
+      categoryBySlug,
+    });
+    assert.ok(
+      offerSnap.includes(`<h1>${escapeHtmlText(buildOfferH1(longOffer.identity.name))}</h1>`),
+      'Offer snapshot H1 must use the capped display name'
+    );
+    assert.ok(
+      offerSnap.includes(': Structured Access &amp; Quota Facts</h2>'),
+      'Offer facts H2 must be parameterized with the offer name'
+    );
+    assert.ok(
+      !offerSnap.includes('<h2>Structured Access &amp; Quota Facts</h2>'),
+      'Offer facts H2 must not be the bare shared template label'
+    );
+    assert.ok(
+      !offerSnap.includes('<h2>Free Tier Summary &amp; Rules</h2>'),
+      'Offer summary H2 must not be the bare shared template label'
+    );
+
+    const altHub = ALTERNATIVE_HUBS[0];
+    const altSnap = buildRouteSsrSnapshot({
+      pathname: `/alternatives/${altHub.slug}`,
+      categories: CATEGORIES,
+      offers: ALL_OFFERS,
+      offerBySlug,
+      categoryBySlug,
+    });
+    assert.ok(
+      !altSnap.includes('<h2>Editorial Selection Notes</h2>'),
+      'Alternatives editorial H2 must be parameterized with the hub target'
+    );
+
+    const compareHub = COMPARISON_HUBS[0];
+    const compareSnap = buildRouteSsrSnapshot({
+      pathname: `/compare/${compareHub.slug}`,
+      categories: CATEGORIES,
+      offers: ALL_OFFERS,
+      offerBySlug,
+      categoryBySlug,
+    });
+    assert.ok(
+      !compareSnap.includes('<h2>Quick Verdict</h2>'),
+      'Compare verdict H2 must be parameterized with the comparison heading'
+    );
   });
 
   it('publishes editorial ownership, a correction route and a review date on /about', () => {

@@ -754,7 +754,7 @@ export function ComparePage({ slug, onNavigate, onBack }: ComparePageProps) {
 
       <section className="bg-daylight rounded-[16px] sm:rounded-[22px] p-3.5 sm:p-6 flex flex-col gap-1.5 border border-midnight-mouth/8">
         <h2 className="font-[var(--font-wallop)] font-extrabold text-[17px] sm:text-[21px] text-midnight-mouth">
-          Quick verdict
+          Quick verdict: {hub.heading}
         </h2>
         <p className="font-[var(--font-inter)] text-[13px] sm:text-[14.5px] leading-[1.5] text-ink/90 max-w-4xl">
           {hub.verdict}

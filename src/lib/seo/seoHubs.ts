@@ -652,7 +652,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
     targetName: 'Docker Desktop',
     title: 'Free Docker Desktop Alternatives (Commercial OK) | FreeStack',
     description:
-      'Docker Desktop requires a paid plan for organizations with 250+ employees or $10M+ annual revenue. Compare Apache-2.0 Podman, Rancher Desktop, and OrbStack.',
+      'Docker paid plan now covers orgs with 250+ staff or $10M+ revenue. Compare free Podman, Rancher Desktop, and OrbStack.',
     heading: 'Free Docker Desktop Alternatives for Containers',
     summary:
       'Under the Docker Subscription Service Agreement, Docker Desktop is free only for personal, education, open-source, or businesses with fewer than 250 employees AND less than $10M in annual revenue. Compare drop-in free and Apache-2.0 alternatives.',
@@ -1044,7 +1044,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
     targetName: 'Postman',
     title: 'Free Postman Alternatives for Teams (2026) | FreeStack',
     description:
-      'Postman Free became strictly single-user (1 user) on Mar 1, 2026. Compare open-source team alternatives like Hoppscotch and Bruno with Git-friendly collections.',
+      'Postman Free went single-user on Mar 1, 2026. Compare open-source team alternatives Hoppscotch and Bruno with Git-friendly collections.',
     heading: 'Free Postman Alternatives for API Testing',
     summary:
       'Effective March 1, 2026, Postman’s Free plan is strictly single-user (1 user; shared team workspaces require the paid Team plan). Switch to fast, open-source team alternatives like Hoppscotch and Bruno.',
@@ -1451,7 +1451,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
     slug: 'cloudflare-pages-vs-vercel',
     title: 'Cloudflare Pages vs Vercel Free Tier | FreeStack',
     description:
-      'Compare Cloudflare Pages & Workers vs Vercel Hobby: unmetered bandwidth and commercial rules vs Vercel ToS §4 strictly personal / non-commercial restriction.',
+      'Cloudflare Pages & Workers vs Vercel Hobby: unmetered bandwidth and commercial use vs Vercel strictly personal/non-commercial ToS §4 rule.',
     heading: 'Cloudflare Pages vs Vercel — Free Tier Comparison',
     summary:
       'Side-by-side comparison of two leading Jamstack and edge hosting platforms — including Vercel Hobby’s Terms of Service §4 rule restricting free accounts strictly to personal or non-commercial use.',
@@ -2787,7 +2787,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
     slug: 'vibe-coding-stack',
     title: '$0 Vibe Coding Stack (Commercial OK) | FreeStack',
     description:
-      'Ship full-stack commercial apps for $0 using OpenCode Zen, Cline, Gemini API, Supabase, and Cloudflare Pages — deliberately avoiding Vercel Hobby ToS §4 limits.',
+      'Ship full-stack commercial apps for $0 with OpenCode Zen, Cline, Gemini API, Supabase, and Cloudflare Pages — no Vercel Hobby ToS §4 trap.',
     heading: '$0 Vibe Coding Stack (No Vercel Hobby Trap)',
     summary:
       'A complete AI-assisted coding-to-deployment stack with zero credit card required and zero Vercel Hobby Terms of Service §4 non-commercial trap—Cloudflare Pages allows commercial launches out of the box.',

@@ -21,6 +21,7 @@ import {
   type SeoFaqItem,
 } from '../seo/collections.ts';
 import { buildCollectionLead, buildStudentsLead } from '../seo/collectionSummary.ts';
+import { buildOfferH1 } from '../seo/faqs.ts';
 import { buildChangelogGroups } from '../changelog.ts';
 import { getRelatedOffers, getSameCategoryRing } from '../seo/relatedOffers.ts';
 import {
@@ -272,7 +273,7 @@ function renderEvidenceSection(offer: Offer): string {
     .join('');
 
   return [
-    `<section><h2>Official Evidence &amp; Sources</h2>`,
+    `<section><h2>Official Evidence &amp; Sources for ${escapeHtmlText(buildOfferH1(offer.identity.name))}</h2>`,
     `<p>Every stated quota, card rule, and eligibility detail is checked against primary provider documentation. Follow the official sources below to confirm current terms before adopting a service.</p>`,
     sourceLinks ? `<ul>${sourceLinks}</ul>` : '',
     claimItems ? `<h3>Verification Claims</h3><ul>${claimItems}</ul>` : '',
@@ -425,7 +426,7 @@ function renderCategorySnapshot(
       buildCategoryIntro(cat, catOffers.length, noCardCount, topSubcategories, lastVerifiedAt)
     ),
     subcatList
-      ? `<section><h2>Covered Subcategories</h2><p>Browse free offerings across ${subcatList}. Every listing documents real usage quotas, regional availability, and verification status directly from official provider documentation.</p></section>`
+      ? `<section><h2>Subcategories Covered in Free ${escapeHtmlText(cat.name)} Resources</h2><p>Browse free offerings across ${subcatList}. Every listing documents real usage quotas, regional availability, and verification status directly from official provider documentation.</p></section>`
       : '',
     catCollectionsHtml,
     `<section><h2>Top Verified ${escapeHtmlText(cat.name)} Offers</h2>${renderOfferSummaryList(topOffers)}${renderCategoryPaginationNav(cat, 1, totalPages)}</section>`,
@@ -433,7 +434,7 @@ function renderCategorySnapshot(
       `${cat.name} Free-Tier Questions`,
       buildCategoryFaqItems(cat, catOffers.length, noCardCount)
     ),
-    `<section><h2>Compare Limits Without Hidden Trials</h2><p>FreeStack distinguishes permanently free developer tiers and open-source tools from temporary trials and promotional credits. Use the filters on this page to narrow down no-card options, open-source alternatives, and student-eligible perks across the entire ${escapeHtmlText(cat.name)} catalog.</p></section>`,
+    `<section><h2>${escapeHtmlText(cat.name)}: Compare Limits Without Hidden Trials</h2><p>FreeStack distinguishes permanently free developer tiers and open-source tools from temporary trials and promotional credits. Use the filters on this page to narrow down no-card options, open-source alternatives, and student-eligible perks across the entire ${escapeHtmlText(cat.name)} catalog.</p></section>`,
     `</main>`,
   ].join('');
 }
@@ -472,7 +473,7 @@ function renderCategoryPageSnapshot(
       pageOffers
     )}</section>`,
     renderCategoryPaginationNav(cat, page, totalPages),
-    `<section><h2>Compare Limits Without Hidden Trials</h2><p>FreeStack distinguishes permanently free developer tiers and open-source tools from temporary trials and promotional credits. Browse the numbered pages above to compare no-card options, open-source alternatives, and student-eligible perks across the entire ${escapeHtmlText(cat.name)} catalog.</p></section>`,
+    `<section><h2>${escapeHtmlText(cat.name)} Page ${page}: Compare Limits Without Hidden Trials</h2><p>FreeStack distinguishes permanently free developer tiers and open-source tools from temporary trials and promotional credits. Browse the numbered pages above to compare no-card options, open-source alternatives, and student-eligible perks across the entire ${escapeHtmlText(cat.name)} catalog.</p></section>`,
     `</main>`,
   ].join('');
 }
@@ -569,7 +570,8 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
     if (mcpMeta.install_command) factRows.push(['Install command', mcpMeta.install_command]);
   }
 
-  const factsTableHtml = `<section><h2>Structured Access &amp; Quota Facts</h2><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody>${factRows
+  const offerH1 = buildOfferH1(offer.identity.name);
+  const factsTableHtml = `<section><h2>${escapeHtmlText(offerH1)}: Structured Access &amp; Quota Facts</h2><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody>${factRows
     .map(([k, v]) => `<tr><th scope="row">${escapeHtmlText(k)}</th><td>${escapeHtmlText(v)}</td></tr>`)
     .join('')}</tbody></table></section>`;
 
@@ -584,7 +586,7 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
   const matchingCollections = getMatchingCollectionsForOffer(offer, 4);
   const collectionLinksHtml =
     matchingCollections.length > 0
-      ? `<section><h2>Featured In Curated Free Collections</h2><ul>${matchingCollections
+      ? `<section><h2>Collections Featuring ${escapeHtmlText(offerH1)}</h2><ul>${matchingCollections
           .map(
             (c) =>
               `<li><a href="/collections/${encodeURIComponent(c.slug)}">${escapeHtmlText(c.name)}</a></li>`
@@ -594,11 +596,11 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
 
   return [
     `<main>`,
-    `<h1>${escapeHtmlText(offer.identity.name)}</h1>`,
+    `<h1>${escapeHtmlText(offerH1)}</h1>`,
     `<p><strong>At a glance:</strong> ${escapeHtmlText(answerSummary)}</p>`,
     `<p>${escapeHtmlText(offer.description)}</p>`,
     factsTableHtml,
-    `<section><h2>Free Tier Summary &amp; Rules</h2><ul><li><strong>Provider:</strong> ${escapeHtmlText(offer.identity.provider)}</li><li><strong>Category:</strong> ${
+    `<section><h2>${escapeHtmlText(offerH1)}: Free Tier Summary &amp; Rules</h2><ul><li><strong>Provider:</strong> ${escapeHtmlText(offer.identity.provider)}</li><li><strong>Category:</strong> ${
       cat
         ? `<a href="/category/${encodeURIComponent(cat.slug)}">${escapeHtmlText(cat.name)}</a>`
         : escapeHtmlText(offer.classification.category)
@@ -612,7 +614,7 @@ function renderOfferSnapshot(offer: Offer, ctx: SsrSnapshotContext): string {
     collectionLinksHtml,
     renderEvidenceSection(offer),
     related.length > 0
-      ? `<section><h2>Related Free ${escapeHtmlText(cat?.name ?? 'Developer')} Alternatives</h2><p>Topically matched alternatives in the same category ranked by subcategory, resource type, shared tags, and verification status.</p>${renderOfferSummaryList(related)}</section>`
+      ? `<section><h2>Related Free ${escapeHtmlText(cat?.name ?? 'Developer')} Alternatives to ${escapeHtmlText(offerH1)}</h2><p>Topically matched alternatives in the same category ranked by subcategory, resource type, shared tags, and verification status.</p>${renderOfferSummaryList(related)}</section>`
       : '',
     renderCatalogRing(offer, ctx),
     `</main>`,
@@ -705,7 +707,7 @@ function renderCollectionDetailSnapshot(
     `<p>${escapeHtmlText(col.heroSummary)} Currently indexing ${allMatching.length.toLocaleString('en-US')} matching free resources on FreeStack. <strong>Last updated:</strong> <time datetime="${escapeHtmlAttr(lastUpdated)}">${escapeHtmlText(lastUpdated)}</time>.</p>`,
     `<p><strong>${escapeHtmlText(collectionLead.plain)}</strong></p>`,
     tableHtml,
-    `<section><h2>Why This Stack Matters</h2>${renderShortParagraphs(col.editorialIntro)}${
+    `<section><h2>${escapeHtmlText(col.name)}: Why This Stack Matters</h2>${renderShortParagraphs(col.editorialIntro)}${
       parentCat
         ? `<p>Browse the complete parent directory in <a href="/category/${encodeURIComponent(parentCat.slug)}">${escapeHtmlText(parentCat.name)}</a> or view <a href="/collections">all curated FreeStack collections</a>.</p>`
         : `<p>View <a href="/collections">all curated FreeStack collections</a> or <a href="/explore">explore the full catalog</a>.</p>`
@@ -847,7 +849,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
       EDITORIAL_POLICY.securityEmail
     )}">${escapeHtmlText(EDITORIAL_POLICY.securityEmail)}</a> — vulnerabilities in thefreestack.com itself.</li></ul></section><section><h2>Public Issue Tracker</h2><p>Listing submissions, corrections, and broken-link reports are tracked in the open on GitHub: <a href="${escapeHtmlAttr(
       EDITORIAL_POLICY.issuesUrl
-    )}" rel="noopener noreferrer">FreeStack GitHub Issues</a>. See also the <a href="/submit">submission guide</a>, our <a href="/methodology">verification methodology</a>, and the <a href="/privacy-requests">Privacy Requests page</a>.</p></section></main>`;
+    )}" rel="noopener noreferrer">FreeStack GitHub Issues</a>. See also the <a href="/submit">submission guide</a>, our <a href="/methodology">verification methodology</a>, and the <a href="/privacy-requests">Privacy Requests page</a>.</p></section><section><h2>What to Include in a Correction Report</h2><p>A useful correction report names the listing exactly as it appears on FreeStack, links the provider's official pricing or documentation page that shows the current terms, and says which field is wrong: the free limit, the credit-card rule, the eligibility note, or a dead link. Reports with an official source can be checked and fixed quickly. Reports without one are treated as unverified tips and queued for a maintainer check. For a tool that is not listed yet, use the <a href="/submit">submission guide</a> instead — new listings need an ongoing free tier, an open-source release, or a verified student benefit backed by official documentation.</p></section></main>`;
   }
 
   if (normalizedPath === '/methodology') {
@@ -926,6 +928,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
       `<p>FreeStack is free, open-source, login-free, and accepts zero paid placements or affiliate rankings. If you maintain a listed tool, AI API, cloud tier, database, or MCP server, here is how listings are verified (${verifiedTotal} of ${totalCount} verified) and how to submit official updates.</p>`,
       `<section><h2>Submit Official Updates via GitHub (Zero Login on FreeStack)</h2><p>Use our <a href="https://github.com/aniketkolse/FreeStack/issues/new?template=provider_claim_update.yml" rel="noopener noreferrer">Provider Claim or Official Update template</a> citing an official HTTPS pricing or documentation URL. Unknown payment card, phone, KYC, and waitlist rules remain labeled unknown until documented.</p></section>`,
       `<section><h2>Embed Your Live Status Badge</h2><p>Link your README to your verified FreeStack listing using <code>https://thefreestack.com/badge/&lt;slug&gt;.svg</code>. Browse static and dynamic options on <a href="/badge">Embed Badge</a>, check <a href="/status">Verification Status</a>, or review our <a href="/methodology">verification methodology</a>.</p></section>`,
+      `<section><h2>What Happens After You Submit an Update</h2><p>A maintainer re-checks the official HTTPS URL you cite against the current listing. If the provider's terms changed, the listing's limits, card rule and checked date are updated and the change appears in the <a href="/changelog">Verification Changelog</a>. If the official docs still say the same thing, the listing stays as it is and the issue is closed with a note. Rankings never change in exchange for payment: FreeStack charges no listing fees and sells no sponsored placements, so the fastest way to improve your listing is to publish clear, official free-tier documentation.</p></section>`,
       `<section><h2>Trademark &amp; Logo Requests</h2><p>Third-party logos are excluded from our AGPL-3.0 license and used only for nominative identification. Brand owners may request updates or removal via GitHub or <a href="mailto:${EDITORIAL_POLICY.legalEmail}">${escapeHtmlText(EDITORIAL_POLICY.legalEmail)}</a>.</p></section>`,
       `</main>`,
     ].join('');
@@ -939,6 +942,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
       `<h1>Free-Tier Verification Status</h1>`,
       `<p>Automated probes not enabled yet — showing latest catalog verification summary. FreeStack does not fabricate uptime percentages or synthetic latency numbers.</p>`,
       `<section><h2>Catalog Verification Summary</h2><ul><li><strong>Verified listings:</strong> ${verifiedCount.toLocaleString('en-US')} of ${totalCount}</li><li><strong>Flagged needs_review:</strong> ${needsReviewCount.toLocaleString('en-US')} (excluded from sitemap and search index)</li><li><strong>Last catalog audit:</strong> ${escapeHtmlText(EDITORIAL_POLICY.lastReviewed)}</li></ul></section>`,
+      `<section><h2>What Verified and Needs-Review Mean</h2><p><strong>Verified</strong> means a maintainer checked the free tier, its limits and its payment-card rule against the provider's own official HTTPS documentation, and recorded the checked date on the listing. <strong>Needs-review</strong> means the entry is cataloged but has not passed that check yet, so it stays out of the sitemap and search index until someone verifies it. When official documentation is silent about a card rule or a quota, the listing says <strong>unknown</strong> instead of guessing. You can confirm any listing yourself: open its detail page and follow the official sources linked there, or check the <a href="/changelog">Verification Changelog</a> to see what changed and when.</p></section>`,
       `<section><h2>Optional Endpoint Probes</h2><p>Live probes are disabled by default (<code>ENABLE_LIVE_PROBES=false</code>) and only run manually via GitHub Actions against explicitly allowlisted public endpoints. Providers requiring API keys or unclear polling terms (OpenRouter, Groq, Google Gemini API, Cloudflare Workers AI) are skipped until explicitly enabled by the maintainer.</p></section>`,
       `<section><h2>Related Transparency Pages</h2><p>Inspect the <a href="/reports/free-tier-state-2026">2026 Free Tier Report</a>, <a href="/changelog">Verification Changelog</a>, and <a href="/for-providers">For Providers</a>.</p></section>`,
       `</main>`,
@@ -1032,10 +1036,10 @@ function renderAlternativeDetailSnapshot(
     `<main>`,
     `<h1>${escapeHtmlText(hub.heading)}</h1>`,
     `<p>${escapeHtmlText(hub.summary)}</p>`,
-    `<section><h2>Editorial Selection Notes</h2><p>${escapeHtmlText(hub.editorialNote)} Every listed alternative is verified against primary provider documentation inside FreeStack so you can check real usage quotas, open-source licenses, and whether a credit card is needed before switching.</p></section>`,
+    `<section><h2>Editorial Selection Notes for Free ${escapeHtmlText(hub.targetName)} Alternatives</h2><p>${escapeHtmlText(hub.editorialNote)} We check each option against the provider's own docs, so you can see the real free limits, license terms, and card rules before you switch.</p></section>`,
     `<section><h2>Verified Free ${escapeHtmlText(hub.targetName)} Alternatives (${matched.length})</h2>${renderOfferExpandedList(matched)}</section>`,
     renderFaqSection(`Frequently Asked Questions — ${hub.targetName} Alternatives`, hub.faqs),
-    `<section><h2>Explore More Free Alternative Guides</h2><ul>${otherHubs}</ul><p>Continue exploring <a href="/alternatives">all free alternatives</a>, <a href="/compare">head-to-head comparisons</a>, <a href="/stacks">$0 starter stacks</a>, and <a href="/collections">curated collections</a>.</p></section>`,
+    `<section><h2>Free Alternative Guides Beyond ${escapeHtmlText(hub.targetName)}</h2><ul>${otherHubs}</ul><p>Continue exploring <a href="/alternatives">all free alternatives</a>, <a href="/compare">head-to-head comparisons</a>, <a href="/stacks">$0 starter stacks</a>, and <a href="/collections">curated collections</a>.</p></section>`,
     `</main>`,
   ].join('');
 }
@@ -1086,13 +1090,13 @@ function renderCompareDetailSnapshot(
     `<main>`,
     `<h1>${escapeHtmlText(hub.heading)}</h1>`,
     `<p>${escapeHtmlText(hub.summary)}</p>`,
-    `<section><h2>Quick Verdict</h2><p>${escapeHtmlText(hub.verdict)}</p></section>`,
+    `<section><h2>Quick Verdict: ${escapeHtmlText(hub.heading)}</h2><p>${escapeHtmlText(hub.verdict)}</p></section>`,
     tableRows && left && right
-      ? `<section><h2>Side-by-Side Free Tier Matrix</h2><table><thead><tr><th>Attribute</th><th><a href="/offer/${encodeURIComponent(left.identity.slug)}">${escapeHtmlText(left.identity.name)}</a></th><th><a href="/offer/${encodeURIComponent(right.identity.slug)}">${escapeHtmlText(right.identity.name)}</a></th></tr></thead><tbody>${tableRows}</tbody></table></section>`
+      ? `<section><h2>Side-by-Side Free Tier Matrix: ${escapeHtmlText(hub.heading)}</h2><table><thead><tr><th>Attribute</th><th><a href="/offer/${encodeURIComponent(left.identity.slug)}">${escapeHtmlText(left.identity.name)}</a></th><th><a href="/offer/${encodeURIComponent(right.identity.slug)}">${escapeHtmlText(right.identity.name)}</a></th></tr></thead><tbody>${tableRows}</tbody></table></section>`
       : '',
-    `<section><h2>Detailed Listing Overviews</h2>${renderOfferExpandedList(pair)}</section>`,
+    `<section><h2>Detailed Listing Overviews: ${escapeHtmlText(hub.heading)}</h2>${renderOfferExpandedList(pair)}</section>`,
     renderFaqSection(`Frequently Asked Questions — ${hub.heading}`, hub.faqs),
-    `<section><h2>More Free Tier Comparisons</h2><ul>${more}</ul><p>Browse <a href="/compare">all comparisons</a>, <a href="/alternatives">free alternatives</a>, <a href="/stacks">$0 starter stacks</a>, and <a href="/collections">curated collections</a>.</p></section>`,
+    `<section><h2>More Comparisons Beyond ${escapeHtmlText(hub.heading)}</h2><ul>${more}</ul><p>Browse <a href="/compare">all comparisons</a>, <a href="/alternatives">free alternatives</a>, <a href="/stacks">$0 starter stacks</a>, and <a href="/collections">curated collections</a>.</p></section>`,
     `</main>`,
   ].join('');
 }

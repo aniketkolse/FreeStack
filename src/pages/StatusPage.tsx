@@ -136,6 +136,26 @@ export function StatusPage({ onNavigate, onBack }: StatusPageProps) {
         </section>
       ) : null}
 
+      <section className="bg-daylight rounded-[16px] sm:rounded-[24px] p-4 sm:p-6 border border-midnight-mouth/8 flex flex-col gap-2">
+        <h2 className="font-[var(--font-wallop)] font-extrabold text-[17px] sm:text-[21px] text-midnight-mouth">
+          What verified and needs-review mean
+        </h2>
+        <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[14px] text-ink/85 max-w-3xl">
+          <strong className="text-midnight-mouth">Verified</strong> means a maintainer checked the free tier, its
+          limits and its payment-card rule against the provider's own official HTTPS documentation, and recorded
+          the checked date on the listing. <strong className="text-midnight-mouth">Needs-review</strong> means the
+          entry is cataloged but has not passed that check yet, so it stays out of the sitemap and search index
+          until someone verifies it. When official documentation is silent about a card rule or a quota, the
+          listing says <strong className="text-midnight-mouth">unknown</strong> instead of guessing. You can
+          confirm any listing yourself: open its detail page and follow the official sources linked there, or
+          check the{' '}
+          <a href="/changelog" onClick={(e) => go(e, '/changelog')} className="underline underline-offset-4 font-semibold text-midnight-mouth">
+            Verification Changelog
+          </a>{' '}
+          to see what changed and when.
+        </p>
+      </section>
+
       <section className="bg-daylight rounded-[16px] sm:rounded-[24px] p-4 sm:p-6 border border-midnight-mouth/8 flex flex-col gap-2.5">
         <h2 className="font-[var(--font-wallop)] font-extrabold text-[17px] sm:text-[21px] text-midnight-mouth">
           Providers explicitly excluded from unauthenticated probes

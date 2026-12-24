@@ -659,7 +659,7 @@ export function AlternativesPage({ slug, onNavigate, onBack }: AlternativesPageP
                             </div>
                           </a>
                           <a
-                            href={`/compare?a=${encodeURIComponent(opt.row[0])}`}
+                            href="/compare"
                             onClick={(e) => {
                               setComboOpen(false);
                               go(e, `/compare?a=${encodeURIComponent(opt.row[0])}`);

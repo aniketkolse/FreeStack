@@ -302,7 +302,7 @@ export const ResourceCard = memo(function ResourceCard({
 
           <div className="flex items-center gap-1 xl:gap-1.5 shrink-0">
             <a
-              href={`/compare?a=${encodeURIComponent(offer.identity.slug)}`}
+              href="/compare"
               data-testid={`compare-btn-${offer.identity.slug}`}
               aria-label={`Compare ${offer.identity.name} with others`}
               title="Compare"

@@ -1208,7 +1208,7 @@ export function StacksPage({ slug, onNavigate, onBack }: StacksPageProps) {
                             </div>
                           </a>
                           <a
-                            href={`/compare?a=${encodeURIComponent(chosenSlug)}`}
+                            href="/compare"
                             onClick={(e) => go(e, `/compare?a=${encodeURIComponent(chosenSlug)}`)}
                             className="shrink-0 font-[var(--font-wallop)] font-semibold text-[11px] text-midnight-mouth underline underline-offset-4 pt-1"
                           >

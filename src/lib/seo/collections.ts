@@ -272,7 +272,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     shortLabel: 'Best Free MCP',
     title: 'Best Free MCP Servers (2026) | FreeStack',
     description:
-      'The best free MCP servers for Claude and Cursor in 2026: official implementations, no credit card required, ranked by verification recency and access rules.',
+      'The best free MCP servers for Claude and Cursor in 2026: official builds, no card required, ranked by verification recency and access rules.',
     heroEyebrow: 'Ranked & Verified',
     heroHeading: 'Best Free MCP Servers for Claude & Cursor',
     heroSummary:
