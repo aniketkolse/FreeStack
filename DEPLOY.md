@@ -8,7 +8,7 @@ FreeStack deploys directly to **Cloudflare Pages** as a pre-rendered static edge
 
 Running `npm run build:pages` executes [`scripts/build-pages.ts`](./scripts/build-pages.ts) and generates `dist-pages/`:
 
-- **8,848 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
+- **8,849 Pre-Rendered SEO HTML Pages**: Real static HTML with `<title>`, `<meta description>`, `<link rel="canonical" href="https://thefreestack.com/...">`, OpenGraph/Twitter tags, `WebPage` + `BreadcrumbList` + `FAQPage` (verified offers only) JSON-LD, crawlable SSR content, and zero-CLS inlined `<script id="freestack-route-data">` for:
   - `/` (Homepage), `/explore`, `/categories`, `/collections`, `/learning`, `/students`, `/about`, `/privacy`, `/privacy-requests`, `/terms`, `/design-system`, `/search`, `/saved`, and native `/404.html`
   - All **16 Curated Collections** (`/collections/<slug>`)
   - All **11 Categories** (`/category/<slug>`) plus all crawlable paginated pages (`/category/<slug>/page/<n>`)
@@ -83,7 +83,7 @@ Applied automatically by Cloudflare Pages on every deploy—no manual Cache Rule
 ## 4. Launch-Day SEO, Verification & Backlink Checklist
 
 1. **Verify Live Production Routes (`https://thefreestack.com`):**
-   - `https://thefreestack.com/` (check HTTPS padlock, `8,524` title, zero console/CSP errors)
+   - `https://thefreestack.com/` (check HTTPS padlock, title `FreeStack — Free Dev Tools, AI, MCP, APIs & More`, zero console/CSP errors)
    - `https://www.thefreestack.com/` (redirects `301` → `https://thefreestack.com/`)
    - `https://thefreestack.com/explore`, `/category/mcp`, `/collections/free-llm-apis`, `/offer/supabase-free-plan`
    - `https://thefreestack.com/robots.txt` (`Allow: /` + 15 AI bots + `Sitemap: https://thefreestack.com/sitemap.xml`)

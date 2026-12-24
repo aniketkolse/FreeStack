@@ -14,7 +14,7 @@
 
 **🌐 Live Web App: [thefreestack.com](https://thefreestack.com)** · **🔎 Search All 8,524 Tools: [thefreestack.com/explore](https://thefreestack.com/explore)** · **📦 Source Repo: [github.com/aniketkolse/FreeStack](https://github.com/aniketkolse/FreeStack)**
 
-> **FreeStack** is an open-source, live-verified directory and JSON dataset of **`8,524` free developer resources** — including **`116` free AI & LLM APIs**, **`5,007` Model Context Protocol (MCP) servers & official SDKs**, **`2,430` free public APIs** (`1,151` requiring no API key and `1,099` CORS-enabled), **always-free cloud hosting**, **free serverless databases**, **security & networking tools**, and **student developer benefits**. Every listing documents real usage quotas, explicit credit-card rules (**`8,478` no-card tools**), and official HTTPS provider docs — with **zero time-limited free trials**.
+> **FreeStack** is an open-source, live-verified directory and JSON dataset of **`8,524` free developer resources** — including **`116` free AI & LLM APIs**, **`5,007` Model Context Protocol (MCP) servers & official SDKs**, **`2,430` free public APIs** (`1,152` requiring no API key and `1,100` CORS-enabled), **always-free cloud hosting**, **free serverless databases**, **security & networking tools**, and **student developer benefits**. Every listing documents real usage quotas, explicit credit-card rules (**`8,478` no-card tools**), and official HTTPS provider docs — with **zero time-limited free trials**.
 
 [![GitHub Stars](https://img.shields.io/github/stars/aniketkolse/FreeStack?style=for-the-badge&color=FFE359&labelColor=101014)](https://github.com/aniketkolse/FreeStack/stargazers)
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
@@ -27,7 +27,7 @@
 [![Gitleaks Secret Scan](https://github.com/aniketkolse/FreeStack/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/aniketkolse/FreeStack/actions/workflows/gitleaks.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL--3.0-59ACFF.svg)](./LICENSE)
 
-[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**16 Curated Hubs**](#-16-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,007 MCP Servers**](#-5007-free-mcp-servers--official-sdks) · [**2,430 Public APIs**](#-2427-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions)
+[**Live Directory**](https://thefreestack.com) · [**What's New**](#-whats-new-december-2026) · [**Best Free Picks by Use Case**](#-best-free-developer-tools-by-use-case-2026-quick-picks) · [**16 Curated Hubs**](#-16-curated-free-developer-collections) · [**Free AI APIs**](#-free-ai-tools--free-llm-apis-no-credit-card) · [**5,007 MCP Servers**](#-5007-free-mcp-servers--official-sdks) · [**2,430 Public APIs**](#-2430-free-public-apis-no-api-key--cors-enabled) · [**All 11 Stacks**](#-explore-all-11-free-developer-stacks) · [**JSON & AI Feeds**](#-consume-freestack-programmatically-json-feeds--ai-discovery) · [**FAQ**](#-frequently-asked-questions)
 
 </div>
 
@@ -56,7 +56,7 @@ Developers searching Google or GitHub for **free developer tools**, **free AI & 
 | **Credit Card Filter** | Explicit `No Card Required` (**`8,478`** tools) filter across the entire catalog | Hidden until after signup |
 | **Free AI & LLM APIs** | **`109`** AI models, inference APIs & frameworks filterable by modality & context window | Scattered across Gists & spreadsheets |
 | **MCP Servers Directory** | **`5,007`** MCP servers & official SDKs filterable by Official (`451` tagged / `456` collection incl. 5 featured), language & runtime | Unfilterable multi-MB README files |
-| **Free Public APIs** | **`2,430`** APIs filterable by `no-api-key` (**`1,151`**) and `cors-enabled` (**`1,099`**) | Plain table with no multi-facet filtering |
+| **Free Public APIs** | **`2,430`** APIs filterable by `no-api-key` (**`1,152`**) and `cors-enabled` (**`1,100`**) | Plain table with no multi-facet filtering |
 | **Programmatic & AI Feeds** | Static JSON catalog, `/api/quality-report`, `/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, API catalog & MCP Server Card | Manual Markdown scraping |
 | **Privacy & Legal Clarity** | **0 cookies, 0 ad trackers** (cookieless Cloudflare Web Analytics only), self-hosted fonts & logos, [`TRADEMARKS.md`](./TRADEMARKS.md) | Third-party trackers or unclear licensing |
 
@@ -90,10 +90,10 @@ Jump directly into high-intent hubs on **[thefreestack.com/collections](https://
 | **🎨 Free Image & Video Generation APIs** | **`8`** | Verified free image and video generation models & APIs with documented card rules | [`/collections/free-image-generation-apis`](https://thefreestack.com/collections/free-image-generation-apis) |
 | **🎙️ Free Audio, Speech, TTS & Music APIs** | **`8`** | Verified free TTS, Whisper ASR, voice & music generation models and APIs | [`/collections/free-audio-speech-apis`](https://thefreestack.com/collections/free-audio-speech-apis) |
 | **📐 Free Embedding & Reranker APIs** | **`6`** | Verified free text embedding & reranker APIs for semantic search and RAG | [`/collections/free-embedding-apis`](https://thefreestack.com/collections/free-embedding-apis) |
-| **🔌 Free Public APIs (No API Key)** | **`1,151`** | Open REST & JSON APIs requiring zero signup, zero OAuth, and zero API keys | [`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis) |
-| **🌐 Free CORS-Enabled Public APIs** | **`1,099`** | Browser-ready APIs callable directly via `fetch()` without a backend proxy | [`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis) |
+| **🔌 Free Public APIs (No API Key)** | **`1,152`** | Open REST & JSON APIs requiring zero signup, zero OAuth, and zero API keys | [`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis) |
+| **🌐 Free CORS-Enabled Public APIs** | **`1,100`** | Browser-ready APIs callable directly via `fetch()` without a backend proxy | [`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis) |
 | **⭐ Official MCP Servers** | **`456`** | `451` vendor-maintained (`official-implementation`) servers + `5` featured core listings, registry, inspector & 10 official SDKs | [`/collections/official-mcp-servers`](https://thefreestack.com/collections/official-mcp-servers) |
-| **🧠 Best Free MCP Servers** | **`5,006`** | The complete MCP catalog, filterable by official, language, runtime scope & OS | [`/collections/best-free-mcp-servers`](https://thefreestack.com/collections/best-free-mcp-servers) |
+| **🧠 Best Free MCP Servers** | **`5,006`** | Verified MCP servers, filterable by official, language, runtime scope & OS; [all 5,007 MCP offers](https://thefreestack.com/category/mcp) | [`/collections/best-free-mcp-servers`](https://thefreestack.com/collections/best-free-mcp-servers) |
 | **🟦 TypeScript MCP Servers** | **`2,745`** | Open-source Node.js / `npx` MCP servers for Claude, Cursor, Windsurf & VS Code | [`/collections/typescript-mcp-servers`](https://thefreestack.com/collections/typescript-mcp-servers) |
 | **🐍 Python MCP Servers** | **`1,611`** | Open-source Python / FastMCP / `uvx` MCP servers | [`/collections/python-mcp-servers`](https://thefreestack.com/collections/python-mcp-servers) |
 | **💻 Local MCP Servers** | **`2,859`** | Privacy-first local `stdio` MCP servers for macOS, Linux & Windows | [`/collections/local-mcp-servers`](https://thefreestack.com/collections/local-mcp-servers) |
@@ -128,8 +128,8 @@ Connect **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, VS Code**, and c
 Need live JSON endpoints for hackathons, dashboards, AI search, or frontend demos? FreeStack indexes **`2,430` live-checked public APIs** ([browse APIs](https://thefreestack.com/category/apis-integrations)) across `53` subcategories:
 
 - **AI Web Search & Scraping APIs:** [Firecrawl Free Tier](https://thefreestack.com/offer/firecrawl-web-scraping-api-free), [Tavily AI Search API](https://thefreestack.com/offer/tavily-ai-search-api-free), [Exa AI Neural Search API](https://thefreestack.com/offer/exa-ai-neural-search-api-free).
-- **`1,151` No-API-Key Public APIs:** Call REST & JSON endpoints immediately with zero signup ([`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis)).
-- **`1,099` CORS-Enabled Public APIs:** Call directly from React, Astro, Svelte, or static web apps with zero proxy boilerplate ([`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis)).
+- **`1,152` No-API-Key Public APIs:** Call REST & JSON endpoints immediately with zero signup ([`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis)).
+- **`1,100` CORS-Enabled Public APIs:** Call directly from React, Astro, Svelte, or static web apps with zero proxy boilerplate ([`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis)).
 
 ---
 
@@ -141,7 +141,7 @@ Ordered **Most Popular → Least Popular** so everyday production essentials app
 | :-: | :--- | :--- | :---: | :---: | :--- |
 | `01` | **AI Models & Free AI APIs** | [`/category/ai-ml`](https://thefreestack.com/category/ai-ml) | `109` | `11` | NVIDIA NIM API, Google Gemini API, GroqCloud, Cerebras, SambaNova, Kaggle GPU/TPU, PyTorch, vLLM, Voyage AI, ElevenLabs, LlamaIndex, Ollama |
 | `02` | **MCP Servers** | [`/category/mcp`](https://thefreestack.com/category/mcp) | `5,007` | `64` | Official MCP Registry, Official MCP Inspector, Chrome DevTools MCP, 10 Official MCP SDKs, GitHub, Playwright, Context7, Cloudflare & Supabase MCPs |
-| `03` | **Free Public APIs** | [`/category/apis-integrations`](https://thefreestack.com/category/apis-integrations) | `2,430` | `53` | Firecrawl, Tavily AI Search, Exa AI, Open-Meteo, Resend, `1,151` no-API-key & `1,099` CORS-enabled REST APIs |
+| `03` | **Free Public APIs** | [`/category/apis-integrations`](https://thefreestack.com/category/apis-integrations) | `2,430` | `53` | Firecrawl, Tavily AI Search, Exa AI, Open-Meteo, Resend, `1,152` no-API-key & `1,100` CORS-enabled REST APIs |
 | `04` | **Frontend & Design Tools** | [`/category/design-creative`](https://thefreestack.com/category/design-creative) | `107` | `8` | Figma Starter, TrueDraft CAD, Tailwind CSS, Astro, Svelte & SvelteKit, shadcn/ui, Lucide, Three.js, GradientDeck UI |
 | `05` | **Cloud & Free Hosting** | [`/category/cloud-hosting`](https://thefreestack.com/category/cloud-hosting) | `107` | `10` | Cloudflare Pages & Workers, Vercel Hobby, Oracle Always Free, Render, E2B Sandboxes, Daytona, Coolify, Dokploy |
 | `06` | **Databases & Backend** | [`/category/databases-backend`](https://thefreestack.com/category/databases-backend) | `126` | `10` | Supabase, Neon Serverless Postgres, MongoDB Atlas M0, Upstash Redis, Turso, Drizzle ORM, ElysiaJS, Convex |

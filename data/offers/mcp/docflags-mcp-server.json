@@ -139,11 +139,11 @@
         "notes": "Account requirement is not expressly stated; classified unknown."
       },
       {
-        "source_id": "docflags-mcp-docs",
+        "source_id": "docflags-repo",
         "field_path": "access.validity.type",
-        "quote": "DocFlags can run as a local stdio MCP server.",
-        "confidence": "high",
-        "notes": "MIT-licensed local software; no expiration documented."
+        "quote": "MIT license.",
+        "confidence": "medium",
+        "notes": "Ongoing availability is inferred from the MIT license and local installation model; no expiration is documented. The quote establishes the license, not a guaranteed duration."
       },
       {
         "source_id": "docflags-mcp-docs",
@@ -190,8 +190,9 @@
       {
         "source_id": "docflags-mcp-docs",
         "field_path": "access.restrictions",
-        "quote": "DocFlags can run as a local stdio MCP server.",
-        "confidence": "high"
+        "quote": "The process waits for MCP protocol messages on stdin; launch with an MCP client instead of pasting Markdown into the terminal.",
+        "confidence": "high",
+        "notes": "The documentation describes local stdio mode and directs users to launch with an MCP client; the client requirement applies to MCP use, not the standalone CLI."
       },
       {
         "source_id": "docflags-mcp-docs",
