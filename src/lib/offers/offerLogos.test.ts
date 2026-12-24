@@ -189,12 +189,12 @@ test('Frontend & Design Tools category contains 108 verified offers across 8 sub
   );
 });
 
-test('Databases & Backend category contains 126 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Databases & Backend category contains 127 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const dbBackend = offers.filter((o) => o.classification.category === 'databases-backend');
 
-  assert.equal(dbBackend.length, 126, `Expected 126 verified Databases & Backend offers, found ${dbBackend.length}`);
+  assert.equal(dbBackend.length, 127, `Expected 127 verified Databases & Backend offers, found ${dbBackend.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of dbBackend) {

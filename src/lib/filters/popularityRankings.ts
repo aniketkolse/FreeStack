@@ -628,6 +628,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'dgraph-distributed-graph-database',
     'memgraph-real-time-graph-db',
     'falkordb-low-latency-graph-database',
+    'nocthost-database-config-generator',
     'manifest-1-file-yaml-backend',
   ],
 
