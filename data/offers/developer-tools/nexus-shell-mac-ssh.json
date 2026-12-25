@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "nexus-shell-mac-ssh",
+    "name": "Nexus Shell",
+    "slug": "nexus-shell-mac-ssh",
+    "provider": "Nexus Shell",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "CLI & Terminal Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "free_tier",
+    "tags": [
+      "ssh",
+      "terminal",
+      "os:macos"
+    ]
+  },
+  "description": "Organize SSH connections and open terminal tabs for personal servers on a Mac. This entry covers the website edition, not the optional Pro trial.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Connection management and multi-tab SSH terminal",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The website Free section says “Perpetually free.” It does not explicitly state a card rule for Free. The separate trial is not this offer."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Personal, non-commercial use only."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Apple Silicon Mac running macOS 14.2 or later."
+  },
+  "links": {
+    "official": "https://nexusshell.app/en/",
+    "pricing": "https://nexusshell.app/.well-known/agent-skills/pricing.md",
+    "documentation": "https://nexusshell.app/.well-known/agent-skills/download.md",
+    "signup": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "pricing",
+        "url": "https://nexusshell.app/.well-known/agent-skills/pricing.md",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "id": "download",
+        "url": "https://nexusshell.app/.well-known/agent-skills/download.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-25"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "pricing",
+        "field_path": "classification.pricing_model",
+        "quote": "Perpetually free.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.free_limits[0]",
+        "quote": "Includes **connection management and the multi-tab SSH terminal**.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.restrictions[0]",
+        "quote": "Licensed for **personal, non-commercial use** only.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pricing",
+        "field_path": "access.requirements.card_required",
+        "quote": "Perpetually free.",
+        "confidence": "high",
+        "notes": "No explicit payment card statement for the permanent Free tier."
+      },
+      {
+        "source_id": "download",
+        "field_path": "eligibility.conditions",
+        "quote": "Both require Apple Silicon and macOS 14.2 or later; Intel Macs are not supported.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submission for Nexus Shell (issue #53). Awaiting independent review of the website Free tier."
+  },
+  "metadata": {
+    "created_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "featured": false,
+    "contributor": "viewer12",
+    "evidence_type": "pricing_doc"
+  }
+}

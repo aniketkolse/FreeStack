@@ -775,6 +775,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     '1ndependence-supplier-csv-checker',
     'repoready-repository-checklist',
     'termexo-terminal-workbench',
+    'nexus-shell-mac-ssh',
     'ax-engine-sglang-replay',
     'csv-import-guard',
   ],
