@@ -17,7 +17,7 @@ export const formatCatalogCount = (value: number): string => value.toLocaleStrin
 /** Homepage <title>, also used as the client-side SPA document title. */
 export const HOME_TITLE = 'FreeStack — Free Dev Tools, AI, MCP, APIs & More';
 
-export const HOME_DESCRIPTION = `Discover ${formatCatalogCount(
+export const HOME_DESCRIPTION = `FreeStack — discover ${formatCatalogCount(
   CATALOG_TOTAL_OFFERS
 )} free AI APIs, MCP servers, public APIs, cloud tiers, and databases. ${formatCatalogCount(
   CATALOG_NO_CARD_OFFERS

@@ -1114,7 +1114,7 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
       assert.ok(h1Matches[0].includes('Spend less.'));
       assert.ok(h1Matches[0].includes('Build anything.'));
       assert.ok(
-        okHtml.includes('Discover verified free AI models, MCP servers, APIs'),
+        okHtml.includes('FreeStack is a free stack of verified free developer tools:'),
         'Expected visible hero LCP subtext in SSR HTML'
       );
       assert.ok(okHtml.includes('alt="FreeStack verified free developer directory logo"'));

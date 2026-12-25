@@ -358,6 +358,7 @@ export function resolveRouteMeta(
                   '@type': 'Organization',
                   '@id': `${cleanSiteUrl}/#organization`,
                   name: 'FreeStack',
+                  alternateName: ['Free Stack', 'The FreeStack', 'thefreestack.com'],
                   url: `${cleanSiteUrl}/`,
                   description: BRAND_SHORT_DESCRIPTION,
                   email: EDITORIAL_POLICY.supportEmail,

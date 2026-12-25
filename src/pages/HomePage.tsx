@@ -307,7 +307,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
         </h1>
 
         <p className="font-[var(--font-inter)] text-[15px] sm:text-[16.5px] leading-[1.42] sm:leading-[1.5] text-ink/85 max-w-xl mt-2 sm:mt-4 mb-4 sm:mb-6 lg:mb-7">
-          Discover verified free AI models, MCP servers, APIs, frontend &amp; design tools, cloud credits, courses, and student packs with cited limits.
+          FreeStack is a free stack of verified free developer tools: free AI models, MCP servers, APIs, frontend &amp; design tools, cloud credits, courses, and student packs — with cited limits.
         </p>
 
         {/* Search Bar directly above Popular Categories */}
@@ -321,7 +321,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
             Popular categories
           </h2>
           <p className="font-[var(--font-inter)] text-[12.5px] sm:text-[15.5px] leading-[1.4] sm:leading-[1.45] text-ink/80 mt-1 sm:mt-2.5">
-            Browse verified free tools and limits by stack.
+            Browse verified free developer tools and limits by stack.
           </p>
         </div>
 
