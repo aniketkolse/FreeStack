@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "nocthost-database-config-generator",
+    "name": "NoctHost Database Config Generator",
+    "slug": "nocthost-database-config-generator",
+    "provider": "NoctHost",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "databases-backend",
+    "subcategory": "ORMs, Schema & Database Tooling",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "postgresql",
+      "mariadb",
+      "mysql",
+      "database-tuning",
+      "config-generator",
+      "browser-tool",
+      "no-signup"
+    ]
+  },
+  "description": "Browser-based drop-in configuration generator for PostgreSQL 16/17, MariaDB 11.4 LTS, and MySQL 8.4 LTS sized to Linux server RAM, CPU cores, storage type, and ACID durability profile.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Client-side database config generation",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "Runs in the browser without creating an account; the official tool page does not explicitly mention payment card rules."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": "No subscription or account required."
+    },
+    "restrictions": [
+      "Targets Linux server configurations for PostgreSQL 16/17, MariaDB 11.4 LTS, and MySQL 8.4 LTS."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Open to everyone in a web browser without signing up."
+  },
+  "links": {
+    "official": "https://nocthost.com/tools/database-config-generator",
+    "signup": null,
+    "documentation": "https://nocthost.com/docs/postgresql-vs-mariadb-vs-mysql-hammerdb",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "nocthost-db-config-generator",
+        "url": "https://nocthost.com/tools/database-config-generator",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-25"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "nocthost-db-config-generator",
+        "field_path": "access.requirements.account_required",
+        "quote": "Everything runs in your browser. Nothing you type is sent to a server or stored.",
+        "confidence": "high",
+        "notes": "Tool executes entirely client-side with no login or account required."
+      },
+      {
+        "source_id": "nocthost-db-config-generator",
+        "field_path": "access.free_limits",
+        "quote": "Build a drop-in tuning file for PostgreSQL 16/17, MariaDB 11.4 LTS or MySQL 8.4 LTS sized to your Linux VPS RAM, CPU cores and disk type.",
+        "confidence": "high",
+        "notes": "Official page lists no usage quota for generating or downloading config files."
+      },
+      {
+        "source_id": "nocthost-db-config-generator",
+        "field_path": "access.restrictions",
+        "quote": "Build a drop-in tuning file for PostgreSQL 16/17, MariaDB 11.4 LTS or MySQL 8.4 LTS sized to your Linux VPS RAM, CPU cores and disk type.",
+        "confidence": "high",
+        "notes": "Supports PostgreSQL 16/17, MariaDB 11.4 LTS, and MySQL 8.4 LTS."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-25",
+    "notes": "Incorporated from PR #158 (closes #137). Self-submitted by NoctHost (AI assistance disclosed). All 3 quotes re-verified verbatim live 2026-12-25; docs URL 200; live icon.svg matches brand-nocthost.svg byte-for-byte. Card remains unknown (unstated). Tags normalized to kebab-case."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-25",
+    "featured": false,
+    "contributor": "DanielChernov7"
+  }
+}

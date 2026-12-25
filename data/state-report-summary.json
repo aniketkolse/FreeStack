@@ -1,25 +1,25 @@
 {
-  "totalOffers": 8528,
-  "verifiedCount": 8331,
+  "totalOffers": 8529,
+  "verifiedCount": 8332,
   "needsReviewCount": 197,
   "cardRequiredCounts": {
     "not_required": 8479,
     "required": 27,
-    "unknown": 22
+    "unknown": 23
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8526
+    "unknown": 8527
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8520
+    "unknown": 8521
   },
   "evidenceTypeCounts": {
     "pricing_doc": 189,
-    "docs": 1036,
+    "docs": 1037,
     "github_repo": 7249,
     "other": 54
   },
@@ -101,8 +101,8 @@
     {
       "slug": "databases-backend",
       "name": "Databases & Backend",
-      "total": 126,
-      "verified": 126,
+      "total": 127,
+      "verified": 127,
       "needsReview": 0,
       "noCard": 124
     },

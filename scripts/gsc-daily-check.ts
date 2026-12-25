@@ -114,6 +114,7 @@ const WATCHLIST_PATHS = [
   '/offer/llm-handover-migration-checker',
   '/offer/llm-judge-agreement-calibration',
   '/offer/feweroc-opencode-token-plugin',
+  '/offer/nocthost-database-config-generator',
 ] as const;
 
 interface LogEntry {

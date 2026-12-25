@@ -83,6 +83,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'github-development-api': '/logos/github.svg',
   'tickwire-metatrader-sandbox-api': '/logos/tickwire.svg',
   'melega-space-public-read-api': '/logos/brand-melegaspace.webp',
+  'nocthost-database-config-generator': '/logos/brand-nocthost.svg',
   'open-meteo-weather-api': '/logos/open-meteo.webp',
   'resend-free-tier': '/logos/resend.svg',
   'firecrawl-web-scraping-api-free': '/logos/brand-firecrawl.svg',
