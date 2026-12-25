@@ -438,6 +438,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'gh-pull-dashboard': '/logos/gh-pull-dashboard.svg',
   'remynd': '/logos/remynd.png',
   'hoppscotch-api-client': '/logos/hoppscotch.webp',
+  'prism-a11y-l10n-scanner': '/logos/prism-a11y-l10n-scanner.svg',
   'visual-studio-code': '/logos/vscode.svg',
   'vscodium-open-source-editor': '/logos/brand-vscodium.svg',
   'zed-high-performance-editor': '/logos/brand-zedindustries.svg',

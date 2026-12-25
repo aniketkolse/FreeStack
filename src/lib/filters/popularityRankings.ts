@@ -783,6 +783,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'llm-judge-agreement-calibration',
     'feweroc-opencode-token-plugin',
     'nexus-shell-mac-ssh',
+    'prism-a11y-l10n-scanner',
   ],
 
   'security-networking': [

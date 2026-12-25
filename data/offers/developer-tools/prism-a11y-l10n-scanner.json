@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "prism-a11y-l10n-scanner",
+    "name": "Prism",
+    "slug": "prism-a11y-l10n-scanner",
+    "provider": "Prism",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Testing & QA Frameworks",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "accessibility",
+      "localization",
+      "playwright",
+      "testing"
+    ]
+  },
+  "description": "Compare a checkout label at different text sizes in five languages. Check translation files in the browser or run local website scans for clipped text, keyboard navigation and accessibility issues.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Local scans",
+        "value": null,
+        "period": "per month"
+      },
+      {
+        "name": "Translation JSON size",
+        "value": "1 MiB",
+        "period": "per file"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "Free to use. No account or card required."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Desktop website scans require Node.js 22+ and a compatible Chromium browser.",
+      "Use non-sensitive UTF-8 JSON files for translation comparisons."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://github.com/ThamaraiselvanS2005/prism",
+    "signup": null,
+    "documentation": "https://thamaraiselvans2005.github.io/prism/",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-prism-repo",
+        "url": "https://github.com/ThamaraiselvanS2005/prism",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-24"
+      },
+      {
+        "id": "src-prism-docs",
+        "url": "https://thamaraiselvans2005.github.io/prism/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-24"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "description",
+        "quote": "Compare keyboard paths and accessibility findings before and after a change.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "classification.pricing_model",
+        "quote": "Prism is MIT-licensed.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "access.requirements.account_required",
+        "quote": "Local checks have no monthly scan quota and require no credit card or account.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "access.requirements.card_required",
+        "quote": "Local checks have no monthly scan quota and require no credit card or account.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "access.free_limits.0",
+        "quote": "Local checks have no monthly scan quota and require no credit card or account.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-docs",
+        "field_path": "access.free_limits.1",
+        "quote": "Choose non-sensitive UTF-8 JSON files up to 1 MiB each.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-repo",
+        "field_path": "access.restrictions.0",
+        "quote": "Desktop website scans require Node.js 22+ and a compatible Chromium browser.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-prism-docs",
+        "field_path": "access.restrictions.1",
+        "quote": "Choose non-sensitive UTF-8 JSON files up to 1 MiB each.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Maintainer self-submission with AI assistance. Independent review pending."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "featured": false,
+    "contributor": null,
+    "evidence_type": "github_repo"
+  }
+}
