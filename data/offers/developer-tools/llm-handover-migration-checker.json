@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "llm-handover-migration-checker",
+    "name": "llm-handover",
+    "slug": "llm-handover-migration-checker",
+    "provider": "Volans Aquilae",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Monitoring & Security Tools",
+    "resource_type": "developer_tool",
+    "pricing_model": "open_source",
+    "tags": [
+      "llm",
+      "evaluation",
+      "testing",
+      "cli",
+      "python"
+    ]
+  },
+  "description": "Apache-2.0 Python CLI to scan code for model identifiers and check a bundled retirement-date dataset (CC BY 4.0); optionally replay model migration regressions using provider APIs.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Local CLI use",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "Documentation does not explicitly state account or payment-card requirements."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Offline scan and retirement lookup need no API keys or network.",
+      "Optional live replay uses provider APIs and may incur provider charges."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://www.volansaquilae.com/llm-handover/",
+    "documentation": "https://www.volansaquilae.com/llm-handover/",
+    "signup": null,
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "pypi",
+        "url": "https://pypi.org/project/llm-handover/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "id": "guide",
+        "url": "https://www.volansaquilae.com/llm-handover/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-25"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "guide",
+        "field_path": "classification.pricing_model",
+        "quote": "free and open source under the Apache 2.0 licence",
+        "confidence": "high",
+        "notes": "Bundled data CC BY 4.0."
+      },
+      {
+        "source_id": "pypi",
+        "field_path": "access.restrictions[0]",
+        "quote": "No API keys and no network are needed for this.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "guide",
+        "field_path": "access.restrictions[1]",
+        "quote": "You pay your providers only for the model calls that replays make.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "pypi",
+        "field_path": "access.free_limits[0].value",
+        "quote": "pip install llm-handover",
+        "confidence": "high",
+        "notes": "Public installation, numerical quota not stated."
+      }
+    ]
+  },
+  "verification": {
+    "status": "verified",
+    "last_verified_at": "2026-12-25",
+    "notes": "Incorporated from PR #154 (refs #142/#143). Volans Aquilae self-submission, AI-assisted; all quotes re-verified verbatim live 2026-12-25 via official PyPI JSON API, volansaquilae.com, and GitHub README. Card/account remain unknown (unstated)."
+  },
+  "metadata": {
+    "created_at": "2026-12-24",
+    "updated_at": "2026-12-25",
+    "evidence_type": "docs",
+    "featured": false,
+    "contributor": "bishal961577"
+  }
+}

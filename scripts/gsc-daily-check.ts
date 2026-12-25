@@ -111,6 +111,8 @@ const WATCHLIST_PATHS = [
   '/offer/supaseo-mcp',
   '/offer/csv-import-guard',
   '/offer/docflags-mcp-server',
+  '/offer/llm-handover-migration-checker',
+  '/offer/llm-judge-agreement-calibration',
 ] as const;
 
 interface LogEntry {

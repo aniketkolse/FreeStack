@@ -778,6 +778,8 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'termexo-terminal-workbench',
     'ax-engine-sglang-replay',
     'csv-import-guard',
+    'llm-handover-migration-checker',
+    'llm-judge-agreement-calibration',
   ],
 
   'security-networking': [
