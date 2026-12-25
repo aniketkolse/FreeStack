@@ -780,6 +780,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'csv-import-guard',
     'llm-handover-migration-checker',
     'llm-judge-agreement-calibration',
+    'feweroc-opencode-token-plugin',
   ],
 
   'security-networking': [

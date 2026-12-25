@@ -113,6 +113,7 @@ const WATCHLIST_PATHS = [
   '/offer/docflags-mcp-server',
   '/offer/llm-handover-migration-checker',
   '/offer/llm-judge-agreement-calibration',
+  '/offer/feweroc-opencode-token-plugin',
 ] as const;
 
 interface LogEntry {
