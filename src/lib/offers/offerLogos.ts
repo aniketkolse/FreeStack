@@ -1101,6 +1101,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
   'codingkit-docker-tutorial': '/logos/codingkit.svg',
   'conductor-local-mcp': '/logos/conductor.svg',
+  'docflags-mcp-server': '/logos/docflags.svg',
   'ax-engine-sglang-replay': '/logos/ax-engine-sglang.png',
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
   'supaseo-mcp': '/logos/supaseo-mcp.svg',
