@@ -115,6 +115,7 @@ const WATCHLIST_PATHS = [
   '/offer/llm-judge-agreement-calibration',
   '/offer/feweroc-opencode-token-plugin',
   '/offer/nocthost-database-config-generator',
+  '/offer/nexus-shell-mac-ssh',
 ] as const;
 
 interface LogEntry {

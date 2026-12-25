@@ -782,6 +782,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'llm-handover-migration-checker',
     'llm-judge-agreement-calibration',
     'feweroc-opencode-token-plugin',
+    'nexus-shell-mac-ssh',
   ],
 
   'security-networking': [

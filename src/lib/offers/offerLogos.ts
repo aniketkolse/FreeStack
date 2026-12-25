@@ -1101,6 +1101,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'tooljet-open-source-internal-tools': '/logos/brand-tooljet.webp',
   'repoready-repository-checklist': '/logos/repoready.svg',
   'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
+  'nexus-shell-mac-ssh': '/logos/nexus-shell.png',
   'codingkit-docker-tutorial': '/logos/codingkit.svg',
   'conductor-local-mcp': '/logos/conductor.svg',
   'docflags-mcp-server': '/logos/docflags.svg',
