@@ -134,9 +134,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Maintainer self-submission with AI assistance. Independent review pending."
+    "status": "verified",
+    "last_verified_at": "2026-12-26",
+    "notes": "Maintainer self-submission (PR #161, closes #109) with AI assistance. All 8 evidence quotes independently verified live against GitHub README and GitHub Pages docs on 2026-12-26."
   },
   "metadata": {
     "created_at": "2026-12-24",

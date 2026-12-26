@@ -18,7 +18,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/aniketkolse/FreeStack?style=for-the-badge&color=FFE359&labelColor=101014)](https://github.com/aniketkolse/FreeStack/stargazers)
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
-[![Verified](https://img.shields.io/badge/Verified-8%2C333_%2F_8%2C532_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
+[![Verified](https://img.shields.io/badge/Verified-8%2C335_%2F_8%2C532_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-5%2C007-59ACFF?style=for-the-badge&labelColor=101014)](https://thefreestack.com/category/mcp)
 [![No Card Required](https://img.shields.io/badge/No_Credit_Card-8%2C481_Tools-FF8CBC?style=for-the-badge&labelColor=101014)](https://thefreestack.com/collections/no-credit-card)
 
@@ -41,11 +41,11 @@
 
 ## ✨ What's New: December 2026
 
-- **Brand Discovery & Catalog Growth (`Dec 25`)**: FreeStack — the **free stack** of verified free developer tools — is now optimized for `free stack` / `free stacks` / `free developer tools` searches on Google & GitHub, with the catalog at **`8,532`** offers (**`8,333`** verified, **`8,481`** no credit card). New here? Start from the [**$0 starter stacks**](https://thefreestack.com/stacks) and **⭐ star the repo** to help others find it.
+- **Brand Discovery & Catalog Growth (`Dec 25`)**: FreeStack — the **free stack** of verified free developer tools — is now optimized for `free stack` / `free stacks` / `free developer tools` searches on Google & GitHub, with the catalog at **`8,532`** offers (**`8,335`** verified, **`8,481`** no credit card). New here? Start from the [**$0 starter stacks**](https://thefreestack.com/stacks) and **⭐ star the repo** to help others find it.
 - **Agent-Ready Discovery Suite (`Dec 19`)**: Published machine-readable agent discovery on thefreestack.com — [Content Signals](https://contentsignals.org) in `robots.txt` (`ai-train=no, search=yes, ai-input=yes`), Markdown content negotiation for agents sending `Accept: text/markdown`, an [RFC 9727](https://www.rfc-editor.org/rfc/rfc9727) API catalog with an OpenAPI description and `Link` discovery headers, [`/auth.md`](https://thefreestack.com/auth.md) (anonymous access, no registration), an MCP Server Card for the public search endpoint, and an Agent Skills discovery index. Every published endpoint is public and needs no account.
 - **Changelog + RSS feed**: [`/changelog`](https://thefreestack.com/changelog) lists the most recently verified listings by verification date (bulk re-verification collapsed into one honest summary), with an [`/changelog.xml`](https://thefreestack.com/changelog.xml) RSS 2.0 feed.
 - **New decision hubs**: [`/alternatives`](https://thefreestack.com/alternatives) (free replacements for paid tools), [`/compare`](https://thefreestack.com/compare) (head-to-head free-tier verdicts), [`/stacks`](https://thefreestack.com/stacks) (`$0` starter blueprints), [`/reports/free-tier-state-2026`](https://thefreestack.com/reports/free-tier-state-2026), plus [`/badge`](https://thefreestack.com/badge) (embed badges) and [`/submit`](https://thefreestack.com/submit).
-- **Catalog audit**: **`8,333` of `8,532` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`199`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,481` (`99.4%`)** explicitly no-credit-card.
+- **Catalog audit**: **`8,335` of `8,532` (`97.7%`)** listings live-verified against official HTTPS sources with quoted evidence claims; **`197`** WAF/bot-protected or self-submitted entries honestly flagged `needs_review` instead of faking verification; **`0`** time-limited trial-only listings; **`8,481` (`99.4%`)** explicitly no-credit-card.
 - **Security & compliance**: automated **CI**, **CodeQL** static analysis, **Gitleaks** secret scanning and scheduled link checks; strict hash-based CSP with zero `unsafe-inline` scripts; third-party logos explicitly excluded from the AGPL-3.0 license with a 48-hour brand-owner removal policy ([`TRADEMARKS.md`](./TRADEMARKS.md)).
 
 ---
@@ -58,7 +58,7 @@ Developers searching Google or GitHub for **free developer tools**, **free AI & 
 
 | Capability | **FreeStack ([thefreestack.com](https://thefreestack.com))** | Static Lists (`free-for.dev` / `public-apis`) |
 | :--- | :--- | :--- |
-| **Source Verification** | **`8,333 / 8,532` (`97.7%`) verified against official HTTPS sources** (`Dec 2026`); dead URLs purged | Frequent 404s, dead Heroku apps & stale links |
+| **Source Verification** | **`8,335 / 8,532` (`97.7%`) verified against official HTTPS sources** (`Dec 2026`); dead URLs purged | Frequent 404s, dead Heroku apps & stale links |
 | **Zero Free-Trial Bait** | **`0` trial-only listings** — permanent free tiers, OSS & student perks only | Mixes expiring 7–30 day trials with free tiers |
 | **Credit Card Filter** | Explicit `No Card Required` (**`8,481`** tools) filter across the entire catalog | Hidden until after signup |
 | **Free AI & LLM APIs** | **`116`** AI models, inference APIs & frameworks filterable by modality & context window | Scattered across Gists & spreadsheets |
@@ -178,7 +178,7 @@ Combine live-verified, no-credit-card building blocks straight from FreeStack ([
 FreeStack is deployed on **Cloudflare Pages** as **8,858 pre-rendered static HTML pages** plus fast, globally cached JSON and AI discovery feeds you can query directly from scripts, CLIs, or LLM agents:
 
 ```bash
-# Fetch live catalog verification & quality metrics (8,333 / 8,532 verified)
+# Fetch live catalog verification & quality metrics (8,335 / 8,532 verified)
 curl -s "https://thefreestack.com/api/quality-report"
 
 # Fetch machine-readable AI catalog manifest (categories, collections, counts)
@@ -201,7 +201,7 @@ console.log(`FreeStack indexes ${catalog.entries[0].data.counts.offers} free too
 | Endpoint | Purpose |
 | :--- | :--- |
 | `GET /api/health` | Live catalog readiness JSON with total offer (`8,532`) and category (`11`) counts |
-| `GET /api/quality-report` | Live verification breakdown (`8,333` verified, `198` needs_review, `0` unverified) & claim coverage |
+| `GET /api/quality-report` | Live verification breakdown (`8,335` verified, `198` needs_review, `0` unverified) & claim coverage |
 | `GET /_data/catalog-index.json` | The complete machine-readable catalog dataset |
 | `GET /llms.txt` & `GET /llms-full.txt` | AI-friendly plain-text catalog index and curated stack summaries for LLM agents & AI search |
 | `GET /.well-known/ai-catalog.json` | Machine-readable JSON catalog manifest for AI harnesses and crawlers |
@@ -226,7 +226,7 @@ console.log(`FreeStack indexes ${catalog.entries[0].data.counts.offers} free too
 FreeStack is an open-source web directory ([thefreestack.com](https://thefreestack.com)) and Git-versioned JSON catalog of **`8,532` free developer resources**, **`116` free AI & LLM APIs**, **`5,007` Model Context Protocol (MCP) servers**, **`2,431` free public APIs**, **always-free cloud hosting**, **databases**, **security tools**, and **student developer packs** — with verified quotas, official source citations, and explicit credit-card requirements.
 
 **Are the links and offers on FreeStack actually verified?**
-Yes, with honest exceptions. **`8,333` of `8,532` (`97.7%`)** listings are marked `verified` against official HTTPS websites or GitHub repositories with quoted evidence claims, and **`199`** WAF/bot-protected or self-submitted sites are explicitly marked `needs_review` instead of faking verification.
+Yes, with honest exceptions. **`8,335` of `8,532` (`97.7%`)** listings are marked `verified` against official HTTPS websites or GitHub repositories with quoted evidence claims, and **`197`** WAF/bot-protected or self-submitted sites are explicitly marked `needs_review` instead of faking verification.
 
 **Does FreeStack include expiring free trials or hidden credit-card walls?**
 No. All time-limited `free_trial`-only offers have been removed from the catalog (`0` trial-only listings), and **`8,481` (`99.4%`)** listings are explicitly verified as **`No Credit Card Required`** ([browse No-Card Resources](https://thefreestack.com/collections/no-credit-card)).

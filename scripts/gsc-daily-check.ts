@@ -116,6 +116,8 @@ const WATCHLIST_PATHS = [
   '/offer/feweroc-opencode-token-plugin',
   '/offer/nocthost-database-config-generator',
   '/offer/nexus-shell-mac-ssh',
+  '/offer/prism-a11y-l10n-scanner',
+  '/offer/percentfolio-pdf-evidence-api',
 ] as const;
 
 interface LogEntry {

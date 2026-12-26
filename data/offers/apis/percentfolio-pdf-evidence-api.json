@@ -253,9 +253,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Provider self-submission related to issue #95. Official developer documentation and OpenAPI fetched on 2026-12-26. Free POST /api/v1/pdf only; maintainer review pending."
+    "status": "verified",
+    "last_verified_at": "2026-12-26",
+    "notes": "Provider self-submission (PR #162, closes #95) with AI assistance. All 20 evidence quotes independently verified live against official developer docs and OpenAPI JSON on 2026-12-26; canonical getdaykit.com parity and exact SVG mark confirmed."
   },
   "metadata": {
     "created_at": "2026-12-26",

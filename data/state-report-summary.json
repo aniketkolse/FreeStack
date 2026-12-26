@@ -1,7 +1,7 @@
 {
   "totalOffers": 8532,
-  "verifiedCount": 8333,
-  "needsReviewCount": 199,
+  "verifiedCount": 8335,
+  "needsReviewCount": 197,
   "cardRequiredCounts": {
     "not_required": 8481,
     "required": 27,
@@ -78,8 +78,8 @@
       "slug": "apis-integrations",
       "name": "APIs",
       "total": 2431,
-      "verified": 2234,
-      "needsReview": 197,
+      "verified": 2235,
+      "needsReview": 196,
       "noCard": 2430
     },
     {
@@ -110,8 +110,8 @@
       "slug": "developer-tools",
       "name": "Developer Tools",
       "total": 150,
-      "verified": 149,
-      "needsReview": 1,
+      "verified": 150,
+      "needsReview": 0,
       "noCard": 133
     },
     {
@@ -147,5 +147,5 @@
       "noCard": 133
     }
   ],
-  "latestVerifiedAt": "2026-12-25"
+  "latestVerifiedAt": "2026-12-26"
 }

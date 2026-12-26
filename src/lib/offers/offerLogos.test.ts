@@ -101,7 +101,7 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2431);
   const pdfEvidence = bySlug.get('percentfolio-pdf-evidence-api')!;
   assert.equal(pdfEvidence.classification.subcategory, 'Documents & Productivity');
-  assert.equal(pdfEvidence.verification.status, 'needs_review');
+  assert.equal(pdfEvidence.verification.status, 'verified');
   assert.equal(resolveOfferBrandLogoSrc(pdfEvidence), '/logos/getdaykit.svg');
 
   const publicDir = path.resolve(process.cwd(), 'public');
@@ -115,19 +115,19 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools has 149 verified offers and one pending review across 11 subcategories', () => {
+test('Developer Tools category contains 150 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 150);
-  assert.equal(devTools.filter((o) => o.verification.status === 'verified').length, 149);
-  assert.deepEqual(
-    devTools.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
-    ['prism-a11y-l10n-scanner']
-  );
+  assert.equal(devTools.length, 150, `Expected 150 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
+    assert.equal(
+      offer.verification.status,
+      'verified',
+      `Developer tool ${offer.identity.slug} must be verified`
+    );
     assert.equal(
       offer.classification.resource_type,
       'developer_tool',
