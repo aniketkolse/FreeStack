@@ -250,16 +250,21 @@ test('Databases & Backend category contains 127 verified offers across 10 subcat
   );
 });
 
-test('Security & Networking category contains 125 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Security & Networking category contains 125 verified offers and 1 awaiting review across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const secNet = offers.filter((o) => o.classification.category === 'security-networking');
 
-  assert.equal(secNet.length, 125, `Expected 125 verified Security & Networking offers, found ${secNet.length}`);
+  assert.equal(secNet.length, 126);
+  assert.equal(secNet.filter((o) => o.verification.status === 'verified').length, 125);
+  assert.deepEqual(
+    secNet.filter((o) => o.verification.status === 'needs_review').map((o) => o.identity.slug),
+    ['vpn-builder-desktop']
+  );
 
   const subcategories = new Set<string>();
   for (const offer of secNet) {
-    assert.equal(offer.verification.status, 'verified', `Security & Networking offer ${offer.identity.slug} must be verified`);
+    assert.equal(offer.verification.status, offer.identity.slug === 'vpn-builder-desktop' ? 'needs_review' : 'verified');
     subcategories.add(offer.classification.subcategory);
     assert.ok(
       resolveOfferBrandLogoSrc(offer),
@@ -296,8 +301,8 @@ test('Security & Networking category contains 125 verified offers across 10 subc
 
   assert.equal(
     defaultSorted[defaultSorted.length - 1].identity.slug,
-    'doggo-modern-command-line-dns-client',
-    'Least popular Security & Networking offer in the curated 125-item popularity sequence must appear at the bottom (#125)'
+    'vpn-builder-desktop',
+    'The new entry should follow the 125 existing Security & Networking offers'
   );
 });
 

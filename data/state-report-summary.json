@@ -1,26 +1,26 @@
 {
-  "totalOffers": 8532,
+  "totalOffers": 8533,
   "verifiedCount": 8335,
-  "needsReviewCount": 197,
+  "needsReviewCount": 198,
   "cardRequiredCounts": {
     "not_required": 8481,
     "required": 27,
-    "unknown": 24
+    "unknown": 25
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8530
+    "unknown": 8531
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8524
+    "unknown": 8525
   },
   "evidenceTypeCounts": {
     "pricing_doc": 190,
     "docs": 1038,
-    "github_repo": 7250,
+    "github_repo": 7251,
     "other": 54
   },
   "llmStats": {
@@ -133,9 +133,9 @@
     {
       "slug": "security-networking",
       "name": "Security & Networking",
-      "total": 125,
+      "total": 126,
       "verified": 125,
-      "needsReview": 0,
+      "needsReview": 1,
       "noCard": 124
     },
     {

@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "vpn-builder-desktop",
+    "name": "VPN Builder",
+    "slug": "vpn-builder-desktop",
+    "provider": "NikiTea",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "security-networking",
+    "subcategory": "Zero Trust, VPN & Mesh Networking",
+    "resource_type": "software",
+    "pricing_model": "open_source",
+    "tags": [
+      "cloudflare",
+      "gcore",
+      "proxy",
+      "vpn",
+      "os:windows",
+      "os:linux",
+      "os:macos"
+    ]
+  },
+  "description": "Set up a VPN in four steps with a free desktop app. Cloudflare and Gcore accounts, permission and quotas are required.",
+  "access": {
+    "free_limits": [],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "unknown",
+      "payment_method_notes": "Downloading it from GitHub does not require a payment card. Cloudflare and Gcore have their own account, billing and usage requirements."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "The default system proxy only covers apps that use it.",
+      "The macOS builds are unsigned.",
+      "Cloudflare’s Self-Serve Agreement prohibits providing VPN or similar proxy services without express written permission."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "You need Cloudflare and Gcore accounts. Free usage depends on both providers’ plans, quotas and terms."
+  },
+  "links": {
+    "official": "https://github.com/NikiTea/vpn-builder",
+    "signup": null,
+    "documentation": "https://github.com/NikiTea/vpn-builder/blob/main/README.en.md",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "vpn-builder-docs",
+        "url": "https://github.com/NikiTea/vpn-builder/blob/main/README.en.md",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "classification.pricing_model",
+        "quote": "The desktop application is free and open source under the MIT license.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "You need Cloudflare and Gcore accounts.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "Downloading it from GitHub does not require a payment card. Cloudflare and Gcore have their own account, billing and usage requirements.",
+        "confidence": "high",
+        "notes": "Card requirements for the two hosting providers are not stated."
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "eligibility.conditions",
+        "quote": "Free usage depends on both providers’ plans, quotas and terms.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "access.restrictions",
+        "quote": "The default system proxy only covers apps that use it.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "access.restrictions",
+        "quote": "The macOS builds are unsigned.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vpn-builder-docs",
+        "field_path": "access.restrictions",
+        "quote": "prohibits providing VPN or similar proxy services without express written permission.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Maintainer submission. GitHub download and account requirements for provider services are separate. The provider card rules have not been verified."
+  },
+  "metadata": {
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "featured": false,
+    "contributor": "NikiTea"
+  }
+}

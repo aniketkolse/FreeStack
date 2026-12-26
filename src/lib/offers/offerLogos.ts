@@ -671,6 +671,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'doggo-modern-command-line-dns-client': '/logos/brand-doggo.webp',
   'bandwhich-terminal-bandwidth-utilization': '/logos/brand-bandwhich.webp',
   'netcat-ncat-socat-network-swiss-army': '/logos/brand-nmap.webp',
+  'vpn-builder-desktop': '/logos/vpn-builder-desktop.svg',
   'tailscale-free-wireguard-mesh-vpn': '/logos/brand-tailscale.svg',
   'wireguard-fast-modern-secure-vpn': '/logos/brand-wireguard.svg',
   'zerotier-free-global-sd-wan-mesh': '/logos/brand-zerotier.svg',
