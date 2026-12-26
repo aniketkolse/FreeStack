@@ -1111,6 +1111,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'llm-judge-agreement-calibration': '/logos/brand-volansaquilae.svg',
   'ax-engine-sglang-replay': '/logos/ax-engine-sglang.png',
   'pangolinfo-amazon-scraper-api': '/logos/pangolinfo.png',
+  'screenmint-screenshot-video-api': '/logos/screenmint.svg',
   'supaseo-mcp': '/logos/supaseo-mcp.svg',
   'csv-import-guard': '/logos/csv-import-guard.svg',
 };

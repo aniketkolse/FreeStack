@@ -98,11 +98,14 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
     '/logos/brand-melegaspace.webp'
   );
 
-  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2431);
+  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2432);
   const pdfEvidence = bySlug.get('percentfolio-pdf-evidence-api')!;
   assert.equal(pdfEvidence.classification.subcategory, 'Documents & Productivity');
   assert.equal(pdfEvidence.verification.status, 'verified');
   assert.equal(resolveOfferBrandLogoSrc(pdfEvidence), '/logos/getdaykit.svg');
+  const screenmint = bySlug.get('screenmint-screenshot-video-api')!;
+  assert.equal(screenmint.classification.subcategory, 'Development');
+  assert.equal(resolveOfferBrandLogoSrc(screenmint), '/logos/screenmint.svg');
 
   const publicDir = path.resolve(process.cwd(), 'public');
   const openaiSvg = fs.readFileSync(path.join(publicDir, 'logos/brand-openai.svg'), 'utf8');
