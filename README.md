@@ -18,8 +18,8 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/aniketkolse/FreeStack?style=for-the-badge&color=FFE359&labelColor=101014)](https://github.com/aniketkolse/FreeStack/stargazers)
 [![Live Directory](https://img.shields.io/badge/Live_App-thefreestack.com-FFE359?style=for-the-badge&labelColor=101014)](https://thefreestack.com)
-[![Verified](https://img.shields.io/badge/Verified-8%2C335_%2F_8%2C532_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
-[![MCP Servers](https://img.shields.io/badge/MCP_Servers-5%2C007-59ACFF?style=for-the-badge&labelColor=101014)](https://thefreestack.com/category/mcp)
+[![Verified](https://img.shields.io/badge/Verified-8%2C335_%2F_8%2C533_(97.7%25)-62D962?style=for-the-badge&labelColor=101014)](https://thefreestack.com/explore)
+[![MCP Servers](https://img.shields.io/badge/MCP_Servers-5%2C008-59ACFF?style=for-the-badge&labelColor=101014)](https://thefreestack.com/category/mcp)
 [![No Card Required](https://img.shields.io/badge/No_Credit_Card-8%2C481_Tools-FF8CBC?style=for-the-badge&labelColor=101014)](https://thefreestack.com/collections/no-credit-card)
 
 [![CI](https://github.com/aniketkolse/FreeStack/actions/workflows/ci.yml/badge.svg)](https://github.com/aniketkolse/FreeStack/actions/workflows/ci.yml)
@@ -100,7 +100,7 @@ Jump directly into high-intent hubs on **[thefreestack.com/collections](https://
 | **🔌 Free Public APIs (No API Key)** | **`1,153`** | Open REST & JSON APIs requiring zero signup, zero OAuth, and zero API keys | [`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis) |
 | **🌐 Free CORS-Enabled Public APIs** | **`1,100`** | Browser-ready APIs callable directly via `fetch()` without a backend proxy | [`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis) |
 | **⭐ Official MCP Servers** | **`456`** | `451` vendor-maintained (`official-implementation`) servers + `5` featured core listings, registry, inspector & 10 official SDKs | [`/collections/official-mcp-servers`](https://thefreestack.com/collections/official-mcp-servers) |
-| **🧠 Best Free MCP Servers** | **`5,008`** | The complete MCP catalog, filterable by official, language, runtime scope & OS | [`/collections/best-free-mcp-servers`](https://thefreestack.com/collections/best-free-mcp-servers) |
+| **🧠 Best Free MCP Servers** | **`5,007`** | Verified MCP offers, filterable by language, runtime scope and OS | [`/collections/best-free-mcp-servers`](https://thefreestack.com/collections/best-free-mcp-servers) |
 | **🟦 TypeScript MCP Servers** | **`2,745`** | Open-source Node.js / `npx` MCP servers for Claude, Cursor, Windsurf & VS Code | [`/collections/typescript-mcp-servers`](https://thefreestack.com/collections/typescript-mcp-servers) |
 | **🐍 Python MCP Servers** | **`1,610`** | Open-source Python / FastMCP / `uvx` MCP servers | [`/collections/python-mcp-servers`](https://thefreestack.com/collections/python-mcp-servers) |
 | **💻 Local MCP Servers** | **`2,856`** | Privacy-first local `stdio` MCP servers for macOS, Linux & Windows | [`/collections/local-mcp-servers`](https://thefreestack.com/collections/local-mcp-servers) |
