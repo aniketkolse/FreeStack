@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "percentfolio-pdf-evidence-api",
+    "name": "Percentfolio PDF Evidence API",
+    "slug": "percentfolio-pdf-evidence-api",
+    "provider": "Percentfolio (GetDayKit)",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Documents & Productivity",
+    "resource_type": "api",
+    "pricing_model": "free_tier",
+    "tags": [
+      "public-api",
+      "rest-api",
+      "no-api-key",
+      "no-card",
+      "documents-productivity",
+      "pdf",
+      "ai-agents"
+    ]
+  },
+  "description": "Free REST API to search text-layer PDFs for keyword passages with one-based source page citations, or split a PDF into searchable text chunks. Offered by Percentfolio on GetDayKit; no signup, API key or credit card required for the free endpoint.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "PDF pages",
+        "value": "3 pages",
+        "period": "per PDF"
+      },
+      {
+        "name": "PDF size",
+        "value": "4 MiB",
+        "period": "per PDF"
+      },
+      {
+        "name": "Normalized text",
+        "value": "300,000 UTF-16 units",
+        "period": "per PDF"
+      },
+      {
+        "name": "Shared free-tier capacity",
+        "value": "1,000 attempts",
+        "period": "per day (KST), shared across users"
+      },
+      {
+        "name": "Ranked search results",
+        "value": "8 passages",
+        "period": "per keyword search"
+      },
+      {
+        "name": "Chunk size",
+        "value": "900 UTF-16 units",
+        "period": "per chunk"
+      },
+      {
+        "name": "Decoded keyword query length",
+        "value": "160 characters",
+        "period": "per query"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "No signup, API key or credit card required; the free endpoint does not require payment.",
+      "phone_verification": "unknown",
+      "id_kyc": "unknown",
+      "waitlist": "unknown"
+    },
+    "commercial_use": "unknown",
+    "end_date": null,
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Only PDFs with embedded text; scans need OCR first and encrypted files are unsupported.",
+      "Processes the supplied document and query on the server. Send only documents you are authorized to process.",
+      "Keyword matching is lexical, not semantic; verify quoted passages against the original.",
+      "Larger PDF and other paid REST endpoints are outside the listed free tier."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Public free endpoint; no signup, API key or credit card required. Send only documents you are authorized to process."
+  },
+  "links": {
+    "official": "https://percentfolio.biggermelon1024.chatgpt.site/developers/",
+    "signup": null,
+    "documentation": "https://percentfolio.biggermelon1024.chatgpt.site/openapi.json",
+    "pricing": "https://percentfolio.biggermelon1024.chatgpt.site/developers/"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "percentfolio-pdf-docs",
+        "url": "https://percentfolio.biggermelon1024.chatgpt.site/developers/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "id": "percentfolio-openapi",
+        "url": "https://percentfolio.biggermelon1024.chatgpt.site/openapi.json",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[0].value",
+        "quote": "Free up to 3 pages.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[1].value",
+        "quote": "Maximum 4 MiB and 300,000 UTF-16 units.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[2].value",
+        "quote": "Maximum 4 MiB and 300,000 UTF-16 units.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[3].value",
+        "quote": "Shared limit of 1,000 attempts per tier per day (KST).",
+        "confidence": "high",
+        "notes": "Shared free-tier capacity, not a per-user allowance."
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[4].value",
+        "quote": "Search returns up to eight passages ranked by distinct keyword matches, with one-based page numbers.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.free_limits[5].value",
+        "quote": "Omit the query for text chunks up to 900 UTF-16 units with the original page numbers.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-openapi",
+        "field_path": "access.free_limits[6].value",
+        "quote": "Percent-encoded UTF-8 keywords, 160 decoded characters maximum. Omit for all chunks.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "No signup, API key or credit card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "No signup, API key or credit card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-openapi",
+        "field_path": "access.requirements.payment_method_notes",
+        "quote": "Public free endpoint.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-openapi",
+        "field_path": "classification.pricing_model",
+        "quote": "Public free endpoint. Up to 3 pages, 4 MiB. No OCR.",
+        "confidence": "high",
+        "notes": "Ongoing public free endpoint, no trial expiry stated; separate paid routes are not included."
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[0]",
+        "quote": "Only PDFs with embedded text. Scans need OCR first. Encrypted files are unsupported.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[1]",
+        "quote": "This API processes your file and query on the server.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[1]",
+        "quote": "Send only documents you are authorized to process.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[2]",
+        "quote": "Matching is lexical.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[2]",
+        "quote": "Verify quotes against the original.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "access.restrictions[3]",
+        "quote": "Paid REST: text PDF search and chunks up to 30 pages (0.005 USDC)",
+        "confidence": "high",
+        "notes": "Paid capability exists; no paid price is included in catalog restrictions."
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "eligibility.conditions",
+        "quote": "Send only documents you are authorized to process.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-pdf-docs",
+        "field_path": "eligibility.conditions",
+        "quote": "No signup, API key or credit card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "percentfolio-openapi",
+        "field_path": "description",
+        "quote": "Search a text PDF for keywords and cite the source page. Omit X-Query to split the document for retrieval.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Provider self-submission related to issue #95. Official developer documentation and OpenAPI fetched on 2026-12-26. Free POST /api/v1/pdf only; maintainer review pending."
+  },
+  "metadata": {
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "evidence_type": "docs",
+    "featured": false,
+    "contributor": "iywjd0923-source"
+  }
+}

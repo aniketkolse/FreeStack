@@ -278,6 +278,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'google-slides-development-api',
     'google-photos-photography-api',
     'google-safe-browsing-anti-malware-api',
+    'percentfolio-pdf-evidence-api',
     'pangolinfo-amazon-scraper-api',
   ],
 
