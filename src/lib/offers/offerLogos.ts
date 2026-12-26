@@ -2,6 +2,7 @@ import type { Offer } from '../../types/resource.ts';
 
 const SLUG_TO_LOGO_PATH: Record<string, string> = {
   // AI Models & Specific Model Logos
+  'percentfolio-pdf-evidence-api': '/logos/getdaykit.svg',
   'nvidia-nim-free-api-catalog': '/logos/brand-nvidia.svg',
   'opencode-zen-free-coding-gateway': '/logos/brand-opencode.svg',
   'feweroc-opencode-token-plugin': '/logos/brand-feweroc.png',

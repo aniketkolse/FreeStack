@@ -98,6 +98,12 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
     '/logos/brand-melegaspace.webp'
   );
 
+  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2431);
+  const pdfEvidence = bySlug.get('percentfolio-pdf-evidence-api')!;
+  assert.equal(pdfEvidence.classification.subcategory, 'Documents & Productivity');
+  assert.equal(pdfEvidence.verification.status, 'needs_review');
+  assert.equal(resolveOfferBrandLogoSrc(pdfEvidence), '/logos/getdaykit.svg');
+
   const publicDir = path.resolve(process.cwd(), 'public');
   const openaiSvg = fs.readFileSync(path.join(publicDir, 'logos/brand-openai.svg'), 'utf8');
   assert.ok(openaiSvg.includes('#000000'), 'OpenAI logo must use official #000000 black');
