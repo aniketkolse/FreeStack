@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-mikrotik-mcp",
+    "name": "MikroTik MCP",
+    "slug": "mikrotik-mcp",
+    "provider": "mikrotik-mcp",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Security",
+    "resource_type": "mcp_server",
+    "pricing_model": "open_source",
+    "tags": [
+      "mcp",
+      "security",
+      "developer-tools",
+      "lang:typescript",
+      "scope:local"
+    ]
+  },
+  "description": "Check a RouterOS firewall change before deploying it. Run sample packets against a local export and compare the verdicts with the rules you expect to allow or block traffic.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Local firewall simulation",
+        "value": null,
+        "period": null
+      }
+    ],
+    "requirements": {
+      "account_required": "unknown",
+      "card_required": "unknown",
+      "payment_method_notes": "The local setup guide does not specify a payment card requirement."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": []
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "The local server runs on Bun."
+  },
+  "links": {
+    "official": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+    "signup": null,
+    "documentation": "https://github.com/mikrotik-mcp/mikrotik-mcp/blob/master/docs/content/docs/guides/simulator.md",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "mikrotik-mcp-simulator",
+        "url": "https://github.com/mikrotik-mcp/mikrotik-mcp/blob/master/docs/content/docs/guides/simulator.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "id": "mikrotik-mcp-setup",
+        "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "id": "mikrotik-mcp-license",
+        "url": "https://github.com/mikrotik-mcp/mikrotik-mcp/blob/master/LICENSE",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "mikrotik-mcp-simulator",
+        "field_path": "access.free_limits[0].value",
+        "quote": "Run a set of packets with expected verdicts",
+        "confidence": "high",
+        "notes": "The simulator guide gives no numeric quota for local regression tests."
+      },
+      {
+        "source_id": "mikrotik-mcp-setup",
+        "field_path": "eligibility.conditions",
+        "quote": "Install [Bun](https://bun.sh) and make sure your client can find `bun` on its `PATH`.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "mikrotik-mcp-license",
+        "field_path": "classification.pricing_model",
+        "quote": "MIT License",
+        "confidence": "high"
+      },
+      {
+        "source_id": "mikrotik-mcp-license",
+        "field_path": "access.validity.type",
+        "quote": "Permission is hereby granted, free of charge",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by the maintainer. The example covers local simulation with a supplied configuration and synthetic traffic."
+  },
+  "metadata": {
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "evidence_type": "github_repo",
+    "contributor": "ali-master"
+  }
+}

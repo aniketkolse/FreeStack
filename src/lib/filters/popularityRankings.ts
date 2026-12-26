@@ -188,6 +188,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'seedtopic-mcp',
     'conductor-local-mcp',
     'docflags-mcp-server',
+    'mikrotik-mcp',
     'supaseo-mcp',
   ],
 
