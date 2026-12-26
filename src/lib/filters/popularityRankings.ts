@@ -913,6 +913,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'trippy-network-diagnostics-tui',
     'bandwhich-terminal-bandwidth-utilization',
     'doggo-modern-command-line-dns-client',
+    'vpn-builder-desktop',
   ],
 
   'productivity-collaboration': [
