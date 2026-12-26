@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "screenmint-screenshot-video-api",
+    "name": "Screenmint Screenshot and Video API",
+    "slug": "screenmint-screenshot-video-api",
+    "provider": "Screenmint",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Development",
+    "resource_type": "api",
+    "pricing_model": "free_tier",
+    "tags": [
+      "screenshots",
+      "video",
+      "open-graph",
+      "rest-api",
+      "web-development"
+    ]
+  },
+  "description": "Capture a public web page as a screenshot or scrolling video, or generate an Open Graph card. The REST API returns a hosted URL. A five-second clip uses three of the 100 monthly credits.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Render credits",
+        "value": 100,
+        "period": "per month, resets on the 1st (UTC)"
+      },
+      {
+        "name": "Requests",
+        "value": 10,
+        "period": "per minute per account"
+      },
+      {
+        "name": "Concurrent renders",
+        "value": 1,
+        "period": "at a time per account"
+      },
+      {
+        "name": "Maximum resolution",
+        "value": "1280×1280 pixels",
+        "period": "per viewport"
+      },
+      {
+        "name": "Standard video length",
+        "value": "5 seconds",
+        "period": "per recording"
+      },
+      {
+        "name": "Screenshot or Open Graph card",
+        "value": "1 credit",
+        "period": "per fresh render"
+      },
+      {
+        "name": "Video cost",
+        "value": "1 credit",
+        "period": "per 2 seconds, rounded up"
+      },
+      {
+        "name": "Cached result",
+        "value": "0 credits",
+        "period": "per cache hit"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "New accounts include 100 free renders per month — no card required."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Hosted results have public URLs. Keep secrets out of the pages and URLs you capture.",
+      "Recordings over five seconds and frame-by-frame capture require a paid plan."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Create an account and obtain an API key from the dashboard."
+  },
+  "links": {
+    "official": "https://screenmint.dev/",
+    "signup": "https://screenmint.dev/register",
+    "documentation": "https://screenmint.dev/docs",
+    "pricing": "https://screenmint.dev/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "screenmint-pricing",
+        "url": "https://screenmint.dev/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-26"
+      },
+      {
+        "id": "screenmint-docs",
+        "url": "https://screenmint.dev/docs",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-26"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "100 renders / mo",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.free_limits",
+        "quote": "On the Free plan the quota resets on the 1st of each month (UTC)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "10 requests / min",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "Limits apply per account in fixed one-minute windows",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "simultaneous in-flight renders: 1 on Free",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "Up to 1280×1280 resolution",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "5-second videos",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.free_limits",
+        "quote": "Screenshots and OG cards are 1 credit each.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.free_limits",
+        "quote": "1 credit per 2 seconds (rounded up)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.free_limits",
+        "quote": "Cached renders are free",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "New accounts include 100 free renders per month — no card required.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.requirements.card_required",
+        "quote": "Do I need a credit card for the Free plan? No.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "Create an account and grab your key from the dashboard.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "eligibility.conditions",
+        "quote": "Authenticate every request with an X-API-Key header.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-pricing",
+        "field_path": "access.validity.type",
+        "quote": "you have 100 renders a month for as long as you like.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.restrictions",
+        "quote": "Results are hosted at public URLs",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.restrictions",
+        "quote": "Don’t render URLs that contain secrets",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.restrictions",
+        "quote": "5s (Free), 30s (Starter), 60s (Pro)",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "screenmint-docs",
+        "field_path": "access.restrictions",
+        "quote": "Starter & Pro. Capture frame by frame in the background for smooth video on heavy pages",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted on behalf of Screenmint. The pricing and documentation excerpts were checked on 2026-12-26. Independent review is pending."
+  },
+  "metadata": {
+    "created_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "featured": false,
+    "contributor": "dimaino (Screenmint)",
+    "evidence_type": "pricing_doc"
+  }
+}
