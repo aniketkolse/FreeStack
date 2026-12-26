@@ -24,13 +24,7 @@
   },
   "description": "Set up a VPN in four steps with a free desktop app. Cloudflare and Gcore accounts, permission and quotas are required.",
   "access": {
-    "free_limits": [
-      {
-        "name": "Active local profile",
-        "value": 1,
-        "period": "at a time"
-      }
-    ],
+    "free_limits": [],
     "requirements": {
       "account_required": "required",
       "card_required": "unknown",
@@ -74,13 +68,6 @@
         "source_id": "vpn-builder-docs",
         "field_path": "classification.pricing_model",
         "quote": "The desktop application is free and open source under the MIT license.",
-        "confidence": "high",
-        "notes": null
-      },
-      {
-        "source_id": "vpn-builder-docs",
-        "field_path": "access.free_limits",
-        "quote": "One profile can run at a time.",
         "confidence": "high",
         "notes": null
       },
