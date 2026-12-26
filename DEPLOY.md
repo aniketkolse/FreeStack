@@ -83,7 +83,7 @@ Applied automatically by Cloudflare Pages on every deploy—no manual Cache Rule
 ## 4. Launch-Day SEO, Verification & Backlink Checklist
 
 1. **Verify Live Production Routes (`https://thefreestack.com`):**
-   - `https://thefreestack.com/` (check HTTPS padlock, `8,533` title, zero console/CSP errors)
+   - `https://thefreestack.com/` (check HTTPS padlock, title `FreeStack — Free Dev Tools, AI, MCP, APIs & More`, meta description quoting `8,533`, zero console/CSP errors)
    - `https://www.thefreestack.com/` (redirects `301` → `https://thefreestack.com/`)
    - `https://thefreestack.com/explore`, `/category/mcp`, `/collections/free-llm-apis`, `/offer/supabase-free-plan`
    - `https://thefreestack.com/robots.txt` (`Allow: /` + 15 AI bots + `Sitemap: https://thefreestack.com/sitemap.xml`)

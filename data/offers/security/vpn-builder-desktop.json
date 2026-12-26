@@ -22,7 +22,7 @@
       "os:macos"
     ]
   },
-  "description": "Set up your own VPN in four steps on Windows, macOS or Linux and scan a QR code with a compatible phone app. The software is free. Check provider permission before deploying.",
+  "description": "Set up a VPN in four steps with a free desktop app. Cloudflare and Gcore accounts, permission and quotas are required.",
   "access": {
     "free_limits": [
       {
