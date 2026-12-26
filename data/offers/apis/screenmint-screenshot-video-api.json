@@ -67,7 +67,7 @@
     "requirements": {
       "account_required": "required",
       "card_required": "not_required",
-      "payment_method_notes": "New accounts include 100 free renders per month — no card required."
+      "payment_method_notes": "The free plan includes 100 render credits per month. No card required."
     },
     "validity": {
       "type": "ongoing",
