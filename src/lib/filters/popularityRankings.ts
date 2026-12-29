@@ -1180,6 +1180,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'cssbattle-css-code-golf',
     'seeing-theory-brown-probability',
     'codingkit-docker-tutorial',
+    'nene-im-3d-science-simulators',
     'viewtrace-camera-control-lab',
   ],
 
