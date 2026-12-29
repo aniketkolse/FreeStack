@@ -496,7 +496,7 @@ test('Student Benefits category contains 108 verified offers across 10 subcatego
 test('Learning & Study Materials category contains 121 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
-  const learningOffers = offers.filter((o) => o.classification.category === 'learning');
+  const learningOffers = offers.filter((o) => o.classification.category === 'learning' && o.verification.status === 'verified');
 
   assert.equal(
     learningOffers.length,
