@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "unlimited-ai-image-free",
+    "name": "Unlimited AI Image",
+    "slug": "unlimited-ai-image-free",
+    "provider": "Unlimited AI Image",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "ai-ml",
+    "subcategory": "Image & Video Generation",
+    "resource_type": "software",
+    "pricing_model": "free_tier",
+    "tags": [
+      "modality:image",
+      "ai-image",
+      "image-generation",
+      "no-signup",
+      "browser"
+    ]
+  },
+  "description": "Browser-based AI image generator offering 1 daily watermarked test preview with no sign-up required, alongside paid commercial unlimited plans across multiple image models.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Watermarked test preview",
+        "value": "1 preview",
+        "period": "per day (no sign up)"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The official homepage states \"1 daily watermarked test preview (no sign up)\" and does not explicitly mention payment card rules for the free preview, so card_required is marked unknown."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Free preview is watermarked; commercial unlimited plans start from $99/mo (fair-use limit: up to 1,000 generations/day per workspace)."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://unlimitedaiimage.com/",
+    "signup": null,
+    "documentation": "https://unlimitedaiimage.com/terms",
+    "pricing": "https://unlimitedaiimage.com/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "unlimited-ai-image-home",
+        "url": "https://unlimitedaiimage.com/",
+        "source_type": "other",
+        "checked_at": "2026-12-29"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "unlimited-ai-image-home",
+        "field_path": "access.requirements.account_required",
+        "quote": "1 daily watermarked test preview (no sign up)",
+        "confidence": "high",
+        "notes": "Verbatim hero copy on https://unlimitedaiimage.com/."
+      },
+      {
+        "source_id": "unlimited-ai-image-home",
+        "field_path": "access.free_limits[0]",
+        "quote": "1 daily watermarked test preview (no sign up)",
+        "confidence": "high",
+        "notes": "Daily free test preview quota."
+      },
+      {
+        "source_id": "unlimited-ai-image-home",
+        "field_path": "access.restrictions[0]",
+        "quote": "Commercial unlimited from $99/mo across 11 1K models and 4 tools.",
+        "confidence": "high",
+        "notes": "Verbatim pricing summary on homepage."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submission by the unlimitedaiimage.com team (PR #186). Updated to match schema, exact subcategory, local 64x64 PNG logo, counts, and verbatim evidence claims. Marked needs_review pending maintainer review."
+  },
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "evidence_type": "other",
+    "featured": false,
+    "contributor": "tengbot"
+  }
+}

@@ -1,27 +1,27 @@
 {
-  "totalOffers": 8542,
+  "totalOffers": 8543,
   "verifiedCount": 8345,
-  "needsReviewCount": 197,
+  "needsReviewCount": 198,
   "cardRequiredCounts": {
     "not_required": 8484,
     "required": 27,
-    "unknown": 31
+    "unknown": 32
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8540
+    "unknown": 8541
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8534
+    "unknown": 8535
   },
   "evidenceTypeCounts": {
     "pricing_doc": 193,
     "docs": 1040,
     "github_repo": 7254,
-    "other": 55
+    "other": 56
   },
   "llmStats": {
     "total": 116,
@@ -61,9 +61,9 @@
     {
       "slug": "ai-ml",
       "name": "AI Models",
-      "total": 116,
+      "total": 117,
       "verified": 115,
-      "needsReview": 1,
+      "needsReview": 2,
       "noCard": 116
     },
     {

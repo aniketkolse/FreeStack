@@ -1109,6 +1109,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
   'nexus-shell-mac-ssh': '/logos/nexus-shell.png',
   'codingkit-docker-tutorial': '/logos/codingkit.svg',
+  'unlimited-ai-image-free': '/logos/unlimited-ai-image.png',
   'viewtrace-camera-control-lab': '/logos/viewtrace.svg',
   'conductor-local-mcp': '/logos/conductor.svg',
   'docflags-mcp-server': '/logos/docflags.svg',
