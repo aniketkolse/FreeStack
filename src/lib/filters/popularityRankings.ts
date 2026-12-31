@@ -193,6 +193,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'aigov-core-local-mcp-bridge',
     'logbrew-mcp-server',
     'socialfetch-mcp-server',
+    'mypropedge-mcp',
   ],
 
   'apis-integrations': [

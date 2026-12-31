@@ -1129,6 +1129,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'csv-import-guard': '/logos/csv-import-guard.svg',
   'permitcore-free-license-key-generator': '/logos/permitcore.svg',
   'zipline-github-actions-runners': '/logos/zipline.svg',
+  'mypropedge-mcp': '/logos/mypropedge.svg',
 };
 
 const PROVIDER_FALLBACKS: Array<[RegExp, string]> = [

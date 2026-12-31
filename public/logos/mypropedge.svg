@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="orangeBg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8A3D"/>
+      <stop offset="100%" stop-color="#FF6A00"/>
+    </linearGradient>
+    <filter id="shadowOrange" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#802600" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#orangeBg)"/>
+  <g filter="url(#shadowOrange)" transform="translate(86, 86) scale(2.125)">
+    <!-- Structural Base (White) -->
+    <path d="M24 36C24 29.3726 29.3726 24 36 24H82L52 136H36C29.3726 136 24 130.627 24 124V36Z" fill="#FFFFFF"/>
+    <!-- Inner Dynamic Picket -->
+    <path d="M66 24H88L62 136H40L66 24Z" fill="#FFFFFF" fill-opacity="0.6"/>
+    <!-- The Forward Edge Prism (White with high brilliance) -->
+    <path d="M96 24H124C130.627 24 136 29.3726 136 36V76L102 136H82L112 56L96 24Z" fill="#FFFFFF" fill-opacity="0.95"/>
+    <!-- Sharp Slicing Razor Apex -->
+    <path d="M74 136L136 74V124C136 130.627 130.627 136 124 136H74Z" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "offer-mypropedge-mcp",
+    "name": "MyPropEdge MCP",
+    "slug": "mypropedge-mcp",
+    "provider": "Tickwire Labs",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Finance & Fintech",
+    "resource_type": "mcp_server",
+    "pricing_model": "completely_free",
+    "tags": [
+      "mcp",
+      "no-api-key",
+      "finance",
+      "prop-firm",
+      "trading",
+      "scope:cloud"
+    ]
+  },
+  "description": "Keyless, read-only hosted MCP server exposing prop-firm evaluation rules as structured data: 282 tracked profiles across 56 prop firms with fees, profit targets, drawdown models, and consistency rules. Read-only for research; cannot place, change, or close trades.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Read-only MCP research tools",
+        "value": null,
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "No card required. Public read-only MCP endpoint requires no account or API key."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Read-only for research; cannot place, change, or close trades."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "Open to any MCP client; the hosted endpoint answers the MCP initialize handshake without authentication."
+  },
+  "links": {
+    "official": "https://edge.mypropguard.io",
+    "signup": null,
+    "documentation": "https://edge.mypropguard.io/llms.txt",
+    "pricing": "https://edge.mypropguard.io/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-mypropedge-pricing",
+        "url": "https://edge.mypropguard.io/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-31"
+      },
+      {
+        "id": "src-mypropedge-docs",
+        "url": "https://edge.mypropguard.io/llms.txt",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-31"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-mypropedge-pricing",
+        "field_path": "access.requirements.card_required",
+        "quote": "No card required.",
+        "confidence": "high",
+        "notes": "Verbatim quote from the Free tier on https://edge.mypropguard.io/pricing."
+      },
+      {
+        "source_id": "src-mypropedge-pricing",
+        "field_path": "access.free_limits",
+        "quote": "Read-only MCP research tools",
+        "confidence": "high",
+        "notes": "Verbatim Free-tier feature line on https://edge.mypropguard.io/pricing."
+      },
+      {
+        "source_id": "src-mypropedge-docs",
+        "field_path": "access.restrictions",
+        "quote": "The hosted MCP server is read-only for research and cannot place, change, or close trades.",
+        "confidence": "high",
+        "notes": "Verbatim capability boundary from https://edge.mypropguard.io/llms.txt."
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submitted by Tickwire Labs / MyPropEdge; awaiting maintainer verification."
+  },
+  "metadata": {
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-31",
+    "featured": false,
+    "contributor": "Desmath3"
+  }
+}

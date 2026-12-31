@@ -7,10 +7,10 @@
  * `site-facts.json` and the catalog on disk, so a data refresh fails the suite
  * instead of silently shipping a stale claim.
  */
-export const CATALOG_TOTAL_OFFERS = 8_548;
+export const CATALOG_TOTAL_OFFERS = 8_549;
 export const CATALOG_VERIFIED_OFFERS = 8_351;
-export const CATALOG_NEEDS_REVIEW_OFFERS = 197;
-export const CATALOG_NO_CARD_OFFERS = 8_488;
+export const CATALOG_NEEDS_REVIEW_OFFERS = 198;
+export const CATALOG_NO_CARD_OFFERS = 8_489;
 
 export const formatCatalogCount = (value: number): string => value.toLocaleString('en-US');
 
