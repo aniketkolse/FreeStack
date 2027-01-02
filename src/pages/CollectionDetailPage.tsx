@@ -87,9 +87,13 @@ export function CollectionDetailPage({
     retry,
   } = usePaginatedOffersQuery(effectiveQueryString, 24, { enabled: Boolean(collection) });
 
-  // Build-time summary (full-catalog totals) from /_data/collection-summaries.json,
-  // emitted by scripts/build-pages.ts. Never computed from client-loaded rows.
+  const showPicks = slug === 'best-free-mcp-servers' && !localQuery.trim();
+
+  // Build-time summary (full-catalog totals + compact MCP editorial picks) from
+  // /_data/collection-summaries.json, emitted by scripts/build-pages.ts.
+  // Never computed from client-loaded rows, and avoids downloading catalog-index.json.
   const [summary, setSummary] = useState<CollectionSummaryEntry | null>(null);
+  const picks = showPicks ? (summary?.editorialPicks ?? []) : [];
   useEffect(() => {
     if (!collection) return;
     let active = true;
@@ -246,6 +250,7 @@ export function CollectionDetailPage({
           />
           <input
             type="search"
+            id="collection-search"
             value={localQuery}
             onChange={(e) => setLocalQuery(e.target.value)}
             placeholder={`Filter within ${collection.shortLabel.toLowerCase()}…`}
@@ -291,12 +296,68 @@ export function CollectionDetailPage({
         </p>
       </section>
 
+      {picks.length > 0 && (
+        <section className="bg-daylight rounded-[15px] sm:rounded-[22px] p-3.5 sm:p-6">
+          <h2 className="font-[var(--font-wallop)] font-extrabold text-xl">Recommended MCP servers by task</h2>
+          <ul className="mt-3 space-y-4">
+            {picks.map((pick) => {
+              const safeOfficial =
+                typeof pick.officialUrl === 'string' && pick.officialUrl.startsWith('https://')
+                  ? pick.officialUrl
+                  : null;
+              return (
+                <li key={pick.slug} className="bg-paper rounded-[12px] p-3 sm:p-4 border border-midnight-mouth/8 space-y-1">
+                  <div className="flex flex-wrap items-baseline gap-2">
+                    <span className="font-[var(--font-mono)] text-[11px] uppercase tracking-wider text-ink/65">{pick.task}</span>
+                    <a
+                      className="font-semibold underline text-midnight-mouth"
+                      href={`/offer/${pick.slug}`}
+                      onClick={(e) => go(e, `/offer/${pick.slug}`)}
+                    >
+                      {pick.name}
+                    </a>
+                  </div>
+                  <p className="text-[13px] text-ink/90">{pick.reason}</p>
+                  <p className="text-[12px] text-ink/80"><strong>Setup:</strong> {pick.setup} <strong>Clients:</strong> {pick.supportedClients}</p>
+                  <p className="text-[12px] text-ink/80"><strong>Credentials:</strong> {pick.credentials} <strong>Cost:</strong> {pick.upstreamCost}</p>
+                  <p className="text-[12px] text-ink/80"><strong>Limitations:</strong> {pick.limitations}</p>
+                  <p className="text-[12px] text-ink/75">
+                    {formatCardRequirement(pick.cardRequired)}. Verified {pick.lastVerifiedAt ?? 'date unavailable'}.{' '}
+                    {safeOfficial && (
+                      <a
+                        className="underline"
+                        href={safeOfficial}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Official source
+                      </a>
+                    )}
+                  </p>
+                </li>
+              );
+            })}
+          </ul>
+          <a
+            className="mt-3 inline-block underline font-semibold text-midnight-mouth"
+            href="#collection-results"
+            onClick={(e) => {
+              e.preventDefault();
+              const target = document.getElementById('collection-results');
+              if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                target.focus();
+              }
+            }}
+          >
+            Browse all verified servers
+          </a>
+        </section>
+      )}
+
       {/* Live-proof panels: runnable fetch example (no-key/CORS) and LLM limit table */}
       {(collection.slug === 'no-api-key-apis' || collection.slug === 'cors-enabled-apis') &&
-        items.length > 0 &&
-        !debouncedQuery &&
-        typeof items[0]?.links.official === 'string' &&
-        items[0].links.official.startsWith('https://') && (
+        !debouncedQuery && (
           <section
             aria-label="Try it from your browser"
             className="bg-daylight rounded-[15px] sm:rounded-[22px] p-3.5 sm:p-6 flex flex-col gap-2.5"
@@ -305,13 +366,12 @@ export function CollectionDetailPage({
               Try it from your browser — no key, no server
             </h2>
             <p className="font-[var(--font-inter)] text-[12px] sm:text-[13.5px] leading-[1.5] text-ink/80">
-              Every endpoint in this collection accepts direct browser requests. Paste this into
-              your browser console on any listed API&apos;s documentation page — the example uses{' '}
-              {items[0].identity.name}&apos;s official documentation URL:
+              Fetch a sample post from <a className="underline" href="https://jsonplaceholder.typicode.com/guide/">JSONPlaceholder</a>,
+              a free API for testing with sample data. Check each listing for its own authentication and browser access rules.
             </p>
             <pre className="bg-paper rounded-[12px] p-3 sm:p-4 overflow-x-auto font-[var(--font-mono)] text-[11.5px] sm:text-[12.5px] leading-[1.5] text-midnight-mouth">
-{`// ${items[0].identity.name} — direct fetch, no signup, no API key
-const res = await fetch('${items[0].links.official}');
+{`const res = await fetch('https://jsonplaceholder.typicode.com/posts/1');
+if (!res.ok) throw new Error('Request failed: ' + res.status);
 const data = await res.json();
 console.log(res.status, data);`}
             </pre>
@@ -422,19 +482,19 @@ console.log(res.status, data);`}
         </section>
       )}
 
-      {/* Ranked top-10 proof panel (comparison intent for the Best MCP guide) */}
+      {/* Top-10 directory preview panel (matches directory sort order) */}
       {collection.slug === 'best-free-mcp-servers' && items.length > 0 && !debouncedQuery && (
         <section
-          aria-label="Top 10 free MCP servers ranked"
+          aria-label="Top 10 verified MCP servers by relevance"
           className="bg-daylight rounded-[15px] sm:rounded-[22px] p-3.5 sm:p-6 flex flex-col gap-3"
         >
           <h2 className="font-[var(--font-wallop)] font-extrabold text-[17.5px] sm:text-[24px] leading-[1.15] text-midnight-mouth">
-            Top 10 free MCP servers, ranked
+            Top 10 verified MCP servers by relevance
           </h2>
           <p className="font-[var(--font-inter)] text-[12px] sm:text-[13.5px] leading-[1.5] text-ink/80">
-            Ranked by provider-maintained implementations first, then relevance, no-card access,
-            and verification recency. Install commands and transport details live on each
-            server&apos;s official page — open the listing to inspect before connecting.
+            First 10 listings from the verified MCP directory, ordered by relevance to match the
+            full catalog below. Install commands and transport details live on each server&apos;s
+            official page — open the listing to inspect before connecting.
           </p>
           <div className="overflow-x-auto">
             <table className="w-full min-w-[520px] text-left border-collapse">
@@ -482,7 +542,11 @@ console.log(res.status, data);`}
       {/* Live Offers Grid */}
       <section aria-label={`${collection.name} resources`} className="flex flex-col gap-3 sm:gap-5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="font-[var(--font-wallop)] font-extrabold text-[17.5px] sm:text-[24px] text-midnight-mouth">
+          <h2
+            id="collection-results"
+            tabIndex={-1}
+            className="font-[var(--font-wallop)] font-extrabold text-[17.5px] sm:text-[24px] text-midnight-mouth focus:outline-none focus-visible:ring-2 focus-visible:ring-midnight-mouth rounded"
+          >
             {debouncedQuery
               ? `Matching "${debouncedQuery}" (${total.toLocaleString('en-US')})`
               : `Top ${collection.shortLabel} Resources (${total.toLocaleString('en-US')})`}

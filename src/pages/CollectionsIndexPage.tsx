@@ -133,7 +133,7 @@ export function CollectionsIndexPage({ onNavigate, onBack }: CollectionsIndexPag
             { label: 'Free Alternatives', href: '/alternatives' },
             { label: 'Comparisons', href: '/compare' },
             { label: '$0 Starter Stacks', href: '/stacks' },
-            { label: '2026 Report', href: '/reports/free-tier-state-2026' },
+            { label: 'Live Report', href: '/reports/free-tier-state' },
           ].map((hub) => (
             <a
               key={hub.href}

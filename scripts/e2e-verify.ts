@@ -86,7 +86,8 @@ async function main() {
       facets?: { categorySummary?: { totalInCategory: number } };
     };
     assert.ok(body.total > 0 && body.items.length > 0, 'Expected matching MCP github offers');
-    assert.equal(body.facets?.categorySummary?.totalInCategory, 5002, 'Expected 5,002 total MCP offers');
+    const mcpOfferCount = offers.filter((offer) => offer.classification.category === 'mcp').length;
+    assert.equal(body.facets?.categorySummary?.totalInCategory, mcpOfferCount, 'MCP facet count must match the catalog');
     for (const item of body.items) {
       assert.ok(item.description.length <= 140, 'Card projection description must be <= 140 chars');
       assert.ok(

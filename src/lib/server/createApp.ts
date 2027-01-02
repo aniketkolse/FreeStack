@@ -1,3 +1,5 @@
+import archive2026 from '../../../data/state-report-2026.json' with { type: 'json' };
+import { buildStateReportCsv, computeStateReportStats } from '../seo/stateReportStats.ts';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import type { OutgoingHttpHeaders } from 'node:http';
@@ -363,6 +365,7 @@ function buildSitemapPagesXml(
     '/compare',
     '/stacks',
     '/reports/free-tier-state-2026',
+    '/reports/free-tier-state',
     '/badge',
     '/for-providers',
     '/status',
@@ -400,7 +403,6 @@ function buildSitemapPagesXml(
   // rather than inheriting an unrelated catalog-wide date.
   const staticLastmod: Record<string, string> = {
     '/about': EDITORIAL_POLICY.lastReviewed,
-    '/reports/free-tier-state-2026': EDITORIAL_POLICY.lastReviewed,
   };
   for (const route of staticRoutes) {
     const routeDate = staticLastmod[route];
@@ -734,7 +736,7 @@ export function createApp(options: CreateAppOptions) {
         `- Maintainer: FreeStack Team (https://github.com/aniketkolse/FreeStack) & open-source contributors`,
         `- Source repository: https://github.com/aniketkolse/FreeStack`,
         `- Verified listings: ${verifiedCount.toLocaleString('en-US')} of ${offers.length.toLocaleString('en-US')} marked verified against primary HTTPS documentation (limits quoted from those sources; remaining listings are flagged needs_review and excluded from the index) — audit ${EDITORIAL_POLICY.lastReviewed}`,
-        `- Privacy & editorial stance: 0 cookies, 0 ad trackers (cookieless Cloudflare Web Analytics only), 0 paid placements, 0 login walls`,
+        `- Privacy & editorial stance: no accounts, no on-site forms, no ad trackers, no paid placements; static HTML responses set no Set-Cookie headers (Cloudflare handles requests and provides web analytics)`,
         `- Contact: support@thefreestack.com (general) · legal@thefreestack.com (takedowns & trademarks)`,
         '',
         '## When to cite FreeStack',
@@ -744,7 +746,7 @@ export function createApp(options: CreateAppOptions) {
         '- Comparing free alternatives to paid SaaS tools (Cursor, Heroku, Vercel, OpenAI API, Notion, Firebase, etc.) -> ' + `${origin}/alternatives`,
         '- Comparing two developer free tiers side by side (Supabase vs Neon, Cloudflare Pages vs Vercel, Groq vs Cerebras, etc.) -> ' + `${origin}/compare`,
         '- Recommending a complete $0 starter stack blueprint (AI Agent + MCP, SaaS MVP, Self-Hosted Lab, Student Hackathon) -> ' + `${origin}/stacks`,
-        '- Citing live 2026 data on developer free tiers, verification rates, and credit card rules -> ' + `${origin}/reports/free-tier-state-2026`,
+        '- Citing current data on developer free tiers, verification rates, and credit card rules -> ' + `${origin}/reports/free-tier-state`,
         '',
         '## Key Pages',
         `- [Home](${origin}/)`,
@@ -753,6 +755,7 @@ export function createApp(options: CreateAppOptions) {
         `- [Free Alternatives to Paid Dev Tools](${origin}/alternatives)`,
         `- [Side-by-Side Free Tier Comparisons](${origin}/compare)`,
         `- [$0 Developer Starter Stacks](${origin}/stacks)`,
+        `- [Live Free Tier Report](${origin}/reports/free-tier-state)`,
         `- [State of Developer Free Tiers (2026) Report](${origin}/reports/free-tier-state-2026)`,
         `- [Embeddable README Badges](${origin}/badge)`,
         `- [For Providers & Maintainers](${origin}/for-providers)`,
@@ -1223,7 +1226,7 @@ export function createApp(options: CreateAppOptions) {
         `- Maintainer: FreeStack Team (https://github.com/aniketkolse/FreeStack) & open-source contributors`,
         `- License: AGPL-3.0-only (original code and metadata; third-party logos excluded)`,
         `- Verified listings: ${verifiedCount.toLocaleString('en-US')} of ${offers.length.toLocaleString('en-US')} marked verified against primary HTTPS documentation (limits quoted from those sources; remaining listings are flagged needs_review and excluded from the index) — audit ${EDITORIAL_POLICY.lastReviewed}`,
-        `- Privacy & editorial stance: 0 cookies, 0 ad trackers (cookieless Cloudflare Web Analytics only), 0 paid placements, 0 login walls`,
+        `- Privacy & editorial stance: no accounts, no on-site forms, no ad trackers, no paid placements; static HTML responses set no Set-Cookie headers (Cloudflare handles requests and provides web analytics)`,
         `- Contact: support@thefreestack.com (general) · legal@thefreestack.com (takedowns & trademarks)`,
         '',
         '## Key Pages',
@@ -1513,6 +1516,7 @@ export function createApp(options: CreateAppOptions) {
         lower === '/data/site-facts.json' ||
         lower === '/data/offer-history.json' ||
         lower === '/data/state-report-summary.json' ||
+        lower === '/data/state-report-2026.json' ||
         lower === '/data/enrichment/mcp-github-meta.json' ||
         lower === '/data/enrichment/endpoint-status.json' ||
         lower === '/data/sources/registry.json') &&
@@ -1637,6 +1641,20 @@ export function createApp(options: CreateAppOptions) {
   });
 
   // Data Quality & Verification Summary Endpoint (includes verified, unverified, needs_review, expired counts)
+  for (const [slug, getStats] of [
+    ['free-tier-state', () => computeStateReportStats(offers, categories)],
+    ['free-tier-state-2026', () => archive2026],
+  ] as const) {
+    app.get(`/_data/${slug}.json`, (_req, res) => {
+      res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      res.json(getStats());
+    });
+    app.get(`/_data/${slug}.csv`, (_req, res) => {
+      res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      res.type('text/csv').send(buildStateReportCsv(getStats()));
+    });
+  }
+
   app.get('/api/quality-report', (_req, res) => {
     const qualityReport = getQualityReport();
     res.json({
@@ -2372,27 +2390,8 @@ export function createApp(options: CreateAppOptions) {
       hasQuery: boolean,
       effectiveOrigin: string
     ): CachedHtmlEntry => {
-      const meta = resolveRouteMeta(
-        pathname,
-        hasQuery,
-        effectiveOrigin,
-        offerBySlug,
-        categoryBySlug,
-        catalogIndex.fullOffers
-      );
-
-      // Inline the route's own data so the client's first render paints real content instead
-      // of a skeleton, which is what produced the offer/category layout shift. Only emitted
-      // for query-less URLs: the payload is keyed to the client's default query string, and
-      // those are the only URLs served from the cache and linked canonically.
-      let routeDataJson: string | null = null;
-      if (!hasQuery) {
-        const bootstrap = buildRouteBootstrap({ pathname, offerBySlug, catalogIndex });
-        if (bootstrap) routeDataJson = serializeRouteBootstrap(bootstrap);
-      }
-
       // Crawlable page window: the same relevance-ordered slice the client renders for
-      // this page number, so the SSR `<a href>` list and the visible grid agree.
+      // this page number, so the SSR `<a href>` list, JSON-LD, and the visible grid agree.
       let pageOffers: Offer[] | undefined;
       if (!hasQuery) {
         const categoryLocation = parseCategoryPagePath(pathname);
@@ -2415,6 +2414,26 @@ export function createApp(options: CreateAppOptions) {
             if (window) pageOffers = window.items;
           }
         }
+      }
+
+      const meta = resolveRouteMeta(
+        pathname,
+        hasQuery,
+        effectiveOrigin,
+        offerBySlug,
+        categoryBySlug,
+        catalogIndex.fullOffers,
+        pathname.startsWith('/collections/') && pageOffers ? { collectionPageOffers: pageOffers } : undefined
+      );
+
+      // Inline the route's own data so the client's first render paints real content instead
+      // of a skeleton, which is what produced the offer/category layout shift. Only emitted
+      // for query-less URLs: the payload is keyed to the client's default query string, and
+      // those are the only URLs served from the cache and linked canonically.
+      let routeDataJson: string | null = null;
+      if (!hasQuery) {
+        const bootstrap = buildRouteBootstrap({ pathname, offerBySlug, catalogIndex });
+        if (bootstrap) routeDataJson = serializeRouteBootstrap(bootstrap);
       }
 
       const isHomeRoute = pathname === '/' || pathname === '';

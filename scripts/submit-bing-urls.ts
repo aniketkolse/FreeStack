@@ -108,6 +108,7 @@ function hubRank(url: string): number {
       '/stacks',
       '/alternatives',
       '/compare',
+      '/reports/free-tier-state',
       '/reports/free-tier-state-2026',
       '/badge',
       '/methodology',

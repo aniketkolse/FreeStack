@@ -21,11 +21,8 @@ export interface LegacyRedirect {
 }
 
 export const LEGACY_REDIRECTS: ReadonlyArray<LegacyRedirect> = [
-  // `/data` was a live, indexed Dataset landing page until it was removed on
-  // 2026-12-15. The 2026 free-tier report now carries the `Dataset` JSON-LD and
-  // the downloadable `_data/free-tier-state-2026.{json,csv}` dumps, so it is the
-  // correct permanent successor for any lingering links or index entries.
-  { from: '/data', to: '/reports/free-tier-state-2026', status: 301 },
+  // Keep the former dataset landing page pointed at the current report.
+  { from: '/data', to: '/reports/free-tier-state', status: 301 },
   // `/home` is the conventional homepage alias, never a live FreeStack page.
   // GSC recorded it as the single 404 (not-found export, 2026-12-21) and
   // crawlers/tools/LLMs request it by default; a 301 to `/` removes the dead

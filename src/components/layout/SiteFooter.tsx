@@ -229,12 +229,12 @@ export function SiteFooter({ onNavigate, onOpenReport }: SiteFooterProps) {
                   </li>
                   <li>
                     <a
-                      href="/reports/free-tier-state-2026"
-                      onClick={(e) => go(e, '/reports/free-tier-state-2026')}
-                      {...warmProps('/reports/free-tier-state-2026')}
+                      href="/reports/free-tier-state"
+                      onClick={(e) => go(e, '/reports/free-tier-state')}
+                      {...warmProps('/reports/free-tier-state')}
                       className="inline-flex items-center min-h-[26px] sm:min-h-[30px] py-0.5 font-[var(--font-wallop)] font-semibold text-[12.5px] sm:text-[13.5px] text-midnight-mouth/90 hover:text-midnight-mouth hover:underline underline-offset-4"
                     >
-                      2026 Free Tier Report
+                      Live Free Tier Report
                     </a>
                   </li>
                   <li>

@@ -439,6 +439,10 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
     assert.equal(reportMeta.ogImagePath, '/og/report/free-tier-state-2026.png');
     assert.ok(fs.statSync(path.join(ROOT_DIR, 'public', reportMeta.ogImagePath!)).size < 300 * 1024);
 
+    const liveReportMeta = resolveRouteMeta('/reports/free-tier-state', false, 'https://thefreestack.com', offerBySlug, categoryBySlug);
+    assert.equal(liveReportMeta.ogImagePath, '/og/report/free-tier-state.png');
+    assert.ok(fs.statSync(path.join(ROOT_DIR, 'public', liveReportMeta.ogImagePath!)).size < 300 * 1024);
+
     const colMeta = resolveRouteMeta('/collections/free-llm-apis', false, 'https://thefreestack.com', offerBySlug, categoryBySlug, ALL_OFFERS);
     assert.equal(colMeta.ogImagePath, '/og/collection/free-llm-apis.png');
     assert.ok(fs.statSync(path.join(ROOT_DIR, 'public', colMeta.ogImagePath!)).size < 300 * 1024);
@@ -2872,6 +2876,99 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
       assert.ok(snap.includes('/_data/free-tier-state-2026.json'), 'Report v2 missing JSON link');
       assert.ok(snap.includes('LLM API Quota Distributions'), 'Report v2 missing LLM quota distributions');
     });
+
+    it('keeps the 2026 report tied to its fixed dataset when the live catalog changes (incl. new category & offer)', () => {
+      const extraCategory = {
+        slug: 'extra-cat' as (typeof CATEGORIES)[number]['slug'],
+        name: 'Extra Category',
+        shortName: 'Extra',
+        description: 'Fixture category.',
+        color: 'sky-blue' as const,
+        popular: false,
+        subcategories: [],
+      };
+      const sampleOffer = {
+        ...ALL_OFFERS[0],
+        identity: { ...ALL_OFFERS[0].identity, slug: 'fixture-extra-offer', name: 'Fixture Extra Offer' },
+        classification: { ...ALL_OFFERS[0].classification, category: extraCategory.slug },
+        verification: { ...ALL_OFFERS[0].verification, status: 'verified' as const, last_verified_at: '2027-02-01' },
+      };
+      const context = { categories: [...CATEGORIES, extraCategory], offers: [sampleOffer], offerBySlug, categoryBySlug };
+      const archive = buildRouteSsrSnapshot({ ...context, pathname: '/reports/free-tier-state-2026' });
+      const live = buildRouteSsrSnapshot({ ...context, pathname: '/reports/free-tier-state' });
+      assert.match(archive, /8,548 resources across 11 stack categories/);
+      assert.match(archive, /href="\/_data\/free-tier-state-2026\.json"/);
+      assert.match(live, /1 resources across 12 stack categories/);
+      assert.match(live, /href="\/_data\/free-tier-state\.json"/);
+      assert.match(archive, /FreeStack Team \(2026\)/);
+      assert.match(live, /Live report, latest offer verification 2027-02-01/);
+    });
+
+    it('keeps report JSON-LD Dataset.name and BreadcrumbList clean without brand suffix', () => {
+      for (const route of ['/reports/free-tier-state', '/reports/free-tier-state-2026']) {
+        const meta = resolveRouteMeta(route, false, 'https://thefreestack.com', offerBySlug, categoryBySlug, ALL_OFFERS);
+        const graph = (meta.jsonLd as { '@graph': Array<Record<string, unknown>> })['@graph'];
+        const dataset = graph.find((n) => n['@type'] === 'Dataset');
+        const crumbs = graph.find((n) => n['@type'] === 'BreadcrumbList') as { itemListElement: Array<{ name: string }> };
+        assert.ok(dataset && !String(dataset.name).includes(' | FreeStack'));
+        assert.ok(crumbs && !crumbs.itemListElement[1].name.includes(' | FreeStack'));
+      }
+    });
+
+    it('keeps collection SSR leads verified-only across all 16 collections and homepage verified count honest', () => {
+      const home = buildRouteSsrSnapshot({
+        pathname: '/',
+        categories: CATEGORIES,
+        offers: ALL_OFFERS,
+        offerBySlug,
+        categoryBySlug,
+      });
+      assert.match(home, /Explore all 8,351 verified free resources/);
+      assert.ok(!home.includes('Explore all 8,548 verified free resources'));
+      for (const col of SEO_COLLECTIONS) {
+        const matched = ALL_OFFERS.filter((o) => col.matchesOffer(o));
+        const verified = matched.filter((o) => o.verification.status === 'verified');
+        const snap = buildRouteSsrSnapshot({
+          pathname: `/collections/${col.slug}`,
+          categories: CATEGORIES,
+          offers: ALL_OFFERS,
+          offerBySlug,
+          categoryBySlug,
+        });
+        assert.ok(
+          snap.includes(`${verified.length.toLocaleString('en-US')} verified`),
+          `Collection ${col.slug} SSR must report exact verified count ${verified.length}`
+        );
+        if (matched.length > verified.length) {
+          assert.ok(
+            snap.includes(`${(matched.length - verified.length).toLocaleString('en-US')} awaiting review`),
+            `Collection ${col.slug} SSR must disclose pending count separately`
+          );
+        }
+      }
+    });
+
+    it('uses ordered collectionPageOffers in collection JSON-LD ItemList when supplied', () => {
+      const ordered = ALL_OFFERS.filter((o) => o.classification.category === 'mcp' && o.verification.status === 'verified').slice(-5).reverse();
+      const meta = resolveRouteMeta(
+        '/collections/best-free-mcp-servers',
+        false,
+        'https://thefreestack.com',
+        offerBySlug,
+        categoryBySlug,
+        ALL_OFFERS,
+        { collectionPageOffers: ordered }
+      );
+      const graph = (meta.jsonLd as { '@graph': Array<Record<string, unknown>> })['@graph'];
+      const colNode = graph.find((n) => n['@type'] === 'CollectionPage') as {
+        mainEntity?: { itemListElement: Array<{ item: string }> };
+      };
+      const urls = colNode.mainEntity!.itemListElement.map((e) => e.item);
+      assert.deepEqual(
+        urls,
+        ordered.map((o) => `https://thefreestack.com/offer/${encodeURIComponent(o.identity.slug)}`)
+      );
+    });
   });
 
   describe('Phase 3 distribution: MCP parity, dynamic badges, /for-providers, /status & IndexNow', () => {
@@ -3067,8 +3164,12 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
       );
     });
 
-    it('excludes static directories from Functions while routing /badge/*.svg to Functions', () => {
+    it('excludes static directories from Functions while routing /badge/*.svg to Functions', (t) => {
       const routesPath = path.join(ROOT_DIR, 'dist-pages', '_routes.json');
+      if (!fs.existsSync(routesPath)) {
+        t.skip('requires built dist-pages artifact (run npm run verify:pages)');
+        return;
+      }
       const routes = JSON.parse(fs.readFileSync(routesPath, 'utf-8')) as {
         include: string[];
         exclude: string[];
@@ -3098,15 +3199,19 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
       assert.ok(!routes.exclude.some((p) => matches(p, '/badge/supabase-free-plan.svg')));
     });
 
-    it('emits the legacy redirect map into _redirects so retired pages 301 instead of 404', () => {
+    it('emits the legacy redirect map into _redirects so retired pages 301 instead of 404', (t) => {
       const redirectsPath = path.join(ROOT_DIR, 'dist-pages', '_redirects');
+      if (!fs.existsSync(redirectsPath)) {
+        t.skip('requires built dist-pages artifact (run npm run verify:pages)');
+        return;
+      }
       const redirects = fs.readFileSync(redirectsPath, 'utf-8');
       assert.ok(
-        redirects.includes('/data /reports/free-tier-state-2026 301'),
+        redirects.includes('/data /reports/free-tier-state 301'),
         '_redirects must 301 the retired /data dataset landing page'
       );
       assert.ok(
-        redirects.includes('/data/ /reports/free-tier-state-2026 301'),
+        redirects.includes('/data/ /reports/free-tier-state 301'),
         '_redirects matches exact paths, so the trailing-slash variant needs its own rule'
       );
       assert.ok(redirects.includes('/home / 301'), '_redirects must 301 the /home homepage alias to /');

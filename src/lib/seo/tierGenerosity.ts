@@ -262,7 +262,7 @@ export function collectionTrialWording(rollup: CollectionGenerosityRollup): stri
   const trialNote =
     trialBits.length > 0
       ? `; some entries are ${trialBits.join(' and ')}`
-      : 'all entries are ongoing free tiers';
+      : '; all entries are ongoing free tiers';
 
   const cardBits: string[] = [];
   if (noCard > 0) cardBits.push(`${noCard} no credit card`);

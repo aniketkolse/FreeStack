@@ -6,7 +6,7 @@ import {
   buildCollectionSummaries,
   buildStudentsLead,
 } from './collectionSummary.ts';
-import type { SeoCollectionDefinition } from './collections.ts';
+import { selectMcpEditorialPicks, type SeoCollectionDefinition } from './collections.ts';
 import type { Offer } from '../../types/resource.ts';
 
 const collection: SeoCollectionDefinition = {
@@ -130,4 +130,31 @@ test('buildStudentsLead: verified student-benefits only', () => {
   (b.classification as any).category = 'ai-ml';
   const lead = buildStudentsLead([a, b]);
   assert.equal(lead.total, 1);
+});
+
+test('selectMcpEditorialPicks: requires verified MCP status and substantiated HTTPS evidence', () => {
+  const withEvidence = offer({
+    identity: { ...offer().identity, slug: 'github-mcp-server', name: 'GitHub MCP' },
+    classification: { ...offer().classification, category: 'mcp' },
+    access: { ...offer().access, requirements: { ...offer().access.requirements, card_required: 'unknown' } },
+    evidence: {
+      sources: [{ id: 's1', url: 'https://github.com/github/github-mcp-server', source_type: 'official_repo', checked_at: '2026-12-10' }],
+      claims: [{ source_id: 's1', field_path: 'links.official', quote: 'Official repo', confidence: 'high' }],
+    },
+  });
+  const missingEvidence = offer({
+    identity: { ...offer().identity, slug: 'filesystem-mcp', name: 'Filesystem MCP' },
+    classification: { ...offer().classification, category: 'mcp' },
+    evidence: { sources: [], claims: [] },
+  });
+  const picks = selectMcpEditorialPicks([withEvidence, missingEvidence]);
+  assert.equal(picks.length, 1);
+  assert.equal(picks[0].view.slug, 'github-mcp-server');
+  assert.equal(picks[0].view.cardRequired, 'unknown');
+  assert.deepEqual(selectMcpEditorialPicks([]), []);
+
+  const mcpCol: SeoCollectionDefinition = { ...collection, slug: 'best-free-mcp-servers' };
+  const file = buildCollectionSummaries([withEvidence, missingEvidence], [mcpCol]);
+  assert.equal(file.collections['best-free-mcp-servers'].editorialPicks?.length, 1);
+  assert.equal(file.collections['best-free-mcp-servers'].editorialPicks?.[0].slug, 'github-mcp-server');
 });

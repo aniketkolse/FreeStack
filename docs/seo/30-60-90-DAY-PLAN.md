@@ -1,6 +1,7 @@
 # FreeStack — 30 / 60 / 90-Day Organic Visibility & Distribution Plan
 
-- **Launch Date:** 16 December 2026, 2:30 PM IST
+- **Launch Date:** 16 December 2026, 2:30 PM IST (historical launch snapshot; for the current 2027 rollover roadmap see [2027-rollover-plan.md](./2027-rollover-plan.md))
+- **Note on Historical Figures:** Week 1 launch counts below (`8,459` / `5,000` / `108`) reflect the Dec 16 launch announcement. Current catalog counts live in `data/site-facts.json` and `/reports/free-tier-state`.
 - **Goal:** Build durable non-brand rankings, AI citation share, and genuine developer backlinks without spam, fake reviews, or paid link schemes.
 
 ---

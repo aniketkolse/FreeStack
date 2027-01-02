@@ -55936,6 +55936,7 @@
     },
     "description": "REST API for Stack Exchange Q&A sites (including Stack Overflow): JSON access to questions, answers, users and tags, with app request keys increasing throttle quota.",
     "access": {
+      "quotas": { "rpd": 10000 },
       "free_limits": [
         {
           "name": "Daily request quota",

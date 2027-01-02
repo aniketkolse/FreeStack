@@ -1,5 +1,6 @@
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
+import archive2026 from '../data/state-report-2026.json' with { type: 'json' };
 import type { AddressInfo } from 'node:net';
 import path from 'node:path';
 import zlib from 'node:zlib';
@@ -488,12 +489,14 @@ async function main() {
   const reportStats = computeStateReportStats(offers, categories);
   writeFileEnsureDir(
     path.join(dataDir, 'free-tier-state-2026.json'),
-    JSON.stringify(reportStats, null, 2)
+    JSON.stringify(archive2026, null, 2)
   );
   writeFileEnsureDir(
     path.join(dataDir, 'free-tier-state-2026.csv'),
-    buildStateReportCsv(reportStats)
+    buildStateReportCsv(archive2026)
   );
+  writeFileEnsureDir(path.join(dataDir, 'free-tier-state.json'), JSON.stringify(reportStats, null, 2));
+  writeFileEnsureDir(path.join(dataDir, 'free-tier-state.csv'), buildStateReportCsv(reportStats));
   const badgeIndex = buildBadgeIndex(offers, SEO_COLLECTIONS);
   writeFileEnsureDir(path.join(dataDir, 'badge-index.json'), JSON.stringify(badgeIndex));
   const collectionSummaries = buildCollectionSummaries(offers, SEO_COLLECTIONS);
@@ -521,18 +524,6 @@ async function main() {
 
   // 5. Pre-render every canonical route with full SEO meta, JSON-LD, SSR snapshot, and route bootstrap
   const renderRoute = (pathname: string): string => {
-    const meta = resolveRouteMeta(
-      pathname,
-      false,
-      SITE_URL,
-      offerBySlug,
-      categoryBySlug,
-      catalogIndex.fullOffers
-    );
-
-    const bootstrap = buildRouteBootstrap({ pathname, offerBySlug, catalogIndex });
-    const routeDataJson = bootstrap ? serializeRouteBootstrap(bootstrap) : null;
-
     let pageOffers: Offer[] | undefined;
     const categoryLocation = parseCategoryPagePath(pathname);
     if (categoryLocation && categoryBySlug.has(categoryLocation.slug as CategorySlug)) {
@@ -554,6 +545,19 @@ async function main() {
         if (window) pageOffers = window.items;
       }
     }
+
+    const meta = resolveRouteMeta(
+      pathname,
+      false,
+      SITE_URL,
+      offerBySlug,
+      categoryBySlug,
+      catalogIndex.fullOffers,
+      pathname.startsWith('/collections/') && pageOffers ? { collectionPageOffers: pageOffers } : undefined
+    );
+
+    const bootstrap = buildRouteBootstrap({ pathname, offerBySlug, catalogIndex });
+    const routeDataJson = bootstrap ? serializeRouteBootstrap(bootstrap) : null;
 
     if (pathname === '/' && homeSsrBody) {
       return injectHtmlMeta(baseTemplateHtml, meta, homeSsrBody, {
@@ -626,6 +630,7 @@ async function main() {
     '/compare',
     '/stacks',
     '/reports/free-tier-state-2026',
+    '/reports/free-tier-state',
     '/badge',
     '/for-providers',
     '/status',
@@ -848,6 +853,7 @@ async function main() {
     'compare.html',
     'stacks.html',
     'reports/free-tier-state-2026.html',
+    'reports/free-tier-state.html',
     'badges/listed-on-freestack.svg',
     'badges/verified-free-tier.svg',
     'badges/no-credit-card.svg',
@@ -895,6 +901,9 @@ async function main() {
   }
   if (!fs.existsSync(path.join(OUT_DIR, 'og', 'report', 'free-tier-state-2026.png'))) {
     throw new Error('Missing generated report OG image: og/report/free-tier-state-2026.png');
+  }
+  if (!fs.existsSync(path.join(OUT_DIR, 'og', 'report', 'free-tier-state.png'))) {
+    throw new Error('Missing generated report OG image: og/report/free-tier-state.png');
   }
   if (!fs.existsSync(path.join(OUT_DIR, 'og', 'collection', 'free-llm-apis.png'))) {
     throw new Error('Missing generated collection OG image: og/collection/free-llm-apis.png');

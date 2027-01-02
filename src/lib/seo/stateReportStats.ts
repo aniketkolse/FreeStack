@@ -23,6 +23,11 @@ export interface CategoryStatRow {
 }
 
 export interface StateReportStats {
+  edition?: string;
+  sourceRevision?: string;
+  cutoffDate?: string;
+  method?: string;
+  trialOnlyOffers?: number;
   totalOffers: number;
   verifiedCount: number;
   needsReviewCount: number;
@@ -160,6 +165,8 @@ export function computeStateReportStats(
   };
 
   return {
+    edition: 'live',
+    trialOnlyOffers: offers.filter((o) => o.classification.pricing_model === 'free_trial').length,
     totalOffers: offers.length,
     verifiedCount,
     needsReviewCount,

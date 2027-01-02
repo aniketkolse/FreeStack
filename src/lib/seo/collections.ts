@@ -35,6 +35,109 @@ export interface SeoCollectionDefinition {
   matchesOffer: (offer: Offer) => boolean;
 }
 
+export interface McpEditorialPickMeta {
+  slug: string;
+  task: string;
+  reason: string;
+  setup: string;
+  supportedClients: string;
+  credentials: string;
+  limitations: string;
+  upstreamCost: string;
+}
+
+export interface McpEditorialPickView {
+  slug: string;
+  name: string;
+  provider: string;
+  task: string;
+  reason: string;
+  setup: string;
+  supportedClients: string;
+  credentials: string;
+  limitations: string;
+  upstreamCost: string;
+  cardRequired: Offer['access']['requirements']['card_required'];
+  lastVerifiedAt: string | null;
+  officialUrl: string;
+}
+
+export const MCP_EDITORIAL_PICKS: readonly McpEditorialPickMeta[] = [
+  {
+    slug: 'mcp-microsoft-playwright-mcp',
+    task: 'Browser automation',
+    reason: 'Interact with web pages through structured accessibility snapshots via Microsoft’s Playwright MCP repository.',
+    setup: 'Runs locally or in cloud MCP setups (cross-platform; see official repo README).',
+    supportedClients: 'Claude Desktop, Cursor, Windsurf, and VS Code MCP clients.',
+    credentials: 'No account or credit card required to install or run.',
+    limitations: 'Use an isolated browser session when testing live websites or untrusted pages.',
+    upstreamCost: 'Open-source server ($0); accessed websites follow their own terms.',
+  },
+  {
+    slug: 'github-mcp-server',
+    task: 'Repository access',
+    reason: 'Official GitHub MCP server to read repositories, manage issues and pull requests, inspect Actions workflows, and search code.',
+    setup: 'Free MIT-licensed binary or Docker image.',
+    supportedClients: 'MCP-compatible coding assistants and agents.',
+    credentials: 'Free GitHub account plus a Personal Access Token (PAT) or OAuth token; no card required.',
+    limitations: 'Subject to GitHub API rate limits (5,000 requests/hour for personal tokens).',
+    upstreamCost: 'Server is MIT open source ($0); repository access depends on your GitHub plan and token scopes.',
+  },
+  {
+    slug: 'filesystem-mcp',
+    task: 'Local file access',
+    reason: 'Read and write local files using the Model Context Protocol reference filesystem server over stdio.',
+    setup: 'Local stdio transport; configure explicitly allowed directories.',
+    supportedClients: 'Claude, Cursor, and VS Code MCP clients.',
+    credentials: 'No account, API credentials, or credit card required.',
+    limitations: 'Grant access only to the specific folders required for the task.',
+    upstreamCost: 'No hosted service or upstream API billing required.',
+  },
+];
+
+function hasSubstantiatedEvidence(offer: Offer): boolean {
+  const sources = offer.evidence?.sources ?? [];
+  const claims = offer.evidence?.claims ?? [];
+  const hasOfficialHttpsSource = sources.some(
+    (s) => typeof s.url === 'string' && s.url.startsWith('https://')
+  );
+  return hasOfficialHttpsSource && claims.length > 0;
+}
+
+export function toMcpEditorialPickView(
+  offer: Offer,
+  meta: McpEditorialPickMeta
+): McpEditorialPickView {
+  return {
+    slug: offer.identity.slug,
+    name: offer.identity.name,
+    provider: offer.identity.provider,
+    task: meta.task,
+    reason: meta.reason,
+    setup: meta.setup,
+    supportedClients: meta.supportedClients,
+    credentials: meta.credentials,
+    limitations: meta.limitations,
+    upstreamCost: meta.upstreamCost,
+    cardRequired: offer.access.requirements.card_required,
+    lastVerifiedAt: offer.verification.last_verified_at,
+    officialUrl: offer.links.official,
+  };
+}
+
+export function selectMcpEditorialPicks(offers: readonly Offer[]) {
+  return MCP_EDITORIAL_PICKS.flatMap((meta) => {
+    const offer = offers.find(
+      (item) =>
+        item.identity.slug === meta.slug &&
+        item.classification.category === 'mcp' &&
+        item.verification.status === 'verified' &&
+        hasSubstantiatedEvidence(item)
+    );
+    return offer ? [{ offer, ...meta, view: toMcpEditorialPickView(offer, meta) }] : [];
+  });
+}
+
 export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
   {
     slug: 'no-credit-card',
@@ -130,11 +233,11 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     shortLabel: 'CORS-Enabled APIs',
     title: 'Free CORS-Enabled Public APIs for Web Apps | FreeStack',
     description:
-      'Discover 1,090+ free CORS-enabled public APIs you can call directly from browser JavaScript, React, and Vue apps without a backend proxy.',
+      'Discover free CORS-enabled public APIs you can call directly from browser JavaScript, React, and Vue apps without a backend proxy.',
     heroEyebrow: 'Frontend-Ready APIs',
     heroHeading: 'Free CORS-Enabled Public APIs for Browser Apps',
     heroSummary:
-      'Skip backend proxy boilerplate. Browse 1,099 free APIs with Cross-Origin Resource Sharing (CORS) enabled so fetch() works directly from React, Vue, Svelte, or static sites.',
+      'Skip backend proxy boilerplate. Browse free APIs with Cross-Origin Resource Sharing (CORS) enabled so fetch() works directly from React, Vue, Svelte, or static sites.',
     editorialIntro:
       'Nothing slows down a frontend project faster than hitting blocked cross-origin requests in the browser console. Every API listed here carries verified CORS support metadata so frontend engineers and students can query real data straight from static sites hosted on GitHub Pages, Cloudflare Pages, Netlify, or Vercel.',
     apiQueryString: 'category=apis-integrations&tag=cors-enabled&sort=relevance',
@@ -188,7 +291,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     accentColor: 'bubblegum-pink',
     keywords: [
       'free AI API no credit card',
-      'best free LLM API 2026',
+      'best free LLM APIs',
       'free LLM API rate limits',
       'OpenAI compatible free API',
       'free text and vision LLM API',
@@ -270,21 +373,17 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     slug: 'best-free-mcp-servers',
     name: 'Best Free MCP Servers',
     shortLabel: 'Best Free MCP',
-    title: 'Best Free MCP Servers (2026) | FreeStack',
-    description:
-      'The best free MCP servers for Claude and Cursor in 2026: official builds, no card required, ranked by verification recency and access rules.',
-    heroEyebrow: 'Ranked & Verified',
+    title: 'Best Free MCP Servers | FreeStack',
+    description: 'Find verified MCP servers by task. Compare browser automation, repository access and local file tools, then explore the complete catalog.',
+    heroEyebrow: 'Editorial Picks & Verified Listings',
     heroHeading: 'Best Free MCP Servers for Claude & Cursor',
-    heroSummary:
-      'Start with the MCP servers developers actually finish setting up: provider-maintained implementations first, no credit card to run them, and every listing rechecked against its official source.',
-    editorialIntro:
-      'Picking an MCP server is mostly about maintenance and access rules, not feature lists. This guide ranks free MCP servers by whether the provider maintains them directly, whether running them needs a payment card or only the underlying service\u2019s own free tier, and how recently each listing was verified against official documentation. Start from the top of the list, check the auth and transport notes on each detail page, and prefer official implementations for tools that can touch your filesystem, credentials, or production data.',
+    heroSummary: 'Find editorial picks by task and search the full directory of verified MCP servers.',
+    editorialIntro: 'The picks cover distinct workflows. The full directory is sorted by relevance. Check official documentation for client support, authentication and any separate service charges.',
     apiQueryString: 'category=mcp&status=verified&sort=relevance',
     parentCategory: 'mcp',
     accentColor: 'grass-green',
     keywords: [
       'best free MCP servers',
-      'best MCP servers 2026',
       'top MCP servers for Claude',
       'MCP servers for Cursor',
       'free MCP servers no credit card',
@@ -292,19 +391,19 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     relatedSlugs: ['official-mcp-servers', 'typescript-mcp-servers', 'python-mcp-servers', 'local-mcp-servers'],
     faqs: [
       {
-        question: 'What are the best free MCP servers in 2026?',
+        question: 'Which MCP server should I choose?',
         answer:
-          'The strongest free MCP servers are the ones maintained by the platform they connect to — provider-maintained implementations stay current with the underlying API and tool schemas. This list ranks verified servers by official-implementation status, card requirements, and verification recency, so the top entries are the safest starting points for Claude Desktop, Claude Code, and Cursor.',
+          'Choose a server for the task you need and check its client support and permissions before connecting it.',
       },
       {
-        question: 'Do these MCP servers really need no credit card?',
+        question: 'How can I check the payment card requirement?',
         answer:
-          'Each listing shows its payment card rule explicitly. Servers that are open-source and run locally need no card at all; servers that proxy a hosted SaaS inherit that service\u2019s free-tier and card rules, which are recorded on the detail page — unknown rules are labeled unknown, never guessed.',
+          'Check the card rule on the listing. Local software may still connect to a hosted service with separate billing requirements. If the provider does not state a rule, the listing marks it unknown.',
       },
       {
         question: 'How does FreeStack rank these MCP servers?',
         answer:
-          'Ranking combines provider-maintained (official) implementations first, then relevance to developer workflows, no-card access, and how recently the listing was checked against official HTTPS documentation. Sponsored placement is never sold, and every server links to its official source so you can audit the claim yourself.',
+          'The recommendations are editorial picks by task. The complete directory is sorted by relevance.',
       },
     ],
     matchesOffer: (o) =>
@@ -504,7 +603,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     accentColor: 'grass-green',
     keywords: [
       'free PostgreSQL database no credit card',
-      'free serverless database 2026',
+      'free serverless databases',
       'free Redis and MongoDB hosting',
       'free backend hosting for side projects',
       'Supabase Neon Turso free tier limits',
@@ -551,7 +650,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'always free cloud hosting',
       'free static and serverless hosting',
       'Cloudflare Pages Vercel Netlify free limits',
-      'free backend hosting 2026',
+      'free backend hosting',
       'permanent free tier cloud platforms',
     ],
     relatedSlugs: ['free-databases-no-card', 'no-credit-card', 'cors-enabled-apis', 'student-no-edu'],
@@ -769,7 +868,7 @@ export function getSeoCollectionBySlug(slug: string): SeoCollectionDefinition | 
 
 /**
  * Returns the most relevant curated SEO collections for a given offer,
- * creating strong semantic internal links from all 7,881 offer pages up to key hubs.
+ * creating strong semantic internal links from offer pages up to key hubs.
  */
 export function getMatchingCollectionsForOffer(
   offer: Offer,

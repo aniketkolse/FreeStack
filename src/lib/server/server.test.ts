@@ -559,13 +559,13 @@ describe('FreeStack Server Security & API Hardening (Phase 2 & 6)', () => {
   it('301s permanently retired routes to their canonical successor and keeps never-existing paths at 404', async () => {
     const retired = await fetch(`${baseUrl}/data`, { redirect: 'manual' });
     assert.equal(retired.status, 301);
-    assert.equal(retired.headers.get('location'), '/reports/free-tier-state-2026');
+    assert.equal(retired.headers.get('location'), '/reports/free-tier-state');
 
     const retiredWithQuery = await fetch(`${baseUrl}/data?utm_source=legacy`, { redirect: 'manual' });
     assert.equal(retiredWithQuery.status, 301);
     assert.equal(
       retiredWithQuery.headers.get('location'),
-      '/reports/free-tier-state-2026?utm_source=legacy'
+      '/reports/free-tier-state?utm_source=legacy'
     );
 
     // A URL that was never live must stay a real 404, not a speculative redirect.
@@ -575,7 +575,7 @@ describe('FreeStack Server Security & API Hardening (Phase 2 & 6)', () => {
     // Trailing-slash variant must reach the successor in one hop, not 404.
     const retiredSlash = await fetch(`${baseUrl}/data/`, { redirect: 'manual' });
     assert.equal(retiredSlash.status, 301);
-    assert.equal(retiredSlash.headers.get('location'), '/reports/free-tier-state-2026');
+    assert.equal(retiredSlash.headers.get('location'), '/reports/free-tier-state');
 
     // Homepage alias: `/home` (and its trailing-slash form) 301s to `/`,
     // preserving any query string, without capturing near-miss paths.

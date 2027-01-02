@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { CategoryColorToken, Offer } from '../src/types/resource.ts';
 import { loadOffersFromDisk } from '../src/lib/data/nodeLoader.ts';
+import archive2026 from '../data/state-report-2026.json' with { type: 'json' };
 import { compareOffersByPopularity } from '../src/lib/filters/popularityRankings.ts';
 import { SEO_COLLECTIONS } from '../src/lib/seo/collections.ts';
 import { ALTERNATIVE_HUBS, COMPARISON_HUBS, STACK_BLUEPRINTS } from '../src/lib/seo/seoHubs.ts';
@@ -926,9 +927,12 @@ async function main() {
   const STACKS_ONLY = process.argv.includes('--stacks-only');
   const COMPARE_ONLY = process.argv.includes('--compare-only');
   const HUBS_ONLY = process.argv.includes('--hubs-only');
-  const PARTIAL_MODE = STACKS_ONLY || COMPARE_ONLY || HUBS_ONLY;
+  const REPORTS_MCP_ONLY = process.argv.includes('--reports-and-mcp-only');
+  const PARTIAL_MODE = STACKS_ONLY || COMPARE_ONLY || HUBS_ONLY || REPORTS_MCP_ONLY;
 
   const runCore = !PARTIAL_MODE;
+  const runReports = !PARTIAL_MODE || REPORTS_MCP_ONLY;
+  const runCollections = !PARTIAL_MODE || REPORTS_MCP_ONLY;
   const runStacks = !PARTIAL_MODE || STACKS_ONLY;
   const runCompare = !PARTIAL_MODE || COMPARE_ONLY;
   const runHubs = !PARTIAL_MODE || HUBS_ONLY;
@@ -949,36 +953,62 @@ async function main() {
 
   const jobs: AnyOgJob[] = [];
 
-  // 1. Annual Report OG image
-  if (runCore)
-  jobs.push({
-    outPath: path.join(PUBLIC_OG_DIR, 'report', 'free-tier-state-2026.png'),
-    eyebrow: '2026 Open Data Report',
-    title: 'State of Developer Free Tiers',
-    subtitle: `Audited across ${formatCatalogCount(CATALOG_TOTAL_OFFERS)} tools: verification ratios, card rules & category breakdowns.`,
-    pills: [
-      `${formatCatalogCount(CATALOG_VERIFIED_OFFERS)} Verified`,
-      `${formatCatalogCount(CATALOG_NO_CARD_OFFERS)} No Card`,
-      'Official Sources',
-    ],
-    accentToken: 'grass-green',
-    sideValue: '2026',
-    sideLabel: 'Catalog Audit',
-  });
+  // 1. Report OG images (frozen 2026 archive + live report)
+  if (runReports) {
+    jobs.push({
+      outPath: path.join(PUBLIC_OG_DIR, 'report', 'free-tier-state-2026.png'),
+      eyebrow: '2026 Year-End Archive',
+      title: 'State of Developer Free Tiers',
+      subtitle: `Frozen snapshot (${archive2026.cutoffDate ?? '2026-12-31'}, rev ${archive2026.sourceRevision ?? '66d8079'}): ${formatCatalogCount(archive2026.totalOffers)} listings audited.`,
+      pills: [
+        `${formatCatalogCount(archive2026.verifiedCount)} Verified`,
+        `${formatCatalogCount(archive2026.cardRequiredCounts.not_required)} No Card`,
+        'Fixed Archive',
+      ],
+      accentToken: 'grass-green',
+      sideValue: '2026',
+      sideLabel: 'Archive Edition',
+    });
+    jobs.push({
+      outPath: path.join(PUBLIC_OG_DIR, 'report', 'free-tier-state.png'),
+      eyebrow: 'Live Catalog Report',
+      title: 'State of Developer Free Tiers',
+      subtitle: `Current catalog across ${formatCatalogCount(CATALOG_TOTAL_OFFERS)} listings: verification rates, card rules & category breakdowns.`,
+      pills: [
+        `${formatCatalogCount(CATALOG_VERIFIED_OFFERS)} Verified`,
+        `${formatCatalogCount(CATALOG_NO_CARD_OFFERS)} No Card`,
+        'Updated Live',
+      ],
+      accentToken: 'sky-blue',
+      sideValue: 'LIVE',
+      sideLabel: 'Catalog Report',
+    });
+  }
 
-  // 2. All curated Collection OG images
+  // 2. All curated Collection OG images (or best-free-mcp-servers in --reports-and-mcp-only)
   const collectionSlugs: string[] = [];
-  if (runCore) {
+  if (runCollections) {
     for (const col of SEO_COLLECTIONS) {
+      if (REPORTS_MCP_ONLY && col.slug !== 'best-free-mcp-servers') continue;
       const count = offers.filter((o) => col.matchesOffer(o)).length;
+      const verifiedCount = offers.filter(
+        (o) => o.verification.status === 'verified' && col.matchesOffer(o)
+      ).length;
       jobs.push({
         outPath: path.join(PUBLIC_OG_DIR, 'collection', `${col.slug}.png`),
         eyebrow: col.heroEyebrow,
         title: col.heroHeading,
         subtitle: col.description,
-        pills: ['Zero Trial Bait', 'Official Docs Cited', `${formatCatalogCount(count)} Listings`],
+        pills:
+          col.slug === 'best-free-mcp-servers'
+            ? ['Editorial Picks', 'Relevance-Sorted', `${formatCatalogCount(verifiedCount)} Verified`]
+            : [
+                'Official Docs Cited',
+                `${formatCatalogCount(verifiedCount)} Verified`,
+                `${formatCatalogCount(count)} Total`,
+              ],
         accentToken: col.accentColor,
-        sideValue: formatCatalogCount(count),
+        sideValue: formatCatalogCount(verifiedCount),
         sideLabel: col.shortLabel,
       });
       collectionSlugs.push(col.slug);
@@ -1130,7 +1160,7 @@ async function main() {
       verified: CATALOG_VERIFIED_OFFERS,
       noCard: CATALOG_NO_CARD_OFFERS,
     },
-    report: [...CUSTOM_REPORT_OG_SLUGS].sort(),
+    report: ['free-tier-state', 'free-tier-state-2026'],
     collections: effectiveCollectionSlugs.slice().sort(),
     stacks: effectiveStackSlugs.slice().sort(),
     offers: effectiveOfferSlugs.slice().sort(),
@@ -1150,6 +1180,7 @@ async function main() {
  * Lists slugs that have dedicated static 1200x630 PNG OG images under /og/.
  */
 export const CUSTOM_REPORT_OG_SLUGS: ReadonlySet<string> = new Set([
+  'free-tier-state',
   'free-tier-state-2026',
 ]);
 
@@ -1176,7 +1207,7 @@ ${effectiveOfferSlugs.map((s) => `  '${s}',`).join('\n')}
   fs.writeFileSync(MANIFEST_PATH, manifestSource, 'utf-8');
 
   console.log(
-    `[og] Generated ${totalFiles} PNGs (${runCore ? 1 : 0} report, ${collectionSlugs.length} collections, ${stackSlugs.length} stacks, ${altSlugs.length} alternatives, ${compareSlugs.length} comparisons, ${offerSlugs.length} offers). Max=${(maxSize / 1024).toFixed(1)} KB, Avg=${(sumSize / totalFiles / 1024).toFixed(1)} KB, Total=${(sumSize / 1048576).toFixed(2)} MB.`
+    `[og] Generated ${totalFiles} PNGs (${runCore ? 2 : 0} report, ${collectionSlugs.length} collections, ${stackSlugs.length} stacks, ${altSlugs.length} alternatives, ${compareSlugs.length} comparisons, ${offerSlugs.length} offers). Max=${(maxSize / 1024).toFixed(1)} KB, Avg=${(sumSize / totalFiles / 1024).toFixed(1)} KB, Total=${(sumSize / 1048576).toFixed(2)} MB.`
   );
 }
 

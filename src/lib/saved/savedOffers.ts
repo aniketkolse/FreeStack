@@ -86,12 +86,17 @@ function readStoredSavedSlugs(): string[] {
   }
 }
 
+export function notifySavedOffersChanged(): void {
+  if (typeof window === 'undefined') return;
+  window.dispatchEvent(new CustomEvent(SAVED_OFFERS_EVENT));
+}
+
 function writeStoredSavedSlugs(slugs: string[]): void {
   if (typeof window === 'undefined') return;
   try {
     const bounded = slugs.filter((s) => SAFE_SLUG_REGEX.test(s)).slice(0, MAX_SAVED_OFFERS);
     window.localStorage.setItem(SAVED_OFFERS_STORAGE_KEY, JSON.stringify(bounded));
-    window.dispatchEvent(new CustomEvent(SAVED_OFFERS_EVENT));
+    notifySavedOffersChanged();
   } catch {
     // Ignore storage quota or private-browsing errors
   }

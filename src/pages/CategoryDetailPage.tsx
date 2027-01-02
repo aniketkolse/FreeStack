@@ -1242,15 +1242,15 @@ export function CategoryDetailPage({
             $0 Starter Stacks
           </a>
           <a
-            href="/reports/free-tier-state-2026"
+            href="/reports/free-tier-state"
             onClick={(e) => {
               e.preventDefault();
-              onNavigate('/reports/free-tier-state-2026');
+              onNavigate('/reports/free-tier-state');
             }}
-            onMouseEnter={() => prefetchRouteWithData('/reports/free-tier-state-2026')}
+            onMouseEnter={() => prefetchRouteWithData('/reports/free-tier-state')}
             className="inline-flex items-center gap-1 underline underline-offset-4 hover:opacity-75 min-h-[32px]"
           >
-            2026 Report
+            Live Report
           </a>
         </div>
       </section>

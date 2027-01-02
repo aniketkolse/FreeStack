@@ -168,8 +168,8 @@ export function StatusPage({ onNavigate, onBack }: StatusPageProps) {
           ))}
         </ul>
         <div className="pt-1 flex flex-wrap gap-3 text-[12.5px] font-[var(--font-wallop)] font-semibold text-midnight-mouth">
-          <a href="/reports/free-tier-state-2026" onClick={(e) => go(e, '/reports/free-tier-state-2026')} className="underline underline-offset-4">
-            2026 Free Tier Report
+          <a href="/reports/free-tier-state" onClick={(e) => go(e, '/reports/free-tier-state')} className="underline underline-offset-4">
+            Live Free Tier Report
           </a>
           <a href="/changelog" onClick={(e) => go(e, '/changelog')} className="underline underline-offset-4">
             Verification Changelog

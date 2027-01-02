@@ -65,7 +65,7 @@ export function resolvePrefetchPlan(rawPath: string): PrefetchPlan {
     return { routeKey: 'stacks' };
   }
 
-  if (pathname === '/reports/free-tier-state-2026') {
+  if ((pathname === '/reports/free-tier-state-2026' || pathname === '/reports/free-tier-state')) {
     return { routeKey: 'state-report' };
   }
 

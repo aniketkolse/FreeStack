@@ -160,7 +160,7 @@ function buildDocumentLines(input: PrivacyPdfExportInput): PdfLine[] {
     spaceAfter: 4,
   });
   lines.push({
-    text: 'HTTP Cookies Set by FreeStack: 0 (Verified live responses set no Set-Cookie headers; no cookie banner required)',
+    text: 'HTTP Cookies Observed on Static Responses: 0 Set-Cookie headers (browser storage and analytics applicability depend on local law)',
     font: 'F1',
     size: 10,
     indent: 8,

@@ -3,6 +3,7 @@
  * Lists slugs that have dedicated static 1200x630 PNG OG images under /og/.
  */
 export const CUSTOM_REPORT_OG_SLUGS: ReadonlySet<string> = new Set([
+  'free-tier-state',
   'free-tier-state-2026',
 ]);
 

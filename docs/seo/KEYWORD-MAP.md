@@ -1,6 +1,6 @@
 # FreeStack — Keyword-to-Page Architecture Map
 
-- **Last Updated:** 2026-12-14
+- **Last Updated:** 2027-01-02
 - **Note on Search Volume:** No third-party keyword tool (Ahrefs/Semrush) was queried; therefore **zero search volumes are fabricated**. Clusters are prioritized by developer intent, competitive gap vs. the 6 audited competitors, and FreeStack's verified catalog inventory.
 
 ---
@@ -9,7 +9,7 @@
 
 | Cluster | Primary Target Keywords (Non-Brand) | Search Intent | Canonical FreeStack URL | Supporting Internal Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **Core Directory** | `free developer tools`, `free dev tools directory`, `free developer tools no credit card`, `free-for.dev alternative` | Discovery / Comparison | `/` & `/explore` | `/collections/no-credit-card`, `/categories`, `/about` |
+| **Core Directory** | `free developer tools`, `free dev tools directory`, `free developer tools no credit card`, `free-for.dev alternative` | Discovery / Comparison | `/` | `/collections/no-credit-card`, `/categories`, `/about` |
 | **No Credit Card** | `free developer tools without credit card`, `free cloud tools no credit card`, `always free tools no card` | Constraint / Transactional | `/collections/no-credit-card` | `/collections/free-databases-no-card`, `/collections/always-free-cloud` |
 | **Free AI & LLM APIs** | `free AI APIs`, `free LLM API no credit card`, `free AI tools for developers`, `free Gemini Groq OpenRouter API limits` | Developer Integration | `/collections/free-llm-apis` & `/category/ai-ml` | Offer pages (NVIDIA NIM, Gemini, Groq, OpenRouter, Cerebras) |
 | **MCP Servers (Core)** | `free MCP servers directory`, `Model Context Protocol servers list`, `MCP servers for Claude and Cursor` | Discovery / Integration | `/category/mcp` | `/collections/official-mcp-servers`, `/collections/typescript-mcp-servers`, `/collections/python-mcp-servers` |
@@ -19,7 +19,7 @@
 | **Free Databases** | `free PostgreSQL database no credit card`, `free serverless database`, `Supabase vs Neon free tier limits` | Architecture / Comparison | `/collections/free-databases-no-card` & `/category/databases-backend` | Offer pages (Supabase, Neon, Turso, MongoDB Atlas M0, Upstash) |
 | **Always-Free Cloud** | `always free cloud hosting`, `free static site hosting`, `free serverless hosting no credit card` | Deployment | `/collections/always-free-cloud` & `/category/cloud-hosting` | Offer pages (Cloudflare Pages, Vercel Hobby, Render, Oracle Always Free) |
 | **Student Perks & Learning** | `free student developer packs`, `student developer tools without edu email`, `free computer science courses` | Educational / Eligibility | `/students`, `/collections/student-no-edu`, `/learning` | `/category/student-benefits`, `/category/learning` |
-| **Per-Tool Limit Queries (Long-Tail)** | `"[Tool Name] free tier limits"`, `"is [Tool Name] free without credit card"`, `"does [Tool Name] free tier expire"` | Question / Zero-Click AEO | `/offer/:slug` (`8,459` pages) | Parent `/category/:slug` + matching `/collections/*` |
+| **Per-Tool Limit Queries (Long-Tail)** | `"[Tool Name] free tier limits"`, `"is [Tool Name] free without credit card"`, `"does [Tool Name] free tier expire"` | Question / Zero-Click AEO | `/offer/:slug` (verified listings) | Parent `/category/:slug` + matching `/collections/*` |
 | **Brand & Disambiguation** | `FreeStack`, `thefreestack`, `FreeStack GitHub`, `FreeStack MCP directory`, `FreeStack free AI APIs` | Navigational | `/` & `/about` & `github.com/aniketkolse/FreeStack` | `/collections`, `/llms.txt` |
 
 ---

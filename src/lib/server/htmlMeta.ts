@@ -262,10 +262,14 @@ export const STATIC_ROUTES: Record<
     description:
       'Ready-to-ship $0 developer stack blueprints for AI agent MCP apps, SaaS MVPs, secure self-hosted homelabs, and student hackathon teams.',
   },
+  '/reports/free-tier-state': {
+    title: 'State of Developer Free Tiers | FreeStack',
+    description: 'Current FreeStack catalog statistics with verification rates, card requirements, category totals and downloadable data.',
+  },
   '/reports/free-tier-state-2026': {
     title: 'State of Developer Free Tiers (2026) | FreeStack',
     description:
-      'Original 2026 data report from auditing FreeStack’s live catalog: verified vs needs-review ratios, no-credit-card availability, and category breakdowns.',
+      'Fixed 2026 year-end snapshot reconstructed from catalog revision 66d8079: verified vs needs-review ratios, card rules, and category breakdowns.',
   },
 };
 
@@ -276,7 +280,7 @@ export function resolveRouteMeta(
   offerBySlug: Map<string, Offer>,
   categoryBySlug: Map<string, Category>,
   offers?: Offer[],
-  options?: { qualityTierNoindex?: boolean }
+  options?: { qualityTierNoindex?: boolean; collectionPageOffers?: Offer[] }
 ): RouteMetaResult {
   const cleanSiteUrl = siteUrl.replace(/\/+$/, '');
   const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
@@ -309,11 +313,17 @@ export function resolveRouteMeta(
               CUSTOM_REPORT_OG_SLUGS.has('free-tier-state-2026')
             ? {
                 ogImagePath: '/og/report/free-tier-state-2026.png',
-                ogImageAlt: 'State of Developer Free Tiers (2026) — FreeStack Open Data Report',
+                ogImageAlt: 'State of Developer Free Tiers (2026 Archive) — FreeStack Open Data Report',
               }
-            : normalizedPath === '/changelog'
-              ? { rssUrl: `${cleanSiteUrl}/changelog.xml` }
-              : {}),
+            : normalizedPath === '/reports/free-tier-state' &&
+                CUSTOM_REPORT_OG_SLUGS.has('free-tier-state')
+              ? {
+                  ogImagePath: '/og/report/free-tier-state.png',
+                  ogImageAlt: 'State of Developer Free Tiers (Live Report) — FreeStack Open Data Report',
+                }
+              : normalizedPath === '/changelog'
+                ? { rssUrl: `${cleanSiteUrl}/changelog.xml` }
+                : {}),
       jsonLd:
         normalizedPath === '/'
           ? {
@@ -810,17 +820,15 @@ export function resolveRouteMeta(
                                   },
                                 ],
                               }
-                            : normalizedPath === '/reports/free-tier-state-2026'
+                            : (normalizedPath === '/reports/free-tier-state-2026' || normalizedPath === '/reports/free-tier-state')
                               ? {
                                   '@context': 'https://schema.org',
                                   '@graph': [
                                     {
                                       '@type': 'Article',
-                                      headline: 'State of Developer Free Tiers (2026)',
+                                      headline: spec.title.split(' | ')[0],
                                       description: spec.description,
-                                      url: `${cleanSiteUrl}/reports/free-tier-state-2026`,
-                                      datePublished: EDITORIAL_POLICY.lastReviewed,
-                                      dateModified: EDITORIAL_POLICY.lastReviewed,
+                                      url: `${cleanSiteUrl}${normalizedPath}`,
                                       author: {
                                         '@type': 'Organization',
                                         name: EDITORIAL_POLICY.editor.name,
@@ -830,28 +838,22 @@ export function resolveRouteMeta(
                                     },
                                       {
                                         '@type': 'Dataset',
-                                        name: 'FreeStack State of Developer Free Tiers (2026)',
+                                        name: spec.title.split(' | ')[0],
                                         description: spec.description,
-                                        url: `${cleanSiteUrl}/reports/free-tier-state-2026`,
+                                        url: `${cleanSiteUrl}${normalizedPath}`,
                                         license: 'https://www.gnu.org/licenses/agpl-3.0.html',
                                         creator: { '@id': `${cleanSiteUrl}/#organization` },
-                                        dateModified: EDITORIAL_POLICY.lastReviewed,
                                         isAccessibleForFree: true,
                                         distribution: [
                                           {
                                             '@type': 'DataDownload',
                                             encodingFormat: 'application/json',
-                                            contentUrl: `${cleanSiteUrl}/_data/free-tier-state-2026.json`,
+                                            contentUrl: `${cleanSiteUrl}/_data/${normalizedPath.split('/').pop()}.json`,
                                           },
                                           {
                                             '@type': 'DataDownload',
                                             encodingFormat: 'text/csv',
-                                            contentUrl: `${cleanSiteUrl}/_data/free-tier-state-2026.csv`,
-                                          },
-                                          {
-                                            '@type': 'DataDownload',
-                                            encodingFormat: 'application/json',
-                                            contentUrl: `${cleanSiteUrl}/_data/catalog-index.json`,
+                                            contentUrl: `${cleanSiteUrl}/_data/${normalizedPath.split('/').pop()}.csv`,
                                           },
                                         ],
                                       },
@@ -859,7 +861,7 @@ export function resolveRouteMeta(
                                         '@type': 'BreadcrumbList',
                                         itemListElement: [
                                           { '@type': 'ListItem', position: 1, name: 'Home', item: `${cleanSiteUrl}/` },
-                                          { '@type': 'ListItem', position: 2, name: '2026 Free Tier Report', item: `${cleanSiteUrl}/reports/free-tier-state-2026` },
+                                          { '@type': 'ListItem', position: 2, name: spec.title.split(' | ')[0], item: `${cleanSiteUrl}${normalizedPath}` },
                                         ],
                                       },
                                     ],
@@ -923,6 +925,10 @@ export function resolveRouteMeta(
       const canonicalUrl = `${cleanSiteUrl}/collections/${encodeURIComponent(col.slug)}`;
       const matchedOffers = offers ? offers.filter((o) => col.matchesOffer(o)) : [];
       const itemCount = matchedOffers.length;
+      const orderedItems =
+        options?.collectionPageOffers && options.collectionPageOffers.length > 0
+          ? options.collectionPageOffers
+          : matchedOffers.slice(0, LIST_PAGE_SIZE);
       const breadcrumb: Array<Record<string, unknown>> = [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${cleanSiteUrl}/` },
         {
@@ -962,7 +968,7 @@ export function resolveRouteMeta(
                     mainEntity: toOfferItemList(
                       cleanSiteUrl,
                       col.name,
-                      matchedOffers.slice(0, LIST_PAGE_SIZE),
+                      orderedItems,
                       itemCount
                     ),
                   }

@@ -192,6 +192,7 @@ export function getPrimaryLimitSummary(offer: Offer): string {
 function compactPeriodSuffix(period: string | null | undefined): string {
   if (!period) return '';
   const p = period.trim().toLowerCase();
+  if (/^per (?:named )?workspace$/.test(p)) return '/workspace';
   if (
     !p ||
     p === 'ongoing' ||

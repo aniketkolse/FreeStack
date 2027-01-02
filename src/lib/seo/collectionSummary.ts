@@ -1,5 +1,9 @@
 import type { Offer } from '../../types/resource.ts';
-import type { SeoCollectionDefinition } from './collections.ts';
+import {
+  selectMcpEditorialPicks,
+  type McpEditorialPickView,
+  type SeoCollectionDefinition,
+} from './collections.ts';
 import {
   collectionTrialWording,
   classifyTierGenerosity,
@@ -110,6 +114,7 @@ export interface CollectionSummaryEntry {
   cardUnknown: number;
   hasTrial: boolean;
   hasFixedPeriod: boolean;
+  editorialPicks?: McpEditorialPickView[];
 }
 
 export function summarizeOffers(offers: readonly Offer[]): CollectionSummaryEntry {
@@ -160,7 +165,11 @@ export function buildCollectionSummaries(
     const verified = offers.filter(
       (o) => o.verification.status === 'verified' && col.matchesOffer(o),
     );
-    out[col.slug] = summarizeOffers(verified);
+    const entry = summarizeOffers(verified);
+    if (col.slug === 'best-free-mcp-servers') {
+      entry.editorialPicks = selectMcpEditorialPicks(verified).map((pick) => pick.view);
+    }
+    out[col.slug] = entry;
   }
   return {
     schemaVersion: '1.0.0',

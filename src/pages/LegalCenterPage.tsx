@@ -22,6 +22,7 @@ import {
   type LocalStorageExportEntry,
 } from '../lib/legal/privacyPdfExport';
 import { EDITORIAL_POLICY } from '../lib/verification/editorialPolicy';
+import { notifySavedOffersChanged } from '../lib/saved/savedOffers';
 import { CATALOG_TOTAL_OFFERS, formatCatalogCount } from '../lib/seo/catalogStats';
 import type { NavigateOptions } from '../lib/router/useRouter';
 
@@ -111,7 +112,10 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
   const [selectedJurisdiction, setSelectedJurisdiction] = useState<LegalJurisdiction>('india');
   const [browserGpcDetected, setBrowserGpcDetected] = useState<boolean>(false);
   const [localStorageSnapshot, setLocalStorageSnapshot] = useState<LocalStorageExportEntry[]>([]);
-  const [purgedNotice, setPurgedNotice] = useState(false);
+  const [purgedNotice, setPurgedNotice] = useState<{
+    status: 'cleared' | 'incomplete';
+    failedStores: string[];
+  } | null>(null);
   const [exportedNotice, setExportedNotice] = useState(false);
 
   const refreshLocalSnapshot = () => {
@@ -160,24 +164,29 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
 
   const handlePurgeAllLocalData = () => {
     setExportedNotice(false);
-    try {
-      for (const item of KNOWN_LOCAL_KEYS) {
-        window.localStorage.removeItem(item.key);
-        window.sessionStorage.removeItem(item.key);
+    const failedStores = new Set<string>();
+    const keys = [...KNOWN_LOCAL_KEYS.map(({ key }) => key), ...LEGACY_KEYS_TO_PURGE];
+    for (const storage of ['localStorage', 'sessionStorage'] as const) {
+      for (const key of keys) {
+        try {
+          window[storage].removeItem(key);
+          if (window[storage].getItem(key) !== null) failedStores.add(storage);
+        } catch {
+          failedStores.add(storage);
+        }
       }
-      for (const legacyKey of LEGACY_KEYS_TO_PURGE) {
-        window.localStorage.removeItem(legacyKey);
-        window.sessionStorage.removeItem(legacyKey);
-      }
-    } catch {
-      // ignore storage errors
     }
-    setPurgedNotice(true);
+    notifySavedOffersChanged();
+    const list = [...failedStores];
+    setPurgedNotice({
+      status: list.length > 0 ? 'incomplete' : 'cleared',
+      failedStores: list,
+    });
     refreshLocalSnapshot();
   };
 
   const handleExportPortabilityPdf = () => {
-    setPurgedNotice(false);
+    setPurgedNotice(null);
     const savedOfferSlugs = readSavedOfferSlugs();
     downloadPrivacyExportPdf({
       exportedAtIso: new Date().toISOString(),
@@ -217,7 +226,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
             <span>Home</span>
           </a>
           <span className="bg-paper/85 text-midnight-mouth font-[var(--font-mono)] font-semibold text-[11px] sm:text-[11.5px] leading-snug rounded-[10px] px-3 py-1.5 max-w-full break-words">
-            Last Updated: December 20, 2026 · Privacy &amp; Legal Transparency Center
+            Last Updated: January 2, 2027 · Privacy &amp; Legal Transparency Center
           </span>
         </div>
 
@@ -229,7 +238,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
 
         <p className="font-[var(--font-inter)] text-[13.5px] sm:text-[15px] leading-[1.5] text-ink max-w-2xl">
           {activeTab === 'privacy' &&
-            'Built with zero user accounts, zero cookies, and zero ad networks. Uses cookieless Cloudflare Web Analytics and self-hosted fonts/logos. Aligned with India’s Digital Personal Data Protection Act (DPDP Act, 2023) & IT Act 2000, United States Federal & State Privacy Laws (CCPA/CPRA, VCDPA, CPA, CTDPA, TDPSA, COPPA), EU/UK GDPR, Brazil LGPD, and Canada PIPEDA.'}
+            'Browse without a FreeStack account. Learn what data the site stores in your browser, how hosting and analytics work, and how to contact the maintainer.'}
           {activeTab === 'privacy-requests' &&
             'Inspect, export as PDF, or erase your local browser storage in one click, review our no-sale/no-share commitment, and view our grievance and contact channels.'}
           {activeTab === 'terms' &&
@@ -428,27 +437,15 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   </h2>
                 </div>
                 <p className="font-[var(--font-inter)] text-[13.5px] sm:text-[14px] leading-[1.55] text-ink/90">
-                  For users located in the Republic of India, FreeStack is engineered under data minimization principles so that browsing the directory requires <strong>no personal data</strong>. To the limited extent any personal data is voluntarily shared with the maintainer via external statutory communication channels (such as GitHub Issues or security notices), FreeStack aligns with the <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, the <strong>Information Technology Act, 2000</strong>, the <strong>IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (SPDI Rules)</strong>, the <strong>IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021</strong>, and applicable <strong>CERT-In Directions (2022)</strong>.
+                  FreeStack is operated independently from India. You can browse without an account.
+                  Cloudflare processes requests to serve the site and provides usage analytics.
+                  GitHub and email may receive information you choose to share when contacting the project.
                 </p>
-                <div className="bg-paper rounded-[14px] p-3.5 sm:p-4 flex flex-col gap-2">
-                  <h3 className="font-[var(--font-wallop)] font-bold text-[14px] sm:text-[14.5px] text-midnight-mouth">
-                    Your Statutory Rights as a Data Principal in India (Sections 11–14, DPDP Act 2023):
-                  </h3>
-                  <ul className="font-[var(--font-inter)] text-[13px] leading-[1.5] text-ink list-disc pl-5 space-y-1.5">
-                    <li>
-                      <strong>Right to Access Information (Section 11):</strong> Inspect and export a portable PDF summary of your local browser storage at any time on the Privacy &amp; Data Controls page.
-                    </li>
-                    <li>
-                      <strong>Right to Correction &amp; Erasure (Section 12):</strong> Permanently clear all local FreeStack browser data in one click or request removal of any voluntary public catalog report via our official repository channel.
-                    </li>
-                    <li>
-                      <strong>Right of Grievance Redressal (Section 13 &amp; IT Rules Rule 3(2)):</strong> Formal grievances sent to the maintainer are targeted for acknowledgement within <strong>24 hours</strong> and resolution within <strong>15 days</strong> prior to escalation to the <strong>Data Protection Board of India (DPBI)</strong>.
-                    </li>
-                    <li>
-                      <strong>Right to Nominate (Section 14) &amp; Eighth Schedule Languages (Section 5(3)):</strong> Statutory notices and rights apply without restriction, and users may communicate through our public contact channel to exercise nomination or translated notice requests.
-                    </li>
-                  </ul>
-                </div>
+                <p className="font-[var(--font-inter)] text-sm leading-relaxed">
+                  India&rsquo;s Digital Personal Data Protection Act is being implemented in phases (key rights, duties, and Data Protection Board provisions are scheduled for 13 May 2027).
+                  Consult the <a className="underline" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336151&amp;lang=1&amp;reg=3">government&rsquo;s implementation schedule</a>.
+                  You can inspect or clear saved data in this browser, or email <a className="underline" href={`mailto:${EDITORIAL_POLICY.legalEmail}`}>{EDITORIAL_POLICY.legalEmail}</a> privately about other data or grievances.
+                </p>
               </article>
 
               {/* 2. United States Privacy Notice */}
@@ -462,7 +459,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   </h2>
                 </div>
                 <p className="font-[var(--font-inter)] text-[13.5px] sm:text-[14px] leading-[1.55] text-ink/90">
-                  For residents of the United States—including California (<strong>CCPA / CPRA</strong>, Cal. Civ. Code § 1798.100 et seq.), Virginia (<strong>VCDPA</strong>), Colorado (<strong>CPA</strong>), Connecticut (<strong>CTDPA</strong>), Utah (<strong>UCPA</strong>), Texas (<strong>TDPSA</strong>), Oregon (<strong>OCPA</strong>), Delaware (<strong>DPDPA</strong>), and all other US states—FreeStack extends full statutory privacy protections to every US visitor automatically.
+                  Privacy rights depend on the law and how your data was handled. Visitors can use the same browser controls and privacy contact regardless of where they live.
                 </p>
                 <div className="bg-paper rounded-[14px] p-3.5 sm:p-4 flex flex-col gap-2">
                   <h3 className="font-[var(--font-wallop)] font-bold text-[14px] sm:text-[14.5px] text-midnight-mouth">
@@ -470,7 +467,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   </h3>
                   <ul className="font-[var(--font-inter)] text-[13px] leading-[1.5] text-ink list-disc pl-5 space-y-1.5">
                     <li>
-                      <strong>Categories of Personal Information Collected in Last 12 Months:</strong> Zero passive personal identifiers, zero account profiles, and zero email/name intake forms on the website. Please do not include personal information in optional catalog correction notes.
+                      <strong>Browser &amp; Hosting Data:</strong> FreeStack offers no accounts, profiles, or on-site email/name forms. Cloudflare processes HTTP requests (including IP addresses and URLs) to deliver pages and provide web analytics, and saved bookmarks stay in your browser storage unless cleared. Please do not include personal information in search queries or optional public GitHub correction notes.
                     </li>
                     <li>
                       <strong>No Sale or Sharing of Personal Information:</strong> We do not sell or share personal information for monetary consideration or cross-context behavioral advertising.
@@ -503,13 +500,13 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                 </p>
                 <ul className="font-[var(--font-inter)] text-[13px] leading-[1.55] text-ink list-disc pl-5 space-y-1.5">
                   <li>
-                    <strong>Lawful Basis (GDPR Art. 6):</strong> Public delivery of technical documentation and edge security rate-limiting rely on Legitimate Interests (Art. 6(1)(f)). Bookmarks are stored solely on your own device at your explicit click.
+                    <strong>Hosting &amp; Local Storage:</strong> FreeStack does not require accounts or profiles. Cloudflare processes requests to deliver pages and provides usage analytics. Bookmarks and preferences are stored in your browser storage so they persist locally on your device.
                   </li>
                   <li>
-                    <strong>Why There Is No Cookie Consent Pop-Up (ePrivacy Directive Art. 5(3) &amp; UK PECR):</strong> Cookie banners are required for non-essential tracking or advertising cookies. FreeStack sets <strong>0 HTTP cookies</strong>, uses only cookieless Cloudflare Web Analytics (no cross-site ad tracking), and keeps browser storage strictly local on your device.
+                    <strong>Cookies &amp; Consent Rules:</strong> Static HTML responses from FreeStack set no <code>Set-Cookie</code> headers and load no ad networks. Whether consent rules apply to browser storage or analytics in a given country depends on the applicable law (such as ePrivacy / UK PECR) and live service settings; verify your own compliance requirements if self-hosting.
                   </li>
                   <li>
-                    <strong>Data Subject Rights (GDPR Arts. 15–22, LGPD Art. 18, PIPEDA):</strong> Right of access, rectification, erasure (“Right to be Forgotten”), restriction, portable PDF export (Art. 20), objection, and freedom from automated profiling or decision-making.
+                    <strong>Data Requests:</strong> Regardless of location, you can inspect or clear supported browser storage keys on Privacy &amp; Data Controls, export a PDF summary, or email {EDITORIAL_POLICY.legalEmail} privately regarding information you shared by email.
                   </li>
                 </ul>
               </article>
@@ -525,7 +522,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   </h2>
                 </div>
                 <p className="font-[var(--font-inter)] text-[12.5px] leading-[1.45] text-ink/85">
-                  FreeStack sets <strong>0 cookies</strong> (first-party or third-party) and runs <strong>0 ad scripts</strong> (Cloudflare Web Analytics is cookieless). Only these three local browser storage keys are used on your device:
+                  Static HTML responses from FreeStack set no <code>Set-Cookie</code> headers and load no ad scripts. Cloudflare provides web analytics and processes requests needed to serve the site. These browser storage keys are listed in this portal:
                 </p>
                 <div className="flex flex-col gap-2">
                   {KNOWN_LOCAL_KEYS.map((item) => (
@@ -615,7 +612,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                 </span>
               </div>
               <p className="font-[var(--font-inter)] text-[13px] leading-[1.5] text-ink/85">
-                FreeStack does not store personal user profiles or account databases on a server. Your saved tool bookmarks stay strictly on your own device—inspect them, export a portable <strong>PDF</strong> report (GDPR Art. 20 / CCPA / India DPDP Sec. 11), or permanently erase them right now:
+                Saved bookmarks are stored in this browser. You can inspect them, download a <strong>PDF</strong> summary, or clear the supported browser storage keys.
               </p>
 
               {purgedNotice && (
@@ -623,7 +620,9 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   role="status"
                   className="bg-sunshine-yellow text-midnight-mouth font-[var(--font-wallop)] font-semibold text-[12.5px] rounded-[12px] px-3.5 py-2.5"
                 >
-                  All FreeStack local &amp; session storage keys have been permanently erased from this browser.
+                  {purgedNotice.status === 'cleared'
+                    ? 'FreeStack’s saved browser data was cleared.'
+                    : `Some FreeStack browser data could not be confirmed cleared (${purgedNotice.failedStores.join(' and ')}). Check your browser’s site settings to clear it.`}
                 </div>
               )}
 
@@ -713,7 +712,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                   </span>
                 </span>
                 <span className="font-[var(--font-inter)] text-[12px] text-midnight-mouth/85">
-                  Handled by {EDITORIAL_POLICY.editor.name} (Maintainer &amp; Grievance Contact). Send copyright notices, trademark/brand logo removals (48h target), India IT Rules/DPDP grievances (24h target ack), or listing takedown complaints privately.
+                  Handled by {EDITORIAL_POLICY.editor.name} (Maintainer &amp; Grievance Contact). Voluntary response targets: copyright/trademark logo removals within 48 hours and privacy/grievance acknowledgements within 24 hours. Share only what is needed privately.
                 </span>
               </a>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -879,7 +878,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                       <strong>Excluded from AGPL-3.0:</strong> Third-party brand logos in <code className="font-[var(--font-mono)] text-[12px]">public/logos/</code> are <strong>expressly excluded</strong> from FreeStack&apos;s AGPL-3.0 open-source license grant and may not be redistributed or reused outside nominative identification without the trademark owner&apos;s permission.
                     </li>
                     <li>
-                      <strong>Icon &amp; Font Attribution:</strong> Generic UI and category icons derive from Lucide Icons (ISC) and Simple Icons (CC0 1.0, subject to brand guidelines); self-hosted fonts use SIL OFL-1.1; FreeStack&apos;s custom stickers are original works © 2026 FreeStack Team.
+                      <strong>Icon &amp; Font Attribution:</strong> Generic UI and category icons derive from Lucide Icons (ISC) and Simple Icons (CC0 1.0, subject to brand guidelines); self-hosted fonts use SIL OFL-1.1; FreeStack&apos;s custom stickers are original works © 2026–2027 FreeStack Team.
                     </li>
                     <li>
                       <strong>48-Hour Brand Owner Update or Removal:</strong> If you are a trademark holder or authorized brand representative and would like your logo updated to an official press-kit file or removed entirely (replaced with a neutral category icon), email{' '}
@@ -938,7 +937,7 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                     >
                       {EDITORIAL_POLICY.legalEmail}
                     </a>{' '}
-                    within 24 hours.
+                    with a voluntary target acknowledgement window of 24 hours.
                   </li>
                 </ul>
               </article>
@@ -1011,13 +1010,13 @@ export function LegalCenterPage({ activeTab, onNavigate }: LegalCenterPageProps)
                     <strong className="text-midnight-mouth block mb-0.5">
                       1. Users in the Republic of India
                     </strong>
-                    Governed by the laws of the Republic of India (Indian Contract Act, 1872, IT Act, 2000, and DPDP Act, 2023), with direct grievance contact via the project maintainer ({EDITORIAL_POLICY.editor.name} · {EDITORIAL_POLICY.legalEmail}) and statutory escalation to the Data Protection Board of India.
+                    FreeStack is an independently operated personal project based in India with no formal business registration. Applicable provisions include the Indian Contract Act, 1872 and Information Technology Act, 2000; India&rsquo;s DPDP Act, 2023 is being implemented in phases (key rights, duties, and Data Protection Board provisions scheduled for 13 May 2027). Direct contact: {EDITORIAL_POLICY.editor.name} · {EDITORIAL_POLICY.legalEmail}.
                   </div>
                   <div className="bg-paper rounded-[12px] p-3">
                     <strong className="text-midnight-mouth block mb-0.5">
                       2. Users in the United States of America
                     </strong>
-                    Governed by US Federal Law and the laws of the State of California / Delaware, preserving all mandatory state consumer privacy remedies under CCPA/CPRA, VCDPA, CPA, CTDPA, and TDPSA.
+                    Operated from India without a US legal entity. Nothing in these Terms waives any non-waivable statutory consumer or privacy rights that may apply under federal or state law in your jurisdiction.
                   </div>
                   <div className="bg-paper rounded-[12px] p-3">
                     <strong className="text-midnight-mouth block mb-0.5">

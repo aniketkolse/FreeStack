@@ -1,0 +1,156 @@
+{
+  "edition": "2026",
+  "sourceRevision": "66d8079",
+  "cutoffDate": "2026-12-31",
+  "method": "reconstructed-from-git-revision",
+  "trialOnlyOffers": 0,
+  "totalOffers": 8548,
+  "verifiedCount": 8351,
+  "needsReviewCount": 197,
+  "cardRequiredCounts": {
+    "not_required": 8488,
+    "required": 27,
+    "unknown": 33
+  },
+  "phoneCounts": {
+    "not_required": 0,
+    "required": 2,
+    "unknown": 8546
+  },
+  "kycCounts": {
+    "not_required": 0,
+    "required": 8,
+    "unknown": 8540
+  },
+  "evidenceTypeCounts": {
+    "pricing_doc": 197,
+    "docs": 1041,
+    "github_repo": 7255,
+    "other": 55
+  },
+  "llmStats": {
+    "total": 116,
+    "rpm": {
+      "count": 45,
+      "min": 12,
+      "median": 20,
+      "max": 400
+    },
+    "rpd": {
+      "count": 12,
+      "min": 50,
+      "median": 1500,
+      "max": 2000
+    },
+    "tpm": {
+      "count": 1,
+      "min": 180000,
+      "median": 180000,
+      "max": 180000
+    },
+    "context": {
+      "count": 105,
+      "min": 8000,
+      "median": 256000,
+      "max": 10000000
+    }
+  },
+  "needsReviewAuditSummary": {
+    "checkedDate": "2026-12-15",
+    "total": 196,
+    "promote": 3,
+    "no_statement": 38,
+    "fetch_failed": 155
+  },
+  "categoryRows": [
+    {
+      "slug": "ai-ml",
+      "name": "AI Models",
+      "total": 116,
+      "verified": 115,
+      "needsReview": 1,
+      "noCard": 116
+    },
+    {
+      "slug": "mcp",
+      "name": "MCP",
+      "total": 5011,
+      "verified": 5011,
+      "needsReview": 0,
+      "noCard": 5006
+    },
+    {
+      "slug": "apis-integrations",
+      "name": "APIs",
+      "total": 2435,
+      "verified": 2239,
+      "needsReview": 196,
+      "noCard": 2433
+    },
+    {
+      "slug": "design-creative",
+      "name": "Frontend & Design Tools",
+      "total": 108,
+      "verified": 108,
+      "needsReview": 0,
+      "noCard": 108
+    },
+    {
+      "slug": "cloud-hosting",
+      "name": "Cloud & Hosting",
+      "total": 108,
+      "verified": 108,
+      "needsReview": 0,
+      "noCard": 86
+    },
+    {
+      "slug": "databases-backend",
+      "name": "Databases & Backend",
+      "total": 127,
+      "verified": 127,
+      "needsReview": 0,
+      "noCard": 124
+    },
+    {
+      "slug": "developer-tools",
+      "name": "Developer Tools",
+      "total": 155,
+      "verified": 155,
+      "needsReview": 0,
+      "noCard": 135
+    },
+    {
+      "slug": "learning",
+      "name": "Learning & Study Materials",
+      "total": 121,
+      "verified": 121,
+      "needsReview": 0,
+      "noCard": 119
+    },
+    {
+      "slug": "student-benefits",
+      "name": "Student Benefits",
+      "total": 108,
+      "verified": 108,
+      "needsReview": 0,
+      "noCard": 104
+    },
+    {
+      "slug": "security-networking",
+      "name": "Security & Networking",
+      "total": 126,
+      "verified": 126,
+      "needsReview": 0,
+      "noCard": 124
+    },
+    {
+      "slug": "productivity-collaboration",
+      "name": "Productivity & Collaboration",
+      "total": 133,
+      "verified": 133,
+      "needsReview": 0,
+      "noCard": 133
+    }
+  ],
+  "latestVerifiedAt": "2026-12-31"
+}

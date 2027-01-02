@@ -58,7 +58,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
   {
     slug: 'claude-code',
     targetName: 'Claude Code',
-    title: 'Free Claude Code Alternatives (2026) | FreeStack',
+    title: 'Free Claude Code Alternatives | FreeStack',
     description:
       'Replace Claude Code for $0 with verified open-source coding agents and free gateways: OpenCode Zen, Aider, Cline, Kilo AI, and Continue.',
     heading: 'Free Claude Code Alternatives for Agentic Coding',
@@ -1042,7 +1042,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
   {
     slug: 'postman',
     targetName: 'Postman',
-    title: 'Free Postman Alternatives for Teams (2026) | FreeStack',
+    title: 'Free Postman Alternatives for Teams | FreeStack',
     description:
       'Postman Free went single-user on Mar 1, 2026. Compare open-source team alternatives Hoppscotch and Bruno with Git-friendly collections.',
     heading: 'Free Postman Alternatives for API Testing',
@@ -1237,7 +1237,7 @@ export const ALTERNATIVE_HUBS: readonly AlternativeHubDefinition[] = [
   {
     slug: 'mongodb',
     targetName: 'MongoDB Atlas',
-    title: 'Free MongoDB Atlas Alternatives (2026) | FreeStack',
+    title: 'Free MongoDB Atlas Alternatives | FreeStack',
     description:
       'Compare verified free MongoDB alternatives including FerretDB, Appwrite, CockroachDB, Filess.io, and MongoDB Atlas M0 free forever cluster.',
     heading: 'Free MongoDB Atlas Alternatives for Databases',
@@ -1428,7 +1428,7 @@ export interface ComparisonHubDefinition {
 export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   {
     slug: 'supabase-vs-neon',
-    title: 'Supabase vs Neon Free Tier (2026) | FreeStack',
+    title: 'Supabase vs Neon Free Tier | FreeStack',
     description:
       'Side-by-side comparison of Supabase vs Neon free PostgreSQL tiers, credit card rules, usage quotas, and official pricing citations.',
     heading: 'Supabase vs Neon — Free Tier Comparison',
@@ -1475,7 +1475,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   },
   {
     slug: 'groq-vs-cerebras',
-    title: 'Groq vs Cerebras Free LLM API (2026) | FreeStack',
+    title: 'Groq vs Cerebras Free LLM API | FreeStack',
     description:
       'Compare GroqCloud vs Cerebras Inference free LLM API tiers, rate limits, card requirements, and official developer documentation.',
     heading: 'Groq vs Cerebras — Free LLM API Comparison',
@@ -1496,7 +1496,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   },
   {
     slug: 'turso-vs-supabase',
-    title: 'Turso vs Supabase Free Tier (2026) | FreeStack',
+    title: 'Turso vs Supabase Free Tier | FreeStack',
     description:
       'Compare Turso (edge libSQL/SQLite) vs Supabase (PostgreSQL BaaS) free tiers, card rules, limits, and ideal developer use cases.',
     heading: 'Turso vs Supabase — Free Database Comparison',
@@ -1517,7 +1517,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   },
   {
     slug: 'render-vs-netlify',
-    title: 'Render vs Netlify Free Tier (2026) | FreeStack',
+    title: 'Render vs Netlify Free Tier | FreeStack',
     description:
       'Compare Render vs Netlify free hosting plans for static sites, Docker web services, serverless functions, and payment card policies.',
     heading: 'Render vs Netlify — Free Hosting Comparison',
@@ -1538,7 +1538,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   },
   {
     slug: 'clerk-vs-auth0',
-    title: 'Clerk vs Auth0 Free Tier (2026) | FreeStack',
+    title: 'Clerk vs Auth0 Free Tier | FreeStack',
     description:
       'Compare Clerk vs Auth0 free authentication tiers: monthly active users (MAU), prebuilt UI, payment card requirements, and official docs.',
     heading: 'Clerk vs Auth0 — Free Auth Comparison',
@@ -1559,7 +1559,7 @@ export const COMPARISON_HUBS: readonly ComparisonHubDefinition[] = [
   },
   {
     slug: 'coolify-vs-dokploy',
-    title: 'Coolify vs Dokploy Free PaaS (2026) | FreeStack',
+    title: 'Coolify vs Dokploy Free PaaS | FreeStack',
     description:
       'Compare Coolify vs Dokploy open-source self-hosted Heroku/Vercel alternatives for Docker apps, databases, and Traefik routing.',
     heading: 'Coolify vs Dokploy — Open-Source PaaS Comparison',
@@ -2210,7 +2210,7 @@ export interface StackBlueprintDefinition {
 export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   {
     slug: 'ai-agent-mcp-app',
-    title: '$0 AI Agent + MCP Web App Stack (2026) | FreeStack',
+    title: '$0 AI Agent + MCP Web App Stack | FreeStack',
     description:
       'Build an AI agent and MCP-powered web app for $0 using free LLM APIs, Vercel AI SDK, Official MCP Inspector, Chrome DevTools MCP, and E2B.',
     heading: '$0 AI Agent + MCP Web App Stack',
@@ -2236,7 +2236,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'full-stack-saas-mvp',
-    title: '$0 Full-Stack SaaS MVP Stack (2026) | FreeStack',
+    title: '$0 Full-Stack SaaS MVP Stack | FreeStack',
     description:
       'Launch a production-ready SaaS MVP for $0 using Cloudflare Pages, Supabase Postgres, Resend email, and PostHog analytics.',
     heading: '$0 Full-Stack SaaS MVP Stack',
@@ -2262,7 +2262,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'secure-self-hosted-lab',
-    title: '$0 Secure Self-Hosted Lab Stack (2026) | FreeStack',
+    title: '$0 Secure Self-Hosted Lab Stack | FreeStack',
     description:
       'Harden your homelab or VPS for $0 using Cloudflare Zero Trust, Tailscale mesh VPN, Bitwarden, OWASP ZAP, and Uptime Kuma.',
     heading: '$0 Secure Self-Hosted Lab Stack',
@@ -2288,7 +2288,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'student-hackathon-stack',
-    title: '$0 Student Hackathon Stack (2026) | FreeStack',
+    title: '$0 Student Hackathon Stack | FreeStack',
     description:
       'Ship winning hackathon projects for $0 with GitHub Student Pack, Azure for Students, JetBrains IDEs, .TECH domain, Figma, and Cline.',
     heading: '$0 Student Hackathon Stack',
@@ -2314,7 +2314,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'api-development-testing-stack',
-    title: '$0 API Development & Testing Stack (2026) | FreeStack',
+    title: '$0 API Development & Testing Stack | FreeStack',
     description:
       'Design, test, and monitor APIs for $0 using Hoppscotch, Postman free plan, Grafana k6, Playwright, and Checkly.',
     heading: '$0 API Development & Testing Stack',
@@ -2339,7 +2339,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'frontend-ui-stack',
-    title: '$0 Frontend UI Stack (2026) | FreeStack',
+    title: '$0 Frontend UI Stack | FreeStack',
     description:
       'Build modern UIs for $0 using Tailwind CSS, Lucide icons, shadcn/ui components, and Figma.',
     heading: '$0 Frontend UI Stack',
@@ -2363,7 +2363,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'design-collab-stack',
-    title: '$0 Design & Collaboration Stack (2026) | FreeStack',
+    title: '$0 Design & Collaboration Stack | FreeStack',
     description:
       'Design and diagram for $0 using Penpot, Excalidraw, daisyUI, and Heroicons.',
     heading: '$0 Design & Collaboration Stack',
@@ -2387,7 +2387,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'ai-local-stack',
-    title: '$0 Local AI Stack (2026) | FreeStack',
+    title: '$0 Local AI Development Stack | FreeStack',
     description:
       'Run AI locally for $0 using Ollama, Open WebUI, Continue, and your choice of free LLM APIs.',
     heading: '$0 Local AI Stack',
@@ -2412,7 +2412,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'database-stack',
-    title: '$0 Database Stack (2026) | FreeStack',
+    title: '$0 Database & Backend Stack | FreeStack',
     description:
       'Store and query data for $0 using Neon serverless Postgres with pgvector vector search.',
     heading: '$0 Database Stack',
@@ -2436,7 +2436,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'monitoring-observability-stack',
-    title: '$0 Monitoring & Observability Stack (2026) | FreeStack',
+    title: '$0 Monitoring & Observability Stack | FreeStack',
     description:
       'Monitor apps for $0 using Grafana Cloud, Prometheus, and Pyroscope continuous profiling.',
     heading: '$0 Monitoring & Observability Stack',
@@ -2460,7 +2460,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'ci-cd-stack',
-    title: '$0 CI/CD Stack (2026) | FreeStack',
+    title: '$0 CI/CD Pipeline Stack | FreeStack',
     description:
       'Automate builds and deploys for $0 using CircleCI, Codemagic, Act, and Dagger.',
     heading: '$0 CI/CD Stack',
@@ -2484,7 +2484,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'vcs-git-stack',
-    title: '$0 Version Control Stack (2026) | FreeStack',
+    title: '$0 Version Control Stack | FreeStack',
     description:
       'Manage code and CI for $0 using GitHub CLI and GitLab free tier.',
     heading: '$0 Version Control Stack',
@@ -2508,7 +2508,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'paas-hosting-stack',
-    title: '$0 PaaS & Hosting Stack (2026) | FreeStack',
+    title: '$0 PaaS & Hosting Stack | FreeStack',
     description:
       'Deploy apps for $0 using Render, Railway, Upstash, and PythonAnywhere.',
     heading: '$0 PaaS & Hosting Stack',
@@ -2532,7 +2532,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'cdn-tunnel-stack',
-    title: '$0 CDN & Tunnel Stack (2026) | FreeStack',
+    title: '$0 CDN & Tunnel Stack | FreeStack',
     description:
       'Expose and secure services for $0 using Cloudflare Tunnel, Tailscale, and Cloudflare DNS/WAF.',
     heading: '$0 CDN & Tunnel Stack',
@@ -2556,7 +2556,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'secrets-security-stack',
-    title: '$0 Secrets & Security Stack (2026) | FreeStack',
+    title: '$0 Secrets & Security Stack | FreeStack',
     description:
       'Manage secrets and scan for $0 using Infisical, Trivy, and Snyk free developer plan.',
     heading: '$0 Secrets & Security Stack',
@@ -2580,7 +2580,7 @@ export const STACK_BLUEPRINTS: readonly StackBlueprintDefinition[] = [
   },
   {
     slug: 'cms-content-stack',
-    title: '$0 CMS & Content Stack (2026) | FreeStack',
+    title: '$0 CMS & Content Stack | FreeStack',
     description:
       'Manage content for $0 using Strapi and Payload CMS open-source headless CMS.',
     heading: '$0 CMS & Content Stack',

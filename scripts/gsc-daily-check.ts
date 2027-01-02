@@ -64,6 +64,7 @@ const WATCHLIST_PATHS = [
   '/submit',
   '/students',
   '/methodology',
+  '/reports/free-tier-state',
   '/reports/free-tier-state-2026',
   '/collections/free-llm-apis',
   '/collections/no-credit-card',

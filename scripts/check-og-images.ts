@@ -170,7 +170,7 @@ function main(): void {
     onDisk.offer.length +
     onDisk.category.length;
   console.log(
-    `[check:og] PASS — ${total} OG images (1 report, ${onDisk.collection.length} collections, ${onDisk.stack.length} stacks, ${onDisk.offer.length} offers, ${onDisk.category.length} categories) match the manifests and the current catalog counts.`
+    `[check:og] PASS — ${total} OG images (${onDisk.report.length} reports, ${onDisk.collection.length} collections, ${onDisk.stack.length} stacks, ${onDisk.offer.length} offers, ${onDisk.category.length} categories) match the manifests and the current catalog counts.`
   );
 }
 

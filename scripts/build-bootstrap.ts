@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { computeStateReportStats } from '../src/lib/seo/stateReportStats';
 import path from 'node:path';
 import {
   loadCategoriesFromDisk,
@@ -51,7 +52,21 @@ const categories = loadCategoriesFromDisk(rootDir).map((cat) => ({
   popular: cat.popular,
   subcategories: [],
 }));
+const checkOnly = process.argv.includes('--check');
 const offers = loadOffersFromDisk(rootDir);
+const reportSummaryPath = path.join(rootDir, 'data/state-report-summary.json');
+const nextReportSummaryJson = JSON.stringify(computeStateReportStats(offers, categories), null, 2) + '\n';
+if (checkOnly) {
+  const existingSummary = fs.existsSync(reportSummaryPath)
+    ? fs.readFileSync(reportSummaryPath, 'utf-8')
+    : '';
+  if (existingSummary !== nextReportSummaryJson) {
+    console.error(`[build-bootstrap] Stale file: ${reportSummaryPath}`);
+    process.exitCode = 1;
+  }
+} else {
+  fs.writeFileSync(reportSummaryPath, nextReportSummaryJson);
+}
 
 const index = new OfferCatalogIndex(offers, loadCategoriesFromDisk(rootDir));
 
@@ -103,9 +118,21 @@ const bootstrapPayload = {
 };
 
 const outPath = path.join(rootDir, 'src/lib/data/homeBootstrap.json');
-fs.writeFileSync(outPath, JSON.stringify(bootstrapPayload), 'utf-8');
-
-const rawBytes = Buffer.byteLength(JSON.stringify(bootstrapPayload));
-console.log(
-  `[build-bootstrap] Wrote ${outPath} (${(rawBytes / 1024).toFixed(2)} KB raw, ${index.fullOffers.length} total offers indexed)`
-);
+const nextBootstrapJson = JSON.stringify(bootstrapPayload);
+if (checkOnly) {
+  const existingBootstrap = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf-8') : '';
+  if (existingBootstrap !== nextBootstrapJson) {
+    console.error(`[build-bootstrap] Stale file: ${outPath}`);
+    process.exitCode = 1;
+  }
+  if (process.exitCode) {
+    process.exit(1);
+  }
+  console.log('[build-bootstrap] Check passed: bootstrap and report summary match disk.');
+} else {
+  fs.writeFileSync(outPath, nextBootstrapJson, 'utf-8');
+  const rawBytes = Buffer.byteLength(nextBootstrapJson);
+  console.log(
+    `[build-bootstrap] Wrote ${outPath} (${(rawBytes / 1024).toFixed(2)} KB raw, ${index.fullOffers.length} total offers indexed)`
+  );
+}

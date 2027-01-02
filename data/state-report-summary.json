@@ -1,4 +1,6 @@
 {
+  "edition": "live",
+  "trialOnlyOffers": 0,
   "totalOffers": 8548,
   "verifiedCount": 8351,
   "needsReviewCount": 197,
@@ -19,9 +21,9 @@
   },
   "evidenceTypeCounts": {
     "pricing_doc": 197,
-    "docs": 1041,
+    "docs": 1042,
     "github_repo": 7255,
-    "other": 55
+    "other": 54
   },
   "llmStats": {
     "total": 116,
@@ -147,5 +149,5 @@
       "noCard": 133
     }
   ],
-  "latestVerifiedAt": "2026-12-30"
+  "latestVerifiedAt": "2026-12-31"
 }
