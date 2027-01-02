@@ -48,15 +48,44 @@ export function estimateMetaPixelWidth(text: string): number {
   return estimatePixelWidth(text, META_PX);
 }
 
-/** Drops trailing words until the meta description fits the pixel budget. */
+const DANGLING_META_END_RE = /\s+(?:and|or|but|with|for|of|to|in|on|at|by|from|the|a|an|as|plus|without)$/i;
+
+/** Drops trailing words until the meta description fits the pixel budget without mid-phrase stubs. */
 function fitMetaPixelWidth(text: string): string {
+  if (estimateMetaPixelWidth(text) <= META_PIXEL_BUDGET) return text;
+  // Prefer the last complete sentence ending that fits the pixel budget without
+  // collapsing short shared lead-ins across sibling API/MCP listings.
+  let bestSentenceEnd = -1;
+  for (let i = 94; i < text.length; i += 1) {
+    const ch = text[i];
+    if (ch !== '.' && ch !== '!' && ch !== '?') continue;
+    const next = text[i + 1];
+    if (next !== undefined && next !== ' ') continue;
+    const candidate = text.slice(0, i + 1);
+    if (ABBREVIATION_END_RE.test(candidate)) continue;
+    if (estimateMetaPixelWidth(candidate) <= META_PIXEL_BUDGET) {
+      bestSentenceEnd = i + 1;
+    } else {
+      break;
+    }
+  }
+  if (bestSentenceEnd > 0) return text.slice(0, bestSentenceEnd);
+
   let result = text;
-  while (result.length > 80 && estimateMetaPixelWidth(result) > META_PIXEL_BUDGET) {
+  while (result.length > 60 && estimateMetaPixelWidth(`${result}…`) > META_PIXEL_BUDGET) {
     const cut = result.lastIndexOf(' ');
     if (cut < 40) break;
     result = result.slice(0, cut).replace(/[\s.,;:!?—–-]+$/u, '');
   }
-  return result;
+  // Drop incomplete parenthetical fragments (e.g. "(Auth: No, CORS") only when enough text remains.
+  const openParen = result.lastIndexOf('(');
+  if (openParen >= 60 && openParen > result.lastIndexOf(')')) {
+    result = result.slice(0, openParen).replace(/[\s.,;:!?—–-]+$/u, '');
+  }
+  while (DANGLING_META_END_RE.test(result) && result.replace(DANGLING_META_END_RE, '').trim().length >= 60) {
+    result = result.replace(DANGLING_META_END_RE, '').replace(/[\s.,;:!?—–-]+$/u, '');
+  }
+  return result.endsWith('…') ? result : `${result}…`;
 }
 
 /**

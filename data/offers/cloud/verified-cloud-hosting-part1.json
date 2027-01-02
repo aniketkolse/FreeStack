@@ -3089,7 +3089,7 @@
         "No Card"
       ]
     },
-    "description": "Browser-based Python cloud development and hosting environment providing 1 free web application (`username.pythonanywhere.com`), interactive Bash/IPython consoles, scheduled task runner, and a free MySQL database.",
+    "description": "Free Python cloud hosting: 1 Django, Flask, or Web2py app, 512 MB disk, MySQL database, and 100 CPU seconds/day. No credit card required.",
     "access": {
       "free_limits": [
         {

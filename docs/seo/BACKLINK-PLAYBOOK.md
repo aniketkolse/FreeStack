@@ -4,7 +4,7 @@
 
 ## Goal
 
-Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,351 verified / 8,548 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
+Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,351 verified / 8,548 total` (`197 needs_review`, `8,488 no credit card`, `8,875` prerendered pages, `8,673` sitemap URLs) free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, an offer, or a report such as `/reports/free-tier-state` and the frozen `/reports/free-tier-state-2026` archive) and every claim in outreach must match what is publicly verifiable on the site. See also [ZENODO-RELEASE.md](./ZENODO-RELEASE.md), [MCP-REGISTRY-SUBMISSION.md](./MCP-REGISTRY-SUBMISSION.md), and [2027-original-research-brief.md](./2027-original-research-brief.md).
 
 ## Non-negotiable constraints (from CONTRIBUTING.md + standing rules)
 
@@ -12,7 +12,7 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
 2. **HTTPS only**, official domains, no URL shorteners, no credentials/IP literals in URLs.
 3. **Honest claims only**: never fabricate quotas, ratings, reviews, or generosity labels. Quote the verified free tier and card rule exactly as shown on the listing.
 4. **AGPL-3.0-only** codebase; do not imply any other license.
-5. **Zero cookies/trackers/accounts** on FreeStack; do not promise features the site does not have.
+5. **Zero cookies, zero ad trackers, and no accounts required** (uses cookieless Cloudflare Web Analytics); do not promise features or legal guarantees the site does not establish.
 6. **Do not name `thefreestack.dev` (`github.com/freestackhq/freestack`), `freestack.co.uk`, or `freestack.tools`** as FreeStack, and do not imply affiliation with them. The only official FreeStack domain is `thefreestack.com` (`github.com/aniketkolse/FreeStack`).
 7. **Do not run live IndexNow `--submit` or bulk link submissions** until the owner reviews this summary.
 
@@ -33,7 +33,7 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
 3. Submit FreeStack with:
    - Title: `The FreeStack — Verified Free Developer Tools & APIs`
    - URL: `https://thefreestack.com/`
-   - Description: keep it under ~25 words and factual, e.g. "Account-free directory of 8,351 verified free developer tools, AI APIs, MCP servers, and public APIs, with limits, credit-card rules, and official source citations."
+   - Description: keep it under ~25 words and factual, e.g. "Open-source, account-free directory of 8,548 free developer tools (8,351 verified, 197 needs_review; 8,488 no credit card), AI APIs, MCP servers, and public APIs with official HTTPS sources."
    - Category: Developer Tools / Directories / APIs
 4. Record the submission URL and date in the outreach log (gitignored local file only — never commit URLs/credentials).
 
@@ -48,6 +48,8 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
    - LLM APIs: `https://thefreestack.com/collections/free-llm-apis`
    - Student benefits: `https://thefreestack.com/students`
    - Stacks: `https://thefreestack.com/stacks`
+   - Live report: `https://thefreestack.com/reports/free-tier-state`
+   - Frozen 2026 archive: `https://thefreestack.com/reports/free-tier-state-2026`
 5. Never ask for a reciprocal link or payment.
 
 ## Tier C — provider "used in" stack mentions & recently merged contributors
@@ -71,12 +73,12 @@ Natural "Listed on FreeStack" outreach candidates — each contributor voluntari
 | 6 | Agent Parts Directory API | #177 | `https://thefreestack.com/offer/agent-parts-directory-api` | `/badge/agent-parts-directory-api.svg` |
 | 7 | Equibles Financial Data API | #175 | `https://thefreestack.com/offer/equibles-financial-data-api` | `/badge/equibles-financial-data-api.svg` |
 | 8 | Zipline | #173 | `https://thefreestack.com/offer/zipline-github-actions-runners` | `/badge/zipline-github-actions-runners.svg` |
-| 9 | AIGov Core Local MCP Bridge | #172 | `https://thefreestack.com/offer/aigov-core-local-mcp-bridge` | `/badge/aigov-core-local-mcp-bridge.svg` |
+| 9 | AIGov Core Local MCP Bridge *(hold quota claim until reviewed)* | #172 | `https://thefreestack.com/offer/aigov-core-local-mcp-bridge` | `/badge/aigov-core-local-mcp-bridge.svg` |
 | 10 | Simafri VPS for Students | #171 | `https://thefreestack.com/offer/simafri-vps-for-students` | `/badge/simafri-vps-for-students.svg` |
 | 11 | BestDataAPI Cost Calculator | #170 | `https://thefreestack.com/offer/bestdataapi-cost-calculator` | `/badge/bestdataapi-cost-calculator.svg` |
 | 12 | MikroTik MCP | #166 | `https://thefreestack.com/offer/mikrotik-mcp` | `/badge/mikrotik-mcp.svg` |
 | 13 | Screenmint Screenshot and Video API | #165 | `https://thefreestack.com/offer/screenmint-screenshot-video-api` | `/badge/screenmint-screenshot-video-api.svg` |
-| 14 | VPN Builder | #164 | `https://thefreestack.com/offer/vpn-builder-desktop` | `/badge/vpn-builder-desktop.svg` |
+| 14 | VPN Builder *(hold quota claim until reviewed)* | #164 | `https://thefreestack.com/offer/vpn-builder-desktop` | `/badge/vpn-builder-desktop.svg` |
 | 15 | Percentfolio PDF Evidence API | #162 | `https://thefreestack.com/offer/percentfolio-pdf-evidence-api` | `/badge/percentfolio-pdf-evidence-api.svg` |
 | 16 | Prism | #161 | `https://thefreestack.com/offer/prism-a11y-l10n-scanner` | `/badge/prism-a11y-l10n-scanner.svg` |
 | 17 | ReMynd | #51 | `https://thefreestack.com/offer/remynd` | `/badge/remynd.svg` |
@@ -93,17 +95,17 @@ Hi [name],
 
 I'm the maintainer of FreeStack (thefreestack.com), an open-source, account-free
 directory of verified free developer tools, AI APIs, MCP servers, and public
-APIs. Every listing cites official HTTPS pricing/docs, real usage quotas, and
-credit-card rules — no trial bait, no paid placements.
+APIs. Every listing cites official HTTPS sources (repos, docs, or pricing pages), documented limits where stated, and explicit credit-card rules (unknowns stay labeled unknown) — 0 trial-only listings, no paid placements.
 
 I noticed [their page] lists free developer/student resources, and I thought
 FreeStack could be a useful addition:
 
 https://thefreestack.com/collections/no-credit-card
 
-It covers 8,488 listed tools that require no credit card (across 8,548 catalog
-entries, 8,351 verified), with limits pulled directly from provider
-documentation. Feel free to link it if it's helpful — no reciprocation asked.
+It covers 8,488 no-credit-card listings (8,292 verified and 196 awaiting review)
+across 8,548 total catalog entries (8,351 verified, 197 needs_review), citing
+official HTTPS repos, docs, and pricing pages. Feel free to link it if it's
+helpful — no reciprocation asked.
 
 Best,
 [Your name]
@@ -119,16 +121,12 @@ For READMEs, docs, and articles:
 
 Markdown:
 ```
-[The FreeStack](https://thefreestack.com) — a verified, account-free directory of
-free developer tools, AI APIs, MCP servers, and public APIs with limits and card
-rules cited to official HTTPS sources.
+[The FreeStack](https://thefreestack.com) — an open-source, account-free directory of 8,548 free developer tools (8,351 verified, 197 needs_review; 8,488 no credit card), AI APIs, MCP servers, and public APIs with official HTTPS sources.
 ```
 
 HTML:
 ```html
-<a href="https://thefreestack.com">The FreeStack</a> — a verified, account-free
-directory of free developer tools, AI APIs, MCP servers, and public APIs with
-limits and card rules cited to official HTTPS sources.
+<a href="https://thefreestack.com">The FreeStack</a> — an open-source, account-free directory of 8,548 free developer tools (8,351 verified, 197 needs_review; 8,488 no credit card), AI APIs, MCP servers, and public APIs with official HTTPS sources.
 ```
 
 ## Tracking & logging
@@ -145,7 +143,7 @@ Do not log email addresses or personal data in the repository.
 
 - Do not buy links or use link farms.
 - Do not submit to directories that require payment, affiliate tags, or reciprocal links.
-- Do not claim "8,351 verified" unless you have confirmed the current count from `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
+- Do not claim "8,351 verified" unless you have confirmed the current count from `data/site-facts.json` and `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
 - Do not run live IndexNow submissions or bulk link posting until the owner reviews this summary.
 
 ## Success signals (owner-verifiable)

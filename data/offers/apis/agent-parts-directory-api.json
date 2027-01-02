@@ -22,6 +22,7 @@
   },
   "description": "Find AI developer tools by task or interface, then look up a profile by slug. Filter MCP servers by authentication and read-only options on the same connection.",
   "access": {
+    "quotas": { "rpm": 120 },
     "free_limits": [
       {
         "name": "Directory requests across REST and MCP",

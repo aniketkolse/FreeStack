@@ -604,10 +604,13 @@ function renderHomeSnapshot(ctx: SsrSnapshotContext): string {
 
   const popularTopicLinksHtml = [
     `<a href="/collections/free-llm-apis">Free LLM API for Python</a>`,
+    `<a href="/collections/best-free-mcp-servers">Best free MCP servers</a>`,
     `<a href="/collections/official-mcp-servers">Official MCP servers</a>`,
+    `<a href="/collections/cloud-mcp-servers">Cloud &amp; remote MCP servers</a>`,
     `<a href="/collections/free-databases-no-card">Free PostgreSQL hosting</a>`,
     `<a href="/category/design-creative">Frontend &amp; Tailwind UI tools</a>`,
     `<a href="/students">Student cloud credits</a>`,
+    `<a href="/collections/student-no-edu">Student tools without .edu email</a>`,
     `<a href="/collections/no-credit-card">No credit card hosting</a>`,
   ]
     .map((link) => `<li>${link}</li>`)
@@ -625,7 +628,7 @@ function renderHomeSnapshot(ctx: SsrSnapshotContext): string {
     `<section><h2>Recently Verified &amp; Featured Resources</h2><p>Each resource listed on FreeStack is checked against official provider pricing pages and developer documentation so you know upfront whether a credit card is required, which usage quotas reset monthly or daily, and whether free access is permanent, open source, or time-limited.</p>${renderOfferSummaryList(featuredTools)}</section>`,
     renderFaqSection('Frequently Asked Questions About FreeStack', HOME_FAQ_ITEMS),
     `<section><h2>Trust Signals &amp; Verification Methodology</h2><ul><li><strong>Primary Official Documentation:</strong> Every verified listing links directly to official HTTPS pricing or documentation pages with timestamped verification dates.</li><li><strong>No Fake Permanent Freebies:</strong> Temporary trials and expiring credits are clearly separated from permanently free developer tiers and open-source licenses.</li><li><strong>Explicit Card &amp; Student Rules:</strong> Unknown card requirements remain labeled unknown rather than guessed, and academic .edu rules are highlighted upfront.</li><li><strong>Zero Login &amp; Open Source (AGPL-3.0):</strong> Local-first bookmarks stay in your browser with no account required. Read our <a href="/about">Trust &amp; Verification Policy</a> and <a href="/privacy">Privacy Policy</a>.</li></ul></section>`,
-    `<section><h2>Next Steps to Build Your $0 Stack</h2><p>Ready to assemble a production stack or study track? <a href="/explore">Explore all ${verifiedCount} verified free resources</a>, <a href="/alternatives">browse free alternatives</a>, <a href="/compare">compare free tiers side by side</a>, <a href="/stacks">pick a $0 starter stack</a>, <a href="/collections">browse all curated collections</a>, <a href="/learning">start a free course</a>, <a href="/students">claim student packs</a>, or read the <a href="/reports/free-tier-state">Live Free Tier Report</a>.</p></section>`,
+    `<section><h2>Next Steps to Build Your $0 Stack</h2><p>Ready to assemble a production stack or study track? <a href="/explore">Explore all ${verifiedCount} verified free resources</a>, <a href="/collections/best-free-mcp-servers">compare best free MCP servers</a>, <a href="/collections/student-no-edu">student tools without a .edu email</a>, <a href="/alternatives">browse free alternatives</a>, <a href="/compare">compare free tiers side by side</a>, <a href="/stacks">pick a $0 starter stack</a>, <a href="/collections">browse all curated collections</a>, <a href="/learning">start a free course</a>, <a href="/students">claim student packs</a>, read the <a href="/reports/free-tier-state">Live Free Tier Report</a>, or review our <a href="/methodology">verification methodology</a>.</p></section>`,
     `</main>`,
   ].join('');
 }
@@ -1364,7 +1367,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
       `<p>If your open-source project, MCP server, public API, or developer tool is listed in FreeStack, add a clean SVG badge to your GitHub README, documentation site, or landing page linking directly to your verified listing. Every badge is hosted statically over HTTPS with permissive CORS headers, zero cookies, zero tracking scripts, and instant CDN caching.</p>`,
       `<section><h2>Available FreeStack SVG Badges</h2><ul>${badgesHtml}<li><h2>Dynamic Per-Offer Status Badge</h2><p>Live SVG reflecting verification status, card rule, and last-verified month at <code>/badge/&lt;slug&gt;.svg</code> (zero tracking, CDN cached).</p></li></ul></section>`,
       `<section><h2>How to Embed Your Badge</h2><p>Copy either the Markdown or HTML snippet from this page, replace the example slug with your FreeStack listing slug under <code>/offer/&lt;slug&gt;</code>, and commit it to your repository README. Badges never track readers, never inject JavaScript, and clearly communicate to developers whether a tool offers a verified free tier or requires no credit card. Not listed yet? Visit <a href="/submit">Submit a Free Tool or MCP Server</a> or <a href="/for-providers">For Providers</a>.</p></section>`,
-      `<section><h2>Explore Verified FreeStack Hubs</h2><p>Browse <a href="/alternatives">free alternatives to paid developer tools</a>, <a href="/compare">head-to-head free tier comparisons</a>, <a href="/stacks">$0 developer starter stacks</a>, and our <a href="/reports/free-tier-state">live developer free tiers report</a>. Review our verification methodology on the <a href="/about">About FreeStack</a> page.</p></section>`,
+      `<section><h2>Explore Verified FreeStack Hubs</h2><p>Browse <a href="/alternatives">free alternatives to paid developer tools</a>, <a href="/compare">head-to-head free tier comparisons</a>, <a href="/stacks">$0 developer starter stacks</a>, and our <a href="/reports/free-tier-state">live developer free tiers report</a>. Review our <a href="/methodology">verification methodology</a> and <a href="/about">About FreeStack</a> page.</p></section>`,
       renderCuratedDecisionHubsSection(
         'Featured Free Alternatives, Stacks & Collections',
         'Explore the curated hubs where listed projects earn visibility alongside official source links.',
@@ -1417,7 +1420,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
       `<p>FreeStack is an open, independent, login-free catalog of ${totalCount} free developer resources. Submissions are completely free—there are no paid placements, no sponsored rankings, and no listing fees. Every suggested tool, AI inference API, public REST API, cloud tier, open-source project, or Model Context Protocol (MCP) server is reviewed against official HTTPS documentation before publishing.</p>`,
       `<section><h2>Two Ways to Submit</h2><ol><li><strong>Open a GitHub Issue:</strong> Share the tool name, category, official HTTPS documentation or pricing URL, real free-tier limits, and payment card requirement via our <a href="${escapeHtmlAttr(EDITORIAL_POLICY.issuesUrl)}" rel="noopener noreferrer">public GitHub issue tracker</a>.</li><li><strong>Open a Pull Request:</strong> Contributors can add a validated JSON file under <code>data/offers/</code> in the <a href="https://github.com/aniketkolse/FreeStack" rel="noopener noreferrer">FreeStack GitHub repository</a> and run <code>npm run validate:data</code> before opening a PR.</li></ol></section>`,
       `<section><h2>Verification &amp; Editorial Standards</h2><p>To keep FreeStack trustworthy for engineers and AI agents alike, listings must represent an ongoing free plan, open-source license, public API, MCP server, or verified student benefit—expiring trial-only promotions are excluded. Payment card requirements must be backed by official pricing pages; whenever documentation is unclear, we label the requirement explicitly as unknown rather than guessing.</p></section>`,
-      `<section><h2>Already Listed on FreeStack?</h2><p>Grab a lightweight SVG badge on the <a href="/badge">FreeStack Badge page</a> to link your README directly to your verified listing. You can also explore <a href="/alternatives">free alternatives</a>, <a href="/compare">side-by-side comparisons</a>, <a href="/stacks">$0 starter stacks</a>, <a href="/collections">curated collections</a>, and the <a href="/reports/free-tier-state">Live Free Tier Report</a>.</p></section>`,
+      `<section><h2>Already Listed on FreeStack?</h2><p>Grab a lightweight SVG badge on the <a href="/badge">FreeStack Badge page</a> to link your README directly to your verified listing. You can also explore <a href="/alternatives">free alternatives</a>, <a href="/compare">side-by-side comparisons</a>, <a href="/stacks">$0 starter stacks</a>, <a href="/collections">curated collections</a>, our <a href="/methodology">verification methodology</a>, and the <a href="/reports/free-tier-state">Live Free Tier Report</a>.</p></section>`,
       renderCuratedDecisionHubsSection(
         'Popular Hubs Accepting Verified Listings',
         'New verified submissions automatically qualify for relevant replacement guides, starter stacks, and MCP/API collections.',
@@ -1428,7 +1431,7 @@ function renderStaticRouteSnapshot(normalizedPath: string, ctx: SsrSnapshotConte
           'mobile-app-stack',
           'freelancer-agency-stack',
         ],
-        ['python-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers', 'cors-enabled-apis']
+        ['best-free-mcp-servers', 'python-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers', 'cors-enabled-apis']
       ),
       `</main>`,
     ].join('');
@@ -1833,10 +1836,13 @@ export function buildHomeSsrAsideHtml(ctx: { categories: Category[]; offers: Off
   ).join('');
   const popularTopicLinks = [
     `<a href="/collections/free-llm-apis">Free LLM API for Python</a>`,
+    `<a href="/collections/best-free-mcp-servers">Best free MCP servers</a>`,
     `<a href="/collections/official-mcp-servers">Official MCP servers</a>`,
+    `<a href="/collections/cloud-mcp-servers">Cloud &amp; remote MCP servers</a>`,
     `<a href="/collections/free-databases-no-card">Free PostgreSQL hosting</a>`,
     `<a href="/category/design-creative">Frontend &amp; Tailwind UI tools</a>`,
     `<a href="/students">Student cloud credits</a>`,
+    `<a href="/collections/student-no-edu">Student tools without .edu email</a>`,
     `<a href="/collections/no-credit-card">No credit card hosting</a>`,
   ]
     .map((link) => `<li>${link}</li>`)

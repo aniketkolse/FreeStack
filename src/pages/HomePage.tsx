@@ -704,6 +704,28 @@ export function HomePage({ onNavigate }: HomePageProps) {
             <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" aria-hidden="true" />
           </a>
         </div>
+        <nav
+          aria-label="Popular guides and reports"
+          className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 font-[var(--font-wallop)] font-semibold text-[12px] sm:text-[13px] text-midnight-mouth/85"
+        >
+          {[
+            { label: 'Best Free MCP Servers', href: '/collections/best-free-mcp-servers' },
+            { label: 'Cloud MCP Servers', href: '/collections/cloud-mcp-servers' },
+            { label: 'Student Tools (No .edu)', href: '/collections/student-no-edu' },
+            { label: 'Live Free Tier Report', href: '/reports/free-tier-state' },
+            { label: 'Methodology', href: '/methodology' },
+          ].map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              onClick={(e) => go(e, item.href)}
+              onMouseEnter={() => prefetchRouteWithData(item.href)}
+              className="underline-offset-4 hover:underline"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
       </section>
 
       {/* 9. Visible Frequently Asked Questions (mirrors homepage FAQPage JSON-LD 1:1) */}

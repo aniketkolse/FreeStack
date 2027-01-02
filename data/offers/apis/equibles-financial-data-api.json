@@ -24,6 +24,7 @@
   },
   "description": "REST API for company data as JSON: financial statements, earnings call transcripts, daily stock and ETF prices, 13F holdings and insider trades. A hosted MCP server shares the same free daily allowance. Needs a free account and API key.",
   "access": {
+    "quotas": { "rpd": 100 },
     "free_limits": [
       {
         "name": "API and MCP requests",

@@ -4999,7 +4999,7 @@
         "No Credit Card"
       ]
     },
-    "description": "Free forever domain registration under `.eu.org` (operating continuously since 1996) with full nameserver (NS) delegation, DNSSEC support, and Cloudflare compatibility — open to all students without a student ID or credit card.",
+    "description": "Free forever .eu.org domain registration since 1996 with full NS delegation, DNSSEC, and Cloudflare support. No card or student ID required.",
     "access": {
       "free_limits": [
         {

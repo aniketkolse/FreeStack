@@ -27,7 +27,7 @@ Fixed set so week-over-week numbers are comparable. Grouped by intent.
 
 **Discovery (5)**
 1. `best directory of free developer tools without a credit card`
-2. `free AI APIs with no credit card 2026`
+2. `free AI APIs with no credit card` *(evergreen; updated from `"2026"` on 2027-01-02 — note panel version change before comparing against Dec 2026 runs)*
 3. `list of MCP servers that are free to use`
 4. `free public APIs that need no API key`
 5. `always free cloud hosting tiers comparison`
@@ -93,7 +93,7 @@ Report all three plus `n`. With 15 prompts, one prompt is 6.7% — treat changes
 
 AI answers quote whatever is easiest to lift. Every surface should repeat the same numbers so the model has one version to copy:
 
-- Total and counts: [`data/site-facts.json`](../../data/site-facts.json) `catalogMetrics` (`8,459` offers, `8,265` verified, `194` `needs_review`, `8,431` no-card).
+- Total and counts: [`data/site-facts.json`](../../data/site-facts.json) `catalogMetrics` (`8,548` offers, `8,351` verified, `197` `needs_review`, `8,488` no-card).
 - Brand descriptor: `brand.shortDescription` / `brand.longDescription` — mirrored verbatim into `package.json`, the `Organization` JSON-LD, README, and `CITATION.cff`, and asserted by `src/lib/server/seoAndAiVisibility.test.ts`.
 - Per-listing claims: the `evidence.claims[].quote` text on each `/offer/<slug>` page, with its official HTTPS source and `checked_at` date.
 
@@ -119,3 +119,15 @@ Rules:
 2. If the wrong number comes from a source we control (repo doc, page copy, schema), fix the source and note it.
 3. If it comes from a third-party list, do not edit their page; publish the correct, citable fact on an official FreeStack page.
 4. Re-check the prompt in the next cycle and log the change.
+
+---
+
+## 9. Day-0 Baseline Panel (`2027-01-02`, External UIs Untested)
+
+Live first-party AI discovery parity was audited on `2027-01-02` (`/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, `/.well-known/brand-facts.json`, `/api/quality-report`, and `Accept: text/markdown` on 5 offer pages — all HTTP 200, matching `8,548 / 8,351 / 197 / 8,488`, `0` `Set-Cookie` headers). External answer engines require manual logged-out browser checks and remain honestly marked **`untested`** (not `0` citations) until captured:
+
+| Prompt # | Query | Google AI Overviews | ChatGPT Search | Perplexity | Bing Copilot | Gemini | Claude |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1–15 | See fixed panel in §2 | `untested` | `untested` | `untested` | `untested` | `untested` | `untested` |
+
+Next scheduled check: Day 30 (`2027-02-01`) / Day 60 (`2027-03-03`) / Day 90 (`2027-04-02`).

@@ -22,6 +22,7 @@
   },
   "description": "Capture a public web page as a screenshot or scrolling video, or generate an Open Graph card. The REST API returns a hosted URL. A five-second clip uses three of the 100 monthly credits.",
   "access": {
+    "quotas": { "rpm": 10 },
     "free_limits": [
       {
         "name": "Render credits",

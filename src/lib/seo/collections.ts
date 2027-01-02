@@ -162,7 +162,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'free-for.dev alternative',
       'no card cloud hosting and apis',
     ],
-    relatedSlugs: ['free-llm-apis', 'free-databases-no-card', 'always-free-cloud', 'no-api-key-apis'],
+    relatedSlugs: ['free-llm-apis', 'free-databases-no-card', 'always-free-cloud', 'no-api-key-apis', 'student-no-edu'],
     faqs: [
       {
         question: 'Do these free developer tools really require no credit card?',
@@ -250,7 +250,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'frontend public REST APIs',
       'APIs without CORS errors',
     ],
-    relatedSlugs: ['no-api-key-apis', 'no-credit-card', 'always-free-cloud', 'free-databases-no-card'],
+    relatedSlugs: ['no-api-key-apis', 'no-credit-card', 'always-free-cloud', 'free-databases-no-card', 'free-llm-apis'],
     faqs: [
       {
         question: 'Why does CORS support matter for public APIs?',
@@ -347,7 +347,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'Cursor MCP servers',
       'Claude Code MCP integrations',
     ],
-    relatedSlugs: ['typescript-mcp-servers', 'python-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers'],
+    relatedSlugs: ['best-free-mcp-servers', 'typescript-mcp-servers', 'python-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers'],
     faqs: [
       {
         question: 'What is an official MCP server?',
@@ -432,7 +432,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'open source MCP servers TypeScript',
       'free MCP servers for developers',
     ],
-    relatedSlugs: ['python-mcp-servers', 'official-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers'],
+    relatedSlugs: ['best-free-mcp-servers', 'python-mcp-servers', 'official-mcp-servers', 'local-mcp-servers', 'cloud-mcp-servers'],
     faqs: [
       {
         question: 'How do I run a TypeScript MCP server locally?',
@@ -476,7 +476,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'open source Python MCP tools',
       'AI agent Python MCP integrations',
     ],
-    relatedSlugs: ['typescript-mcp-servers', 'official-mcp-servers', 'local-mcp-servers', 'free-llm-apis'],
+    relatedSlugs: ['best-free-mcp-servers', 'typescript-mcp-servers', 'official-mcp-servers', 'local-mcp-servers', 'free-llm-apis'],
     faqs: [
       {
         question: 'How do I install a Python MCP server?',
@@ -520,7 +520,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'self-hosted MCP servers list',
       'offline AI agent MCP tools',
     ],
-    relatedSlugs: ['cloud-mcp-servers', 'official-mcp-servers', 'typescript-mcp-servers', 'python-mcp-servers'],
+    relatedSlugs: ['best-free-mcp-servers', 'cloud-mcp-servers', 'official-mcp-servers', 'typescript-mcp-servers', 'python-mcp-servers'],
     faqs: [
       {
         question: 'What is the difference between local and cloud MCP servers?',
@@ -608,7 +608,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
       'free backend hosting for side projects',
       'Supabase Neon Turso free tier limits',
     ],
-    relatedSlugs: ['always-free-cloud', 'no-credit-card', 'free-llm-apis', 'no-api-key-apis'],
+    relatedSlugs: ['always-free-cloud', 'no-credit-card', 'free-llm-apis', 'no-api-key-apis', 'student-no-edu'],
     faqs: [
       {
         question: 'What are the best free PostgreSQL databases with no credit card?',

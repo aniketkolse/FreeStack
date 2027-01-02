@@ -799,7 +799,7 @@ export function createApp(options: CreateAppOptions) {
             identifier: `urn:air:${originHost}:catalog`,
             displayName: 'FreeStack Free Developer Resource Catalog',
             type: 'application/ai-catalog+json',
-            description: `Machine-readable catalog of ${offers.length.toLocaleString('en-US')} verified free developer resources across ${categories.length} categories and ${SEO_COLLECTIONS.length} curated collections, including quota limits, payment card requirements, and official HTTPS documentation sources.`,
+            description: `Machine-readable catalog of ${offers.filter((o) => o.verification.status === 'verified').length.toLocaleString('en-US')} verified free developer resources (${offers.length.toLocaleString('en-US')} total, ${offers.filter((o) => o.verification.status === 'needs_review').length.toLocaleString('en-US')} awaiting review) across ${categories.length} categories and ${SEO_COLLECTIONS.length} curated collections, including documented limits, payment card rules, and official HTTPS sources.`,
             capabilities: [
               'CategoryBrowse',
               'CuratedCollections',

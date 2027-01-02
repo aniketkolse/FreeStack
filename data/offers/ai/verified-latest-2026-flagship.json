@@ -118,7 +118,7 @@
         "llm-api"
       ]
     },
-    "description": "OpenAI-compatible inference API. On SiliconFlow CN, designated models are marked free (billed ¥0) after real-name verification with fixed rate limits; on siliconflow.com, usage is pay-as-you-go starting with $1 in free credits.",
+    "description": "OpenAI-compatible API: $1 free starter credit on siliconflow.com, plus ¥0 designated free models on siliconflow.cn (real-name auth, fixed rate limits).",
     "access": {
       "free_limits": [
         {

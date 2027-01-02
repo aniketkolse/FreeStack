@@ -22,6 +22,7 @@
   },
   "description": "Look up estimated website visits, traffic channels and domain registration data over REST or MCP. Compare up to three domains per request on the free plan.",
   "access": {
+    "quotas": { "rpm": 60, "rpd": 5000 },
     "free_limits": [
       {
         "name": "Free API credits",

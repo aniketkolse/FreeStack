@@ -44,7 +44,7 @@ cd release/freestack-dataset-v2026.Q4-2026-12-20 && sha256sum -c SHA256SUMS.txt
    git push origin v2026.Q4
    ```
 5. Create a GitHub Release for that tag and attach the files from `release/freestack-dataset-v2026.Q4-<date>/` (`offers-verified.jsonl`, `offers-verified.csv`, `dataset-manifest.json`, `SHA256SUMS.txt`).
-6. Zenodo automatically archives the tagged release and mints a permanent DOI. Record that DOI back in `CITATION.cff` (`doi:` field) and `/reports/free-tier-state-2026`.
+6. Zenodo automatically archives the tagged release and mints a permanent DOI. Record that DOI back in `CITATION.cff` (`doi:` field), `/reports/free-tier-state`, and `/reports/free-tier-state-2026`.
 
 ## 4. What this never does automatically
 
